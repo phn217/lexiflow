@@ -21,6 +21,10 @@ jobs:
       - run: npm run zip:extension
         env:
           VITE_SERVER_URL: ${{ vars.SERVER_URL }}
-      - run: gh release create "$GITHUB_REF_NAME" apps/extension/muc-extension.zip --title "Mực ${GITHUB_REF_NAME#v}" --generate-notes --verify-tag
+      - run: |
+          gh release create "$GITHUB_REF_NAME" apps/extension/muc-extension.zip \
+            --title "Mực ${GITHUB_REF_NAME#v}" \
+            --notes "Tải muc-extension.zip bên dưới rồi làm theo [cách cài](https://github.com/$GITHUB_REPOSITORY#cài-tiện-ích)." \
+            --generate-notes --verify-tag
         env:
           GH_TOKEN: ${{ github.token }}
