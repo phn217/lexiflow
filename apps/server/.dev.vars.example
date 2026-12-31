@@ -1,0 +1,21 @@
+# Chép tệp này thành apps/server/.dev.vars để chạy thử trên máy (tệp đó không bao giờ lên git).
+# Khi đã triển khai thật thì không dùng tệp này, mà đặt từng khoá bằng lệnh, ví dụ:
+#   npx wrangler secret put ANTHROPIC_API_KEY --config apps/server/wrangler.jsonc
+#
+# Không điền gì cũng chạy được: đồng bộ vẫn hoạt động, chỉ các nút AI là không hiện.
+# Chọn MỘT trong ba cách dưới đây. Nếu có nhiều cách cùng lúc, cách đứng trước được dùng.
+
+# Cách 1. Anthropic. Bỏ trống AI_MODEL thì dùng claude-opus-5-6;
+#         claude-haiku-5-5 rẻ hơn nhiều, hợp khi nhiều người dùng chung.
+# ANTHROPIC_API_KEY=
+# AI_MODEL=claude-haiku-5-5
+
+# Cách 2. Dịch vụ bất kỳ nói chuẩn OpenAI: OpenAI, Gemini, Groq, OpenRouter, hoặc Ollama ngay trên máy bạn.
+# AI_BASE_URL=http://localhost:11434/v1
+# AI_MODEL=ten-mo-hinh
+# AI_API_KEY=
+
+# Cách 3. AI miễn phí của Cloudflare: bật dòng "ai" trong wrangler.jsonc, không cần khoá nào ở đây.
+
+# Nên đặt khi máy chủ là của riêng bạn: ai muốn mở tài khoản mới phải biết mã này.
+# SIGNUP_CODE=

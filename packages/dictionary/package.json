@@ -1,0 +1,13 @@
+{
+  "name": "@lexiflow/dictionary",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./vite": "./src/vite-plugin.ts"
+  },
+  "dependencies": {
+    "@lexiflow/core": "*"
+  }
+}

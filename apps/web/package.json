@@ -1,0 +1,30 @@
+{
+  "name": "@lexiflow/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@lexiflow/core": "*",
+    "@lexiflow/design": "*",
+    "@lexiflow/dictionary": "*",
+    "@lexiflow/popup": "*",
+    "@lexiflow/store": "*",
+    "d3-force": "^3.0.1",
+    "dexie-react-hooks": "^4.0.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "uqr": "^0.1.3"
+  },
+  "devDependencies": {
+    "@types/d3-force": "^3.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0"
+  }
+}

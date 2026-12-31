@@ -1,0 +1,983 @@
+# Cụm động từ, thành ngữ và cụm cố định thông dụng mà Wiktionary tiếng Việt thiếu hoặc chưa có nghĩa.
+# Phần biên tập riêng của dự án, cú pháp giống supplement.txt.
+
+# Cụm động từ
+a lot of | h:nhiều, rất nhiều
+account for | h:giải thích cho, là lý do của || h:chiếm (bao nhiêu phần)
+act on | h:hành động theo (lời khuyên, tin báo) || h:tác động lên
+act up | h:giở chứng, quậy || h:trục trặc (máy, bệnh cũ)
+adapt to | h:thích nghi với
+add up | h:cộng lại || h:hợp lý, khớp nhau
+adjust to | h:làm quen với, điều chỉnh theo
+after all | h:suy cho cùng, dù gì thì || h:rốt cuộc thì
+agree on | h:thống nhất về
+agree to | h:chấp thuận, đồng ý làm
+agree with | h:đồng ý với || h:hợp với (thức ăn, khí hậu)
+ahead of | h:trước, đi trước || h:trước (thời hạn, lịch)
+aim at | h:nhắm vào || h:nhằm mục đích
+all in all | h:nhìn chung, tính hết mọi thứ
+allow for | h:tính đến, trừ hao || h:tạo điều kiện cho
+amount to | h:lên tới, tổng cộng là || h:chẳng khác nào
+apart from | h:ngoài … ra, trừ … ra
+appeal to | h:hấp dẫn đối với || h:kêu gọi
+apply for | h:nộp đơn xin, ứng tuyển
+argue with | h:cãi nhau với || h:phản bác
+arise from | h:nảy sinh từ
+as long as | h:miễn là || h:chừng nào mà
+as though | h:như thể là
+as well | h:cũng, nữa
+aside from | h:ngoài … ra, trừ … ra
+ask around | h:hỏi thăm khắp nơi
+ask for | h:xin, yêu cầu, đòi
+ask out | h:rủ đi chơi, mời hẹn hò
+at any rate | h:dù sao đi nữa
+attend to | h:lo liệu, giải quyết || h:chăm sóc
+back away | h:lùi lại || h:rút lui (khỏi ý định)
+back down | h:nhượng bộ, rút lại ý kiến
+back off | h:lùi ra, thôi không làm phiền nữa
+back up | h:ủng hộ, làm chứng cho || h:sao lưu (dữ liệu) || h:lùi lại, lùi xe
+bank on | h:trông cậy vào
+barge in | h:xông vào; cắt ngang
+be about to | h:sắp, sắp sửa
+be supposed to | h:đáng lẽ phải, có bổn phận phải || h:được cho là
+bear with | h:kiên nhẫn chờ, thông cảm cho
+believe in | h:tin vào, tin là có
+belong to | h:thuộc về || h:là thành viên của
+benefit from | h:được lợi từ
+blend in | h:hoà lẫn vào, hoà nhập
+block out | h:chặn lại, che đi || h:cố quên, gạt khỏi đầu
+blow away | h:thổi bay || h:làm choáng ngợp
+blow out | h:thổi tắt || h:nổ (lốp)
+blow up | h:nổ tung, làm nổ || h:nổi nóng || h:bơm lên, thổi phồng || h:phóng to (ảnh)
+bog down | h:làm sa lầy, làm mắc kẹt
+boil down | h:rút lại, tóm lại || h:cô đặc
+boil down to | h:rút lại là, chung quy là
+book in | h:đặt chỗ, làm thủ tục nhận phòng
+boot up | h:khởi động (máy tính)
+bounce back | h:hồi phục, gượng dậy
+break down | h:hỏng, chết máy || h:suy sụp, bật khóc || h:chia nhỏ, phân tích || h:phân huỷ || h:phá sập; tan vỡ (đàm phán)
+break even | h:hoà vốn
+break in | h:đột nhập || h:ngắt lời, chen ngang || h:tập cho quen; đi cho mềm (giày mới)
+break into | h:đột nhập || h:bỗng bắt đầu (cười, chạy, hát) || h:chen chân vào (ngành, thị trường)
+break off | h:gãy rời ra || h:cắt đứt, chấm dứt || h:đột nhiên ngừng lại
+break out | h:bùng phát, nổ ra || h:trốn thoát || h:nổi (mụn, mồ hôi)
+break the ice | h:phá tan sự ngượng ngập, mở lời làm quen
+break through | h:vượt qua, chọc thủng || h:tạo bước đột phá
+break up | h:chia tay || h:tan vỡ, chia nhỏ ra || h:giải tán || h:chập chờn (tín hiệu)
+breeze through | h:vượt qua dễ dàng
+brighten up | h:bừng sáng, làm tươi tắn lên || h:trời sáng ra
+bring along | h:mang theo, dẫn theo
+bring around | h:thuyết phục || h:làm tỉnh lại
+bring back | h:mang trả lại, mang về || h:làm nhớ lại || h:khôi phục, đưa trở lại
+bring down | h:hạ xuống, làm giảm || h:lật đổ || h:làm buồn || h:bắn rơi
+bring forward | h:dời lên sớm hơn || h:đưa ra, nêu ra
+bring in | h:đưa vào, mang vào || h:mang lại (thu nhập) || h:mời tham gia || h:ban hành (luật)
+bring out | h:đưa ra, lấy ra || h:phát hành, tung ra || h:làm bộc lộ, làm nổi bật
+bring up | h:nhắc đến, nêu ra || h:nuôi dạy || h:mang lên
+build on | h:dựa trên, phát triển tiếp từ
+build up | h:tích tụ, tăng dần || h:gây dựng, bồi đắp
+bump into | h:tình cờ gặp || h:va phải
+burn down | h:cháy rụi, thiêu rụi
+burn out | h:kiệt sức vì làm quá nhiều || h:cháy hết, tắt
+buy into | h:tin theo || h:mua cổ phần
+buy out | h:mua đứt cổ phần
+by and large | h:nhìn chung, nói chung
+call back | h:gọi lại (điện thoại) || h:gọi quay lại
+call for | h:kêu gọi, đòi || h:cần phải có, đòi hỏi || h:đến đón
+call off | h:huỷ bỏ || h:gọi (chó, người) thôi tấn công
+call on | h:kêu gọi, đề nghị (ai làm gì) || h:ghé thăm || h:gọi (học sinh) phát biểu
+calm down | h:bình tĩnh lại, làm dịu
+capitalize on | h:tận dụng
+care about | h:quan tâm tới, để tâm tới
+care for | h:chăm sóc || h:thích, quan tâm đến
+carry off | h:làm được (việc khó) || h:mang đi, đoạt (giải)
+carry on | h:tiếp tục || h:làm ầm ĩ lên || h:điều hành
+carry out | h:tiến hành, thực hiện
+carry over | h:chuyển sang (kỳ sau) || h:lan sang, áp dụng cho
+cash in | h:đổi ra tiền || h:kiếm lợi (đi với on)
+catch on | h:trở nên phổ biến || h:hiểu ra
+catch up | h:bắt kịp, đuổi kịp || h:làm bù, học bù || h:hỏi thăm chuyện dạo này
+catch up with | h:bắt kịp, đuổi kịp || h:gặp lại hỏi thăm
+cater to | h:phục vụ, đáp ứng (nhu cầu)
+cave in | h:sập, sụt xuống || h:nhượng bộ, chịu thua
+chalk up | h:đạt được, ghi được || h:cho là do (đi với to)
+change your mind | h:đổi ý
+chase up | h:giục, đốc thúc
+chat up | h:bắt chuyện làm quen, tán tỉnh
+cheat on | h:lừa dối, ngoại tình || h:gian lận (khi thi)
+check in | h:làm thủ tục (bay, nhận phòng) || h:hỏi thăm tình hình (đi với with)
+check out | h:xem thử, tìm hiểu || h:trả phòng, thanh toán || h:mượn (sách thư viện) || h:khớp, đúng sự thật
+cheer on | h:cổ vũ
+cheer up | h:vui lên, làm cho vui lên
+chew over | h:ngẫm nghĩ kỹ
+chill out | h:thư giãn; bình tĩnh
+chip in | h:góp tiền, góp sức || h:nói chen vào
+clean up | h:dọn dẹp, làm sạch || h:chấn chỉnh || h:thắng lớn (tiền)
+clear up | h:làm sáng tỏ, giải quyết || h:dọn dẹp || h:khỏi (bệnh); quang (trời)
+cling to | h:bám chặt lấy, khư khư giữ
+clock in | h:chấm công vào ca
+close down | h:đóng cửa hẳn
+close in | h:áp sát, vây lấy || h:ngắn dần (ngày)
+close off | h:chặn lại, phong toả
+cloud over | h:trời kéo mây || h:(mặt) sầm lại
+come about | h:xảy ra
+come along | h:đi cùng || h:xuất hiện, tới (cơ hội) || h:tiến triển || h:nhanh lên nào
+come apart | h:rời ra, bung ra
+come around | h:ghé chơi || h:đổi ý, xuôi theo || h:tỉnh lại
+come back | h:quay lại, trở lại || h:chợt nhớ lại || h:thịnh hành trở lại
+come by | h:kiếm được, có được || h:ghé qua
+come down | h:đi xuống, hạ xuống || h:rơi xuống, sập xuống || h:giảm (giá, nhiệt độ)
+come down with | h:mắc, nhiễm (bệnh nhẹ)
+come forward | h:đứng ra (trình báo, giúp đỡ)
+come from | h:đến từ, quê ở || h:bắt nguồn từ
+come in | h:đi vào || h:có nhiều loại, nhiều cỡ (hàng hoá) || h:tới nơi (tin, hàng)
+come into | h:thừa kế, được hưởng || h:bắt đầu (có hiệu lực, hình thành)
+come off | h:rời ra, bong ra || h:thành công || h:tỏ ra, gây ấn tượng là
+come on | h:nào, nhanh lên || h:thôi đi (không tin) || h:bật lên, bắt đầu
+come out | h:đi ra || h:ra mắt, được phát hành || h:lộ ra, được biết đến || h:hoá ra (kết quả)
+come over | h:ghé chơi, sang nhà || h:ập đến (cảm giác) || h:tỏ ra, gây ấn tượng là
+come through | h:vượt qua (bệnh, nguy hiểm) || h:đến nơi (tin, giấy tờ) || h:giữ đúng lời
+come to | h:đến, tới (đâu) || h:lên tới (tổng số) || h:đi tới (kết luận, thoả thuận) || h:tỉnh lại
+come together | h:tụ họp, hợp lại || h:dần thành hình
+come under | h:chịu (chỉ trích, áp lực) || h:thuộc về, xếp vào
+come up | h:nảy ra, xuất hiện (vấn đề, cơ hội) || h:tới gần || h:được nhắc đến
+come up against | h:vấp phải, đối mặt với
+comply with | h:tuân thủ
+concentrate on | h:tập trung vào
+conform to | h:tuân theo, phù hợp với
+consist of | h:gồm có
+contribute to | h:góp phần vào || h:đóng góp cho
+cope with | h:đối phó với, xoay xở được với
+correspond to | h:tương ứng với
+count in | h:tính cả … vào, cho tham gia
+count on | h:trông cậy vào, tin vào || h:lường trước
+cover up | h:che đậy, giấu giếm || h:che kín lại
+crack down | h:mạnh tay trấn áp
+crop up | h:nảy sinh bất ngờ
+cross out | h:gạch bỏ
+cut back on | h:cắt giảm, dùng bớt
+cut down | h:cắt giảm || h:chặt, đốn (cây)
+cut in | h:ngắt lời, xen vào || h:tạt đầu (xe)
+cut off | h:cắt đứt, cắt rời || h:ngắt (điện, liên lạc) || h:cô lập || h:ngắt lời
+cut out | h:cắt ra || h:bỏ, thôi dùng || h:đột nhiên tắt (máy) || h:hợp, sinh ra để làm (đi với for)
+cut short | h:cắt ngắn, bỏ dở
+dawn on | h:chợt vỡ lẽ, chợt nhận ra
+decide on | h:chọn, quyết định chọn
+depend on | h:phụ thuộc vào, tuỳ vào || h:trông cậy vào
+derive from | h:bắt nguồn từ || h:thu được từ
+die down | h:lắng xuống, dịu đi
+die out | h:tuyệt chủng, mai một
+differ from | h:khác với
+dig into | h:đào sâu tìm hiểu || h:lấy dần từ (tiền để dành) || h:bắt đầu ăn ngon lành
+dispose of | h:vứt bỏ, xử lý (rác) || h:giải quyết xong
+dive into | h:lao vào, bắt tay ngay vào
+divide up | h:chia ra, chia phần
+do away with | h:bãi bỏ, dẹp bỏ
+do without | h:xoay xở mà không có, không cần tới
+doze off | h:ngủ gật, thiếp đi
+drag on | h:kéo dài lê thê
+draw on | h:dựa vào, tận dụng (kinh nghiệm, nguồn lực) || h:kéo dài dần
+draw up | h:soạn thảo, lập (kế hoạch, hợp đồng) || h:dừng lại (xe)
+dress up | h:ăn mặc đẹp || h:hoá trang || h:tô vẽ cho đẹp
+drift apart | h:dần xa nhau
+drink up | h:uống cạn
+drop back | h:tụt lại phía sau
+drop by | h:ghé qua, tạt vào
+drop in | h:tạt vào thăm
+drop off | h:đưa đến, thả xuống (người, hàng) || h:giảm xuống || h:thiếp đi, ngủ gật
+drop out | h:bỏ học || h:bỏ cuộc, rút khỏi
+dry out | h:khô đi, phơi khô
+dry up | h:khô cạn || h:cạn dần, hết (nguồn tiền)
+dwell on | h:cứ nghĩ mãi về, nói dai về
+ease off | h:dịu bớt, giảm bớt
+eat out | h:đi ăn ngoài
+egg on | h:xúi giục, khích
+elaborate on | h:nói rõ thêm về
+embark on | h:bắt đầu, dấn thân vào
+end in | h:kết thúc bằng, rốt cuộc dẫn đến
+even out | h:san bằng, làm cho đều
+face up to | h:dám đối mặt, chấp nhận (sự thật)
+factor in | h:tính cả (yếu tố) vào
+fade away | h:mờ dần, phai dần, yếu dần
+fall apart | h:rã ra, vỡ vụn || h:tan vỡ, suy sụp
+fall back on | h:đành dựa vào, có cái để dùng tạm
+fall behind | h:tụt lại, chậm so với || h:chậm trả tiền, chậm nộp
+fall for | h:phải lòng, mê || h:mắc lừa
+fall out | h:cãi nhau, giận nhau || h:rụng, rơi ra
+fall short | h:không đạt, còn thiếu
+fall through | h:đổ bể, không thành
+feed on | h:ăn, sống bằng (thức ăn gì)
+fend off | h:đẩy lùi, chống đỡ
+fight back | h:đánh trả, chống lại || h:cố nén (nước mắt)
+fight off | h:đánh lui, đẩy lùi (bệnh)
+figure out | h:tìm ra, hiểu ra || h:tính ra
+fill in | h:điền vào || h:kể cho biết tình hình || h:làm thay
+fill out | h:điền (mẫu đơn) || h:đầy đặn lên
+fit in | h:hoà nhập, hợp với || h:sắp xếp được thời gian cho
+fix up | h:sửa sang || h:sắp xếp, thu xếp cho
+fizzle out | h:xì hơi, lụi dần
+flare up | h:bùng lên || h:nổi nóng || h:tái phát
+flesh out | h:bổ sung chi tiết
+flick through | h:lật lướt qua
+focus on | h:tập trung vào
+follow through | h:làm đến nơi đến chốn
+follow up | h:theo dõi tiếp, liên hệ lại || h:làm tiếp theo
+fool around | h:đùa nghịch, làm trò vớ vẩn
+freak out | h:hoảng loạn, phát hoảng
+free up | h:giải phóng, dành ra (thời gian, chỗ)
+gear up | h:chuẩn bị sẵn sàng
+get across | h:truyền đạt được (ý) || h:băng qua
+get ahead | h:vượt lên, thành đạt
+get around | h:đi lại || h:lách, tránh được (luật, vấn đề) || h:lan truyền (tin)
+get at | h:ám chỉ, muốn nói || h:với tới, tiếp cận
+get away | h:trốn thoát, thoát khỏi || h:đi nghỉ, đi xa
+get away with | h:làm sai mà không bị phạt, thoát tội
+get back | h:trở về || h:lấy lại || h:trả lời lại sau
+get back at | h:trả đũa
+get back to | h:trả lời lại sau, liên lạc lại || h:quay lại với
+get behind | h:bị chậm, tụt lại || h:ủng hộ
+get by | h:xoay xở đủ sống, tạm ổn
+get down | h:xuống, cúi xuống || h:làm chán nản || h:ghi lại
+get down to | h:bắt tay vào làm nghiêm túc
+get in | h:vào, đến nơi || h:được nhận (vào trường), trúng cử
+get in touch | h:liên lạc
+get into | h:vào, lên (xe) || h:bắt đầu mê, quan tâm || h:dính vào (rắc rối) || h:đỗ vào (trường)
+get lost | h:lạc đường || h:biến đi! (suồng sã)
+get married | h:kết hôn, lập gia đình
+get off | h:xuống (xe, tàu) || h:thoát tội, bị phạt nhẹ || h:tan làm
+get on | h:lên (xe, tàu) || h:hoà hợp với nhau || h:tiến triển, xoay xở
+get on with | h:làm tiếp || h:hoà hợp với
+get out | h:ra ngoài, thoát ra || h:lộ ra (tin)
+get out of | h:ra khỏi || h:né tránh (việc phải làm) || h:moi được từ
+get over with | h:làm cho xong (việc khó chịu)
+get ready | h:chuẩn bị sẵn sàng
+get round to | h:có thì giờ làm (việc định làm từ lâu)
+get started | h:bắt đầu, bắt tay vào làm
+get through | h:vượt qua (giai đoạn khó) || h:liên lạc được (điện thoại) || h:làm xong, dùng hết
+get to | h:đến (nơi nào) || h:được dịp, có cơ hội (làm gì) || h:làm bực mình
+get together | h:tụ họp, gặp nhau
+get up | h:thức dậy || h:đứng dậy
+get up to | h:bày trò, làm (chuyện gì)
+give away | h:cho, tặng || h:để lộ || h:phát (giải)
+give in | h:nhượng bộ, chịu thua || h:nộp (bài)
+give off | h:toả ra, bốc ra (mùi, nhiệt)
+give out | h:phát, phân phát || h:toả ra, phát ra || h:hỏng, kiệt sức || h:cạn
+give up | h:từ bỏ, bỏ cuộc || h:nhường (chỗ) || h:nộp, giao nộp
+give way | h:nhường đường, nhường chỗ || h:sập, gãy || h:nhượng bộ
+gloss over | h:lấp liếm, nói lướt qua
+go about | h:bắt tay làm, tiến hành || h:cứ làm như thường lệ
+go after | h:đuổi theo, theo đuổi
+go against | h:đi ngược lại, chống lại || h:bất lợi cho
+go ahead | h:cứ làm đi, cứ tự nhiên || h:tiến hành, diễn ra || h:đi trước
+go along | h:đồng ý, thuận theo || h:tiếp tục, dần dần || h:đi cùng
+go along with | h:thuận theo, đồng ý với
+go around | h:đi vòng quanh || h:lan truyền || h:đủ chia cho mọi người
+go away | h:đi khỏi, biến đi || h:đi xa, đi nghỉ
+go back | h:quay lại, trở về || h:có từ (thời nào)
+go bankrupt | h:phá sản
+go beyond | h:vượt quá
+go by | h:trôi qua || h:đi ngang qua || h:dựa theo (luật, thông tin)
+go down | h:đi xuống, giảm || h:lặn (mặt trời); chìm || h:được đón nhận (ra sao)
+go for | h:đi (dạo, ăn, uống…) || h:chọn, nhắm lấy || h:cố giành || h:cũng đúng với
+go in | h:đi vào || h:khuất sau mây (mặt trời)
+go in for | h:tham gia (kỳ thi, cuộc thi) || h:ưa, có sở thích
+go into | h:đi vào || h:bước vào (nghề) || h:đi sâu vào (chi tiết)
+go off | h:nổ || h:kêu, reo (chuông) || h:rời đi || h:hỏng, ôi (thức ăn) || h:tắt (điện)
+go on | h:tiếp tục || h:xảy ra, diễn ra || h:bật lên (đèn, máy)
+go out | h:ra ngoài, đi chơi || h:tắt (lửa, đèn) || h:hẹn hò
+go over | h:xem lại, soát kỹ || h:được đón nhận (ra sao)
+go through | h:trải qua || h:xem xét kỹ || h:dùng hết, tiêu hết || h:được thông qua
+go through with | h:làm đến cùng (việc đã định)
+go under | h:phá sản || h:chìm
+go up | h:tăng lên || h:đi lên || h:được dựng lên (toà nhà)
+go with | h:hợp với, đi đôi với || h:đi cùng || h:chọn
+go without | h:chịu thiếu, nhịn
+go wrong | h:trục trặc, hỏng việc || h:làm sai, sai ở chỗ nào đó
+grow apart | h:dần xa cách
+grow into | h:lớn lên thành, trở thành
+grow out of | h:lớn quá không mặc vừa || h:bỏ được (thói trẻ con) khi lớn || h:nảy sinh từ
+hand down | h:truyền lại (đời sau) || h:tuyên (án)
+hand in | h:nộp
+hand out | h:phát, phân phát
+hand over | h:giao, bàn giao
+hang around | h:la cà, quanh quẩn
+hang on | h:chờ một chút || h:bám chặt || h:cố cầm cự || h:phụ thuộc vào
+hang out | h:đi chơi, tụ tập || h:phơi, treo ra ngoài
+hang up | h:cúp máy || h:treo lên
+have in common | h:có điểm chung
+head for | h:hướng về, đi về phía
+hear from | h:nhận tin từ
+hear of | h:nghe nói tới, biết đến
+help out | h:giúp một tay
+hinge on | h:phụ thuộc hẳn vào
+hit on | h:chợt nảy ra (ý hay) || h:tán tỉnh
+hold back | h:kìm lại, nén lại || h:cản trở || h:giấu, giữ lại || h:do dự
+hold off | h:hoãn lại, chưa vội || h:chặn lại, cầm chân || h:chưa đổ (mưa)
+hold on | h:chờ một chút || h:bám chặt, giữ chặt || h:cầm cự
+hold on to | h:bám chặt, giữ lấy
+hold out | h:chìa ra, giơ ra || h:cầm cự, trụ được || h:còn đủ dùng || h:giấu, không nói (đi với on)
+hold up | h:làm chậm trễ, cản trở || h:giơ lên, đỡ || h:trụ được, vẫn vững || h:cướp có vũ khí
+hook up | h:nối, lắp đặt || h:cặp kè
+impose on | h:áp đặt lên || h:làm phiền
+in addition | h:ngoài ra, thêm vào đó
+in advance | h:trước, từ trước
+in brief | h:tóm lại
+in case | h:phòng khi, lỡ như
+in contrast | h:trái lại, ngược lại
+in essence | h:về bản chất, về cơ bản
+in fact | h:thật ra, trên thực tế
+in order to | h:để, nhằm để
+in spite of | h:mặc dù, bất chấp
+in the long run | h:về lâu dài
+in time | h:kịp lúc || h:dần dần, rồi sẽ
+in vain | h:vô ích, uổng công
+insist on | h:khăng khăng, nhất quyết đòi || h:nhấn mạnh
+join in | h:tham gia cùng
+jot down | h:ghi nhanh
+jump at | h:chộp ngay lấy (cơ hội)
+jump in | h:nhảy vào, nói chen vào
+keep at | h:kiên trì làm tiếp
+keep pace with | h:theo kịp, bắt nhịp với
+keep to | h:giữ đúng, bám theo (kế hoạch, lối đi)
+keep track of | h:theo dõi, nắm được
+keep up | h:theo kịp || h:duy trì, giữ vững || h:làm thức khuya
+kick in | h:bắt đầu có tác dụng || h:đá bung (cửa) || h:góp tiền
+kick off | h:bắt đầu || h:hất (giày) ra || h:nổi khùng
+kick out | h:đuổi ra, tống ra
+kind of | h:loại, kiểu || h:hơi, khá là (văn nói)
+knock out | h:đánh gục, hạ nốc ao || h:loại khỏi cuộc thi || h:làm hỏng, làm mất (điện)
+knock over | h:làm đổ, xô ngã
+laid back, laid-back | a:thoải mái, ung dung
+laugh at | h:cười nhạo, cười vì
+lay down | h:đặt xuống || h:đặt ra (luật lệ)
+lay off | h:cho nghỉ việc, sa thải || h:thôi, ngừng (làm phiền, dùng)
+lay out | h:bày ra, trình bày || h:bố trí
+lead to | h:dẫn đến, gây ra
+lean on | h:dựa vào || h:gây sức ép
+leave out | h:bỏ sót, bỏ qua || h:cho ra rìa
+let alone | h:nói gì đến, huống chi
+let down | h:làm thất vọng || h:hạ xuống, thả xuống
+lift off | h:cất cánh, rời bệ phóng
+light up | h:thắp sáng, sáng bừng || h:châm thuốc
+line up | h:xếp hàng || h:sắp xếp sẵn
+live on | h:sống nhờ vào || h:sống ở (đảo, nông trại) || h:còn sống mãi
+live up to | h:xứng với, đáp ứng (kỳ vọng)
+lock in | h:nhốt bên trong || h:chốt (giá, thoả thuận)
+lock up | h:khoá cửa cẩn thận || h:nhốt lại, tống giam || h:đơ, treo (máy)
+log out | h:đăng xuất
+look after | h:chăm sóc, trông nom
+look ahead | h:nhìn về phía trước, tính chuyện tương lai
+look around | h:nhìn quanh, đi xem quanh
+look at | h:nhìn, xem || h:xem xét
+look back | h:nhìn lại, hồi tưởng || h:ngoái lại
+look down | h:nhìn xuống || h:coi thường (đi với on)
+look down on | h:coi thường
+look for | h:tìm kiếm
+look into | h:tìm hiểu, điều tra || h:nhìn vào trong
+look out | h:coi chừng, cẩn thận || h:nhìn ra ngoài
+look over | h:xem qua, xem lại || h:nhìn qua, trông sang
+look through | h:xem qua, lục tìm || h:nhìn xuyên qua
+look up | h:tra cứu || h:nhìn lên || h:khởi sắc (tình hình)
+loosen up | h:thả lỏng, bớt căng thẳng
+lose out | h:bị thiệt
+lose track of | h:mất dấu, không theo dõi được nữa
+make do | h:xoay xở tạm với cái đang có
+make for | h:đi về phía || h:giúp tạo nên
+make of | h:làm bằng, làm từ (be made of) || h:nghĩ sao về
+make out | h:nhìn ra, nghe ra, hiểu ra || h:làm ra vẻ || h:viết (séc, hoá đơn)
+make sense | h:hợp lý, có lý || h:dễ hiểu, có nghĩa
+make sure | h:bảo đảm, nhớ làm cho chắc
+make up | h:bịa ra, dựng chuyện || h:làm lành || h:chiếm, tạo thành || h:bù lại || h:trang điểm
+make up your mind | h:quyết định dứt khoát
+mess around | h:nghịch, làm linh tinh
+mess up | h:làm hỏng, làm rối tung
+miss out | h:bỏ lỡ || h:bỏ sót
+mix up | h:nhầm lẫn || h:trộn đều || h:làm xáo trộn
+mix with | h:trộn với || h:giao du với
+more or less | h:gần như, về cơ bản || h:khoảng chừng
+move ahead | h:tiến tới, xúc tiến
+move in | h:dọn vào ở || h:tiến vào, áp sát
+move on | h:chuyển sang việc khác || h:quên chuyện cũ, bước tiếp || h:đi tiếp
+move over | h:xích qua, nhường chỗ
+narrow down | h:thu hẹp (còn vài lựa chọn)
+nod off | h:ngủ gật
+object to | h:phản đối
+of course | h:tất nhiên, dĩ nhiên
+on hand | h:có sẵn, có mặt để giúp
+on the spot | h:ngay tại chỗ, ngay lập tức || h:vào thế khó xử (đi với put)
+on time | h:đúng giờ
+open up | h:mở ra || h:cởi mở, trải lòng || h:mở ra (cơ hội), mở cửa
+opt for | h:chọn
+opt out | h:rút khỏi, không tham gia
+ought to | h:nên, phải
+out of hand | h:mất kiểm soát || h:thẳng thừng, không cần xem xét
+out of the blue | h:bất thình lình, hoàn toàn bất ngờ
+pair up | h:bắt cặp
+pan out | h:diễn ra (ra sao), có kết quả
+pass away | h:qua đời
+pass down | h:truyền lại
+pass on | h:truyền lại, chuyển lời || h:từ chối, bỏ qua || h:qua đời
+pass out | h:ngất đi || h:phát, phân phát
+pay attention to | h:chú ý tới
+pay for | h:trả tiền cho || h:trả giá vì
+pay off | h:đáng công, mang lại kết quả || h:trả hết (nợ) || h:mua chuộc
+per se | h:tự nó, xét riêng nó
+phase in | h:áp dụng dần
+phase out | h:loại bỏ dần
+pick on | h:bắt nạt, kiếm chuyện với
+pick up | h:nhặt lên, đón || h:học lỏm được || h:khá lên, tăng lên || h:nghe máy || h:bắt được (tín hiệu)
+piece of cake | h:việc dễ như ăn kẹo || h:một miếng bánh
+pin down | h:xác định chính xác || h:ép phải nói rõ, giữ chặt
+play along | h:hùa theo, giả vờ nghe theo
+play around | h:nghịch, thử tới thử lui
+play down | h:làm giảm nhẹ, xem như chuyện nhỏ
+play out | h:diễn ra, diễn biến || h:thể hiện ra
+plug in | h:cắm điện
+point to | h:chỉ vào || h:cho thấy
+pop in | h:ghé qua một chút
+pour out | h:tuôn ra, rót ra || h:trút (bầu tâm sự)
+press on | h:tiếp tục tiến lên
+prevent from | h:ngăn không cho
+print out | h:in ra
+protect from | h:bảo vệ khỏi
+provide for | h:chu cấp cho, lo cho || h:dự phòng cho
+pull away | h:kéo ra, giằng ra || h:bỏ xa, vượt lên || h:chuyển bánh
+pull back | h:rút lui, lùi lại
+pull out | h:kéo ra, rút ra || h:rút lui, rút khỏi || h:chạy ra (xe, tàu)
+pull up | h:dừng xe || h:kéo lên || h:mở ra, tìm ra (tài liệu, dữ liệu)
+push ahead | h:kiên quyết làm tiếp
+push around | h:bắt nạt, sai khiến
+push back | h:đẩy lùi || h:phản đối || h:hoãn lại
+push for | h:thúc ép, vận động cho
+put back | h:để lại chỗ cũ || h:lùi lại, hoãn
+put down | h:đặt xuống || h:chê bai, hạ thấp || h:ghi vào || h:dẹp yên (nổi dậy) || h:cho chết êm ái (con vật)
+put down to | h:cho là do
+put off | h:hoãn lại || h:làm mất hứng, làm ngại
+put on | h:mặc, đội, đi (giày) || h:bật (nhạc, đèn) || h:tăng (cân) || h:dựng (vở diễn) || h:giả vờ
+put out | h:dập tắt, tắt || h:phát hành, công bố || h:bày ra, đặt ra ngoài || h:làm phiền
+put up | h:dựng lên, treo lên || h:tăng (giá) || h:cho ở nhờ || h:góp, đưa ra (tiền)
+rack up | h:tích luỹ được, gom được (nhiều)
+ramp up | h:đẩy mạnh, tăng nhanh
+range from | h:dao động từ, trải từ
+reach out | h:chìa tay ra || h:liên hệ, tìm cách giúp đỡ
+react to | h:phản ứng với
+read out | h:đọc to lên
+read up on | h:đọc để tìm hiểu về
+recover from | h:hồi phục sau
+refer to | h:nhắc tới, nói đến || h:tham khảo, xem || h:ám chỉ
+reflect on | h:suy ngẫm về
+rein in | h:kiềm chế, siết lại
+resort to | h:phải dùng tới, đành phải
+respond to | h:phản hồi, đáp lại || h:có chuyển biến tốt nhờ (thuốc)
+result from | h:do … gây ra
+result in | h:dẫn đến, gây ra
+rip off | h:chặt chém, lừa tiền || h:xé toạc ra || h:ăn cắp (ý tưởng)
+rise up | h:nổi dậy || h:dâng lên
+roll back | h:cắt giảm, đưa về mức cũ
+roll out | h:tung ra, triển khai || h:cán mỏng
+rule of thumb | h:quy tắc áng chừng, kinh nghiệm chung
+run a risk | h:chấp nhận nguy cơ, liều
+run across | h:tình cờ gặp, bắt gặp
+run after | h:chạy theo, đuổi theo
+run against | h:tranh cử với || h:đi ngược lại
+run away | h:bỏ chạy, bỏ trốn
+run down | h:cạn dần, hết (pin) || h:chê bai || h:cán phải
+run into | h:tình cờ gặp || h:gặp phải (khó khăn) || h:đâm vào || h:lên tới (con số)
+run off | h:chạy mất, bỏ đi || h:in ra (nhiều bản)
+run on | h:chạy bằng (điện, xăng) || h:kéo dài
+run out | h:hết, cạn || h:hết hạn
+run over | h:cán qua, đâm phải || h:xem lướt lại || h:lố giờ
+run the risk | h:chấp nhận nguy cơ, liều
+run through | h:xem nhanh, tập lại một lượt || h:xuyên suốt
+run up | h:để dồn (nợ, hoá đơn)
+rush into | h:vội vàng lao vào
+save up | h:để dành
+scale back | h:thu hẹp, cắt giảm
+scale down | h:thu nhỏ quy mô
+scale up | h:mở rộng quy mô
+screen out | h:sàng lọc bỏ ra
+see to | h:lo liệu, trông nom
+see to it | h:lo sao cho chắc
+send back | h:gửi trả lại
+send out | h:gửi đi, phân phát || h:phát ra, toả ra
+set aside | h:để dành, dành riêng || h:gạt sang một bên
+set off | h:lên đường || h:làm nổ, kích hoạt || h:gây ra || h:làm nổi bật
+set out | h:lên đường || h:bắt tay vào (với mục đích gì) || h:trình bày, bày ra
+set up | h:thiết lập, thành lập || h:lắp đặt, sắp xếp || h:gài bẫy, giăng bẫy
+settle down | h:ổn định cuộc sống || h:lắng xuống, ngồi yên
+settle for | h:đành chấp nhận
+settle in | h:làm quen, ổn định chỗ mới
+settle on | h:quyết định chọn
+settle up | h:thanh toán, trả nợ
+shed light on | h:làm sáng tỏ
+shop around | h:xem nhiều nơi để so giá
+show around | h:dẫn đi tham quan
+show off | h:khoe khoang || h:làm nổi bật
+show up | h:xuất hiện, có mặt || h:lộ rõ ra || h:làm (ai) bẽ mặt
+shut down | h:đóng cửa, ngừng hoạt động || h:tắt (máy tính) || h:khép lòng, không nói nữa
+side with | h:về phe, đứng về phía
+sign in | h:đăng nhập || h:ký tên khi vào
+sign out | h:đăng xuất || h:ký tên khi ra
+sign up | h:đăng ký, ghi danh || h:ký hợp đồng với
+single out | h:chọn riêng ra, chĩa vào
+sink in | h:ngấm dần, được hiểu ra
+sit back | h:ngả lưng, ngồi thư giãn || h:khoanh tay đứng nhìn
+slow down | h:chậm lại, giảm tốc
+smooth over | h:dàn xếp, xoa dịu
+so far | h:cho tới giờ || h:tới mức đó thôi
+so to speak | h:có thể nói là
+soak up | h:hút, thấm (nước) || h:hấp thu, tận hưởng
+sober up | h:tỉnh rượu
+sort of | h:loại, kiểu || h:hơi, đại khái là (văn nói)
+speak up | h:nói to lên || h:lên tiếng, nói thẳng
+spell out | h:giải thích rõ ràng, cặn kẽ || h:đánh vần từng chữ
+split up | h:chia tay || h:chia ra
+spread out | h:trải ra, tản ra
+spring up | h:mọc lên, xuất hiện nhanh
+stack up | h:xếp chồng, chất đống || h:so được với
+stand for | h:viết tắt của, nghĩa là || h:ủng hộ, đại diện cho || h:chịu đựng (dùng với not) || h:ra ứng cử
+stand out | h:nổi bật, dễ nhận ra
+stand up | h:đứng dậy || h:đứng vững (lập luận) || h:cho (ai) leo cây
+start off | h:bắt đầu, khởi hành
+start out | h:khởi đầu, lên đường
+start over | h:làm lại từ đầu
+start up | h:khởi động || h:mở (công ty)
+stay up | h:thức khuya
+stem from | h:bắt nguồn từ
+step back | h:lùi lại; nhìn lại cho khách quan
+step down | h:từ chức || h:bước xuống
+step in | h:can thiệp, vào giúp || h:bước vào
+stick around | h:nán lại, ở lại thêm
+stick out | h:nhô ra || h:nổi bật || h:ráng chịu đến cùng
+stick to | h:giữ vững, bám theo || h:dính vào
+stick together | h:gắn bó, đoàn kết
+stick with | h:tiếp tục dùng, gắn bó với
+stir up | h:khuấy động, gây ra (rắc rối)
+stock up | h:mua trữ
+stop by | h:ghé qua
+straighten out | h:giải quyết ổn thoả, uốn nắn || h:làm cho thẳng
+strike up | h:bắt đầu (trò chuyện, kết bạn)
+strip down | h:tháo rời; cởi đồ || h:lược bỏ còn phần cốt lõi
+stumble upon, stumble across | h:tình cờ bắt gặp
+subscribe to | h:đăng ký theo dõi, đặt mua || h:tán thành (quan điểm)
+succeed in | h:thành công trong việc
+suffer from | h:mắc (bệnh), chịu đựng
+sum up | h:tóm tắt, tổng kết || h:nói lên đúng bản chất
+switch off | h:tắt || h:lơ đãng, ngừng chú ý
+switch over | h:chuyển sang
+take aback | h:làm sửng sốt
+take after | h:giống (cha mẹ, người thân)
+take against | h:đâm ra ghét
+take back | h:lấy lại, mang trả || h:rút lại (lời nói) || h:làm nhớ về (thời xưa)
+take down | h:dỡ xuống, tháo xuống || h:ghi lại || h:hạ gục || h:gỡ bỏ (bài đăng)
+take for granted | h:coi là đương nhiên
+take in | h:hiểu, tiếp thu || h:cưu mang, cho ở nhờ || h:lừa gạt || h:bóp lại (quần áo)
+take it easy | h:cứ thong thả, đừng căng thẳng
+take notes | h:ghi chép
+take off | h:cất cánh || h:cởi ra || h:lên như diều, thành công nhanh || h:nghỉ làm (mấy ngày) || h:rời đi vội
+take on | h:nhận làm, gánh vác || h:tuyển, nhận (người) || h:mang, có thêm (dáng vẻ, ý nghĩa) || h:đấu với
+take out | h:lấy ra, rút ra || h:dẫn (ai) đi chơi, đi ăn || h:vay (tiền), mua (bảo hiểm) || h:triệt hạ
+take over | h:tiếp quản, nắm quyền kiểm soát || h:lấn át, chiếm lấy || h:làm thay, thế chỗ
+take part | h:tham gia
+take part in | h:tham gia vào
+take place | h:xảy ra, diễn ra
+take through | h:giải thích từng bước cho
+take turns | h:thay phiên nhau
+take up | h:bắt đầu (sở thích, công việc) || h:chiếm (chỗ, thời gian) || h:nhận (lời mời, thử thách)
+take up on | h:nhận lời (đề nghị của ai)
+talk down to | h:nói với giọng kẻ cả
+talk through | h:bàn kỹ, giải thích từng bước
+talk to | h:nói chuyện với
+tap into | h:khai thác, tận dụng
+team up | h:hợp sức, lập đội
+tear apart | h:xé nát, làm tan nát
+tear up | h:xé nát || h:phá nát; huỷ (thoả thuận) || h:rưng rưng nước mắt
+tell apart | h:phân biệt được
+the other day | h:hôm nọ, mấy hôm trước
+think about | h:nghĩ về, cân nhắc
+think ahead | h:tính trước
+think back | h:nhớ lại
+think of | h:nghĩ tới || h:nghĩ ra || h:coi là, đánh giá
+think over | h:suy nghĩ kỹ
+think through | h:nghĩ kỹ, cân nhắc thấu đáo
+think twice | h:nghĩ cho kỹ, cân nhắc lại
+throw away | h:vứt đi || h:bỏ phí (cơ hội)
+throw out | h:vứt đi || h:đuổi ra || h:bác bỏ || h:đưa ra (gợi ý)
+tidy up | h:dọn dẹp
+tie in | h:ăn khớp, gắn với
+tip off | h:mật báo
+tire out | h:làm mệt lử
+tone down | h:làm dịu đi, bớt gay gắt || h:làm nhạt bớt (màu)
+top up | h:nạp thêm, rót thêm
+toss out | h:vứt đi || h:bác bỏ
+touch down | h:hạ cánh
+touch on | h:đề cập sơ qua
+touch up | h:sửa sang chút đỉnh, tô lại
+trigger off | h:châm ngòi, gây ra
+trip over | h:vấp phải
+try on | h:mặc thử, đi thử || h:thử lấn lướt
+try out | h:dùng thử, thử || h:thi tuyển (vào đội)
+tune in | h:bắt sóng, đón nghe, đón xem
+turn a corner | h:qua khúc khó khăn, bắt đầu khá lên
+turn around | h:quay lại || h:xoay chuyển tình thế
+turn back | h:quay lại, quay về || h:bắt quay lại
+turn down | h:từ chối || h:vặn nhỏ || h:gập xuống
+turn in | h:nộp || h:đi ngủ || h:giao nộp (cho công an)
+turn off | h:tắt, khoá || h:rẽ khỏi (đường) || h:làm mất hứng
+turn out | h:hoá ra, rốt cuộc là || h:có mặt, tham dự || h:sản xuất ra || h:tắt (đèn)
+turn over | h:lật, trở mình || h:giao nộp, chuyển giao || h:đạt doanh thu
+turn the tables | h:lật ngược thế cờ
+turn to | h:tìm đến, nhờ cậy || h:chuyển sang || h:quay về phía
+turn up | h:xuất hiện, tới nơi || h:vặn to lên || h:được tìm thấy || h:xắn lên (tay áo)
+up to | h:tới, lên tới || h:tuỳ vào (ai quyết định) || h:đang làm, đang mưu tính || h:đủ sức làm
+use up | h:dùng hết
+usher in | h:mở ra (thời kỳ mới) || h:dẫn vào
+verge on | h:gần như là
+wait for | h:chờ, đợi
+wait up | h:thức chờ || h:chờ với
+wake up | h:thức dậy, đánh thức || h:thức tỉnh
+walk in on | h:bước vào bắt gặp
+walk out | h:bỏ ra ngoài, bỏ về || h:đình công || h:bỏ rơi (đi với on)
+warm up | h:khởi động (cơ thể) || h:hâm nóng, ấm lên
+watch out | h:coi chừng, cẩn thận
+water down | h:pha loãng || h:làm nhẹ bớt
+wear down | h:mài mòn || h:làm kiệt sức, làm nhụt chí
+wear out | h:làm mòn, mòn rách || h:làm kiệt sức
+wear thin | h:nhàm dần, cạn dần (kiên nhẫn) || h:mòn dần
+weed out | h:loại bỏ, sàng lọc bỏ
+weigh in | h:góp ý kiến, lên tiếng || h:cân trước trận đấu
+weigh up | h:cân nhắc
+wind down | h:thư giãn, nghỉ ngơi || h:thu hẹp dần rồi ngừng
+wind up | h:rốt cuộc, kết cục là || h:kết thúc || h:lên dây (đồng hồ)
+wipe out | h:xoá sổ, quét sạch || h:làm kiệt sức || h:lau sạch bên trong
+work for | h:làm việc cho || h:hợp với, có hiệu quả với
+work on | h:đang làm, nghiên cứu, cải thiện || h:tìm cách thuyết phục
+work out | h:tìm ra, giải ra || h:tập thể dục || h:diễn ra tốt đẹp || h:vạch ra (kế hoạch)
+work through | h:giải quyết từng bước
+worry about | h:lo lắng về
+wrap up | h:kết thúc, hoàn tất || h:gói lại || h:mặc ấm
+write down | h:ghi lại, chép lại || h:hạ giá trị (tài sản)
+zero in on | h:nhắm thẳng vào, tập trung vào
+zoom in | h:phóng to
+zoom out | h:thu nhỏ
+
+# Cụm cố định: từ nối, trạng ngữ, cụm giới từ
+a couple of | h:hai, một vài
+a great deal of | h:rất nhiều
+a number of | h:một số, nhiều
+above all | h:trên hết, quan trọng nhất
+according to | h:theo, theo như
+across the board | h:đồng loạt, cho mọi trường hợp
+against all odds | h:bất chấp mọi khó khăn
+ahead of time | h:sớm hơn dự định
+all of a sudden | h:bỗng nhiên
+as a matter of fact | h:thật ra
+as a result | h:kết quả là, do đó
+as a whole | h:xét toàn thể, nói chung
+as far as | h:theo như (tôi biết) || h:tới tận
+as for | h:còn về
+as if | h:như thể
+as soon as | h:ngay khi
+as to | h:về (việc gì)
+as usual | h:như thường lệ
+at a glance | h:thoáng nhìn là thấy
+at all | h:chút nào, tí nào
+at all costs | h:bằng mọi giá
+at ease | h:thoải mái, yên tâm
+at first | h:lúc đầu
+at first glance | h:thoạt nhìn
+at large | h:nói chung, toàn thể || h:còn lẩn trốn, chưa bị bắt
+at last | h:cuối cùng thì
+at least | h:ít nhất || h:ít ra thì
+at odds | h:mâu thuẫn, bất hoà
+at once | h:ngay lập tức || h:cùng một lúc
+at present | h:hiện tại
+at risk | h:có nguy cơ, gặp nguy hiểm
+at stake | h:đang bị đe doạ, đang ở thế được mất
+at the end of the day | h:rốt cuộc thì, xét cho cùng || h:cuối ngày
+at the expense of | h:với cái giá là, làm hại đến
+at the mercy of | h:phó mặc cho, hoàn toàn tuỳ thuộc vào
+at the moment | h:lúc này
+at the same time | h:cùng lúc || h:tuy vậy
+at will | h:tuỳ ý
+be used to | h:quen với (theo sau là danh từ, V-ing) || h:được dùng để (theo sau là động từ)
+behind the scenes | h:sau hậu trường, âm thầm
+beside the point | h:lạc đề, không quan trọng
+better off | h:khá hơn, sung túc hơn || h:làm vậy thì tốt hơn
+beyond doubt | h:không còn nghi ngờ gì
+by accident | h:tình cờ, vô ý
+by all means | h:cứ tự nhiên, dĩ nhiên rồi
+by chance | h:tình cờ
+by far | h:hơn hẳn, bỏ xa
+by mistake | h:do nhầm lẫn
+by no means | h:không hề, chẳng chút nào
+by the time | h:vào lúc, tới khi
+by the way | h:nhân tiện
+by virtue of | h:nhờ vào, do
+even if | h:cho dù
+even though | h:mặc dù
+every now and then | h:thỉnh thoảng
+every other | h:cách một (ngày, tuần…) một lần || h:mọi … khác
+except for | h:ngoại trừ
+far from | h:còn lâu mới, không hề || h:xa
+few and far between | h:hiếm hoi
+for example, for instance | h:ví dụ
+for free | h:miễn phí
+for good | h:mãi mãi, vĩnh viễn
+for now | h:tạm thời, lúc này
+for one thing | h:lý do thứ nhất là
+for sure | h:chắc chắn
+for the sake of | h:vì, vì lợi ích của
+for the time being | h:trong lúc này, tạm thời
+from now on | h:từ nay trở đi
+given that | h:xét thấy, vì rằng
+good at | h:giỏi về
+hands-on | a:thực hành, trực tiếp bắt tay làm
+in a hurry | h:đang vội
+in a nutshell | h:nói ngắn gọn
+in a row | h:liên tiếp || h:thành một hàng
+in a sense | h:theo một nghĩa nào đó
+in accordance with | h:theo đúng, phù hợp với
+in addition to | h:ngoài … ra, thêm vào
+in all likelihood | h:rất có thể
+in charge of | h:phụ trách, chịu trách nhiệm về
+in common | h:chung, giống nhau
+in danger | h:gặp nguy hiểm
+in depth | h:chuyên sâu, kỹ lưỡng
+in detail | h:chi tiết
+in effect | h:trên thực tế || h:đang có hiệu lực
+in favor of, in favour of | h:ủng hộ, nghiêng về
+in front of | h:trước mặt, phía trước
+in full swing | h:đang vào guồng, sôi nổi nhất
+in general | h:nói chung
+in hindsight | h:giờ ngẫm lại
+in its infancy | h:còn trong trứng nước, mới phôi thai
+in light of | h:xét theo, do
+in line with | h:phù hợp với, đúng theo
+in need of | h:đang cần
+in other words | h:nói cách khác
+in particular | h:đặc biệt là, nói riêng
+in person | h:trực tiếp, đích thân
+in place | h:đúng chỗ, đã sẵn sàng || h:đang được áp dụng
+in practice | h:trên thực tế, khi áp dụng
+in principle | h:về nguyên tắc
+in progress | h:đang tiến hành
+in question | h:đang được nói tới || h:bị nghi ngờ
+in response to | h:để đáp lại
+in return | h:để đền đáp, đổi lại
+in that case | h:nếu vậy thì
+in the end | h:rốt cuộc, cuối cùng
+in the event of | h:trong trường hợp
+in the face of | h:khi đối mặt với, bất chấp
+in the first place | h:ngay từ đầu
+in the long term | h:về lâu dài
+in the meantime | h:trong lúc đó
+in the middle of | h:ở giữa || h:đang dở (việc gì)
+in theory | h:trên lý thuyết
+in touch | h:giữ liên lạc
+in trouble | h:gặp rắc rối
+in turn | h:lần lượt || h:rồi đến lượt nó
+in view of | h:xét vì
+instead of | h:thay vì
+less and less | h:ngày càng ít
+more often than not | h:thường thì
+needless to say | h:khỏi phải nói
+next to | h:bên cạnh || h:gần như
+no doubt | h:chắc chắn, hẳn là
+no longer | h:không còn … nữa
+no matter | h:bất kể, dù … đi nữa
+no wonder | h:thảo nào
+not only | h:không những
+not to mention | h:chưa kể đến
+now and then | h:thỉnh thoảng
+now that | h:vì nay đã, giờ thì … rồi
+off the top of one's head | h:nói ngay không cần nghĩ kỹ
+on a regular basis | h:đều đặn, thường xuyên
+on account of | h:vì, do
+on average | h:trung bình
+on behalf of | h:thay mặt cho
+on board | h:trên tàu, trên máy bay || h:tham gia, đồng tình
+on call | h:trực, sẵn sàng khi được gọi
+on demand | h:theo yêu cầu
+on duty | h:đang trực, đang làm nhiệm vụ
+on foot | h:đi bộ
+on hold | h:tạm hoãn || h:giữ máy chờ
+on one's way | h:đang trên đường tới
+on purpose | h:cố ý
+on sale | h:đang giảm giá || h:đang được bán
+on schedule | h:đúng tiến độ
+on second thought, on second thoughts | h:nghĩ lại thì
+on the contrary | h:trái lại
+on the go | h:luôn chân luôn tay || h:khi đang di chuyển
+on the ground | h:trên mặt đất || h:tại hiện trường, ngoài thực tế
+on the one hand | h:một mặt thì
+on the rise | h:đang tăng
+on the whole | h:nhìn chung
+on top of | h:trên đỉnh, trên mặt || h:thêm vào đó || h:nắm vững, kiểm soát được
+once and for all | h:dứt điểm, một lần cho xong
+once in a while | h:lâu lâu một lần
+once upon a time | h:ngày xửa ngày xưa
+only if | h:chỉ khi
+other than | h:ngoài, trừ
+out of control | h:mất kiểm soát
+out of date | h:lỗi thời, hết hạn
+out of nowhere | h:không biết từ đâu ra, bất ngờ
+out of order | h:bị hỏng || h:sai thứ tự
+out of place | h:lạc lõng, không đúng chỗ
+out of reach | h:ngoài tầm với
+out of sight | h:khuất tầm mắt
+out of touch | h:mất liên lạc || h:xa rời thực tế
+over and over | h:lặp đi lặp lại
+over time | h:theo thời gian, dần dần
+owing to | h:vì, do
+plenty of | h:nhiều, dư dả
+point of view | h:quan điểm
+prior to | h:trước, trước khi
+pros and cons | h:ưu và nhược điểm
+rather than | h:thay vì, hơn là
+regardless of | h:bất kể
+right away | h:ngay lập tức
+right now | h:ngay bây giờ
+side by side | h:cạnh nhau, sát cánh
+so as to | h:để, nhằm
+so long as | h:miễn là
+so that | h:để, để cho
+step by step | h:từng bước một
+such as | h:như là, chẳng hạn
+the bottom line | h:điều cốt lõi || h:lợi nhuận ròng
+the other way around | h:ngược lại
+time and again | h:hết lần này đến lần khác
+to a certain extent, to some extent | h:ở một mức độ nào đó
+to begin with | h:trước hết || h:ngay từ đầu
+to date | h:cho đến nay
+to say the least | h:nói nhẹ nhất là
+trial and error | h:thử và sai, mày mò
+under control | h:trong tầm kiểm soát
+under pressure | h:chịu áp lực
+under way | h:đang tiến hành
+up to date | h:cập nhật, hiện đại
+used to | h:từng, trước đây hay (nay không còn)
+when it comes to | h:nói đến chuyện
+whether or not | h:có … hay không
+with regard to, with respect to | h:về, liên quan đến
+within reach | h:trong tầm với
+without a doubt | h:không còn nghi ngờ gì
+word of mouth | h:truyền miệng
+worth it | h:đáng
+would rather | h:thà, thích … hơn
+
+# Kết hợp từ và thành ngữ
+a blessing in disguise | h:trong cái rủi có cái may
+a piece of cake | h:dễ như ăn bánh
+back to square one | h:trở lại vạch xuất phát
+back to the drawing board | h:làm lại từ đầu
+bark up the wrong tree | h:nhắm sai hướng, trách nhầm người
+beat around the bush | h:nói vòng vo
+bite off more than you can chew | h:ôm đồm quá sức
+bite the bullet | h:cắn răng chịu, đành làm điều khó
+black and white | h:trắng đen rõ ràng || h:đen trắng (ảnh, phim)
+blow the whistle | h:tố giác sai phạm
+break a leg | h:chúc may mắn (trước khi biểu diễn)
+bring to light | h:đưa ra ánh sáng
+call the shots | h:nắm quyền quyết định
+catch sight of | h:bắt gặp, thoáng thấy
+come into play | h:bắt đầu có tác dụng
+come to terms with | h:chấp nhận (sự thật đau lòng)
+come true | h:thành sự thật
+cost an arm and a leg | h:đắt cắt cổ
+cross that bridge when you come to it | h:tới đâu hay tới đó
+cry over spilt milk | h:tiếc chuyện đã rồi
+cut to the chase | h:nói thẳng vào việc chính
+devil's advocate | h:người cố ý nói ngược để tranh luận
+do one's best | h:cố gắng hết sức
+don't judge a book by its cover | h:đừng trông mặt mà bắt hình dong
+elephant in the room | h:chuyện rành rành mà không ai dám nói
+fall in love | h:yêu, phải lòng
+get one's act together | h:chấn chỉnh lại bản thân
+get out of hand | h:vượt khỏi tầm kiểm soát
+get the ball rolling | h:khởi động cho có đà
+get the hang of | h:nắm được cách làm
+get used to | h:quen dần với
+give birth | h:sinh con
+give rise to | h:làm nảy sinh, gây ra
+give the benefit of the doubt | h:tạm tin, không vội nghi ngờ
+go hand in hand | h:đi đôi với nhau
+go viral | h:lan truyền chóng mặt trên mạng
+have a point | h:nói có lý
+hit the books | h:vùi đầu vào học
+hit the road | h:lên đường
+hit the sack | h:đi ngủ
+hold one's breath | h:nín thở; hồi hộp chờ
+in hot water | h:gặp rắc rối
+in the same boat | h:cùng cảnh ngộ
+it takes two to tango | h:tại anh tại ả, tại cả đôi bên
+jump to conclusions | h:vội kết luận
+keep in mind | h:ghi nhớ, lưu ý
+keep in touch | h:giữ liên lạc
+keep up the good work | h:cứ tiếp tục phát huy nhé
+know by heart, learn by heart | h:thuộc lòng, học thuộc
+learn the ropes | h:học việc, làm quen việc
+let off the hook | h:tha cho, gỡ khỏi rắc rối
+long story short | h:nói tóm lại
+lose sight of | h:quên mất, không còn thấy
+lose weight | h:giảm cân
+make a difference | h:tạo ra khác biệt, có ích
+make a living | h:kiếm sống
+make a mistake | h:mắc lỗi
+make an effort | h:nỗ lực
+make ends meet | h:xoay xở đủ sống
+make fun of | h:chế giễu
+make progress | h:tiến bộ
+make use of | h:tận dụng, sử dụng
+make way | h:nhường chỗ, mở đường
+miss the boat | h:lỡ mất cơ hội
+no pain no gain | h:có khó mới có miếng ăn
+on cloud nine | h:vui như lên tiên
+on the fence | h:lưỡng lự, chưa chọn phe
+once bitten twice shy | h:chim phải tên sợ cành cong
+over the moon | h:sướng rơn
+pay attention | h:chú ý
+pay the price | h:trả giá
+play a role, play a part | h:đóng vai trò
+play it by ear | h:tuỳ cơ ứng biến
+pull oneself together | h:trấn tĩnh lại
+pull strings | h:nhờ vả quen biết, giật dây
+rain on somebody's parade | h:làm mất vui
+raise awareness | h:nâng cao nhận thức
+see eye to eye | h:đồng quan điểm
+see the light | h:hiểu ra
+set the stage | h:dọn đường, tạo tiền đề
+sleep on it | h:để mai hẵng quyết
+speak of the devil | h:vừa nhắc đã tới
+stand a chance | h:có cơ may
+steal the show | h:giật hết sự chú ý
+take a break | h:nghỉ một lát
+take a chance | h:đánh liều, thử vận may
+take a toll | h:gây tổn hại dần dần
+take action | h:hành động, có biện pháp
+take advantage of | h:tận dụng || h:lợi dụng
+take care of | h:chăm sóc || h:lo liệu
+take effect | h:có hiệu lực, phát huy tác dụng
+take its toll | h:gây tổn hại dần dần
+take notice | h:để ý
+take pride in | h:tự hào về
+take responsibility | h:chịu trách nhiệm
+take steps | h:có biện pháp
+take the lead | h:dẫn đầu, đi đầu
+take time | h:mất thời gian || h:dành thời gian
+the ball is in your court | h:giờ tới lượt bạn quyết
+the best of both worlds | h:được cả đôi đường
+think outside the box | h:nghĩ khác lối mòn
+time flies | h:thời gian trôi nhanh thật
+turn a blind eye | h:nhắm mắt làm ngơ
+turn a deaf ear | h:giả điếc, làm ngơ
+twist of fate | h:sự trớ trêu của số phận
+under the table | h:lén lút, ngầm || h:dưới gầm bàn
+up in the air | h:chưa ngã ngũ
+wake-up call | h:hồi chuông cảnh tỉnh || h:cuộc gọi đánh thức
+white lie | h:lời nói dối vô hại
+wild goose chase | h:cuộc tìm kiếm vô ích
+with a grain of salt | h:dè dặt, không tin hẳn
+work against the clock | h:chạy đua với thời gian
+you name it | h:cái gì cũng có
+your guess is as good as mine | h:tôi cũng chịu, chẳng biết hơn gì bạn

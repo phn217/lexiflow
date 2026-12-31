@@ -1,0 +1,66 @@
+.top {
+  display: flex; align-items: center; gap: 6px; max-width: 1240px; margin: 0 auto; padding: 14px clamp(16px, 4vw, 44px);
+}
+.brand { text-decoration: none; margin-right: 14px; border-radius: 6px; }
+.wordmark { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-size: 25px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+.wordmark svg, .wordmark img { flex: none; }
+.top nav { display: flex; gap: 2px; margin-right: auto; }
+.top nav a { padding: 9px 12px; color: var(--ink-soft); font-weight: 560; text-decoration: none; border-radius: var(--radius); }
+.top nav a .icon { display: none; }
+.top nav a:hover { color: var(--ink); background: var(--paper-sunk); }
+.top nav a[aria-current] { color: var(--ink); background: none; text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--violet); text-underline-offset: 7px; }
+.top .icon-btn { position: relative; }
+.top .icon-btn[aria-current] { color: var(--violet); }
+
+.quick { display: flex; align-items: center; gap: 8px; width: 190px; padding: 0 10px; color: var(--ink-soft); border-bottom: 1.5px solid var(--ink-faded); }
+.quick:focus-within { border-color: var(--violet); color: var(--ink); }
+.quick .icon { width: 17px; height: 17px; }
+.quick input { flex: 1; min-width: 0; height: 36px; padding: 0; background: none; border: 0; outline: 0; }
+.quick input::placeholder { color: var(--ink-soft); opacity: 1; }
+.quick input::-webkit-search-cancel-button { display: none; }
+.quick kbd { font: 500 13px/1 var(--font-ui); padding: 3px 7px; border: 1px solid var(--line); border-radius: 5px; }
+.quick:focus-within kbd { visibility: hidden; }
+
+.lamp-on { color: light-dark(#8a5d00, var(--lamp)); }
+.lamp-on .icon path { fill: var(--lamp); }
+.sync-alert { position: absolute; top: 7px; right: 7px; width: 9px; height: 9px; border-radius: 50%; background: var(--alert); border: 2px solid var(--paper); box-sizing: content-box; }
+
+main:focus, main:focus-visible { outline: 0; }
+.page { max-width: 1240px; margin: 0 auto; padding: 26px clamp(16px, 4vw, 44px) 96px; }
+.page-narrow { max-width: 820px; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 30; padding: 10px 16px; background: var(--violet); color: var(--on-violet); border-radius: var(--radius); }
+.skip:focus { top: 10px; }
+
+.toaster { position: fixed; z-index: 40; left: 0; right: 0; bottom: 24px; display: grid; justify-items: center; pointer-events: none; padding: 0 12px; }
+.toast { display: flex; align-items: center; gap: 14px; max-width: 100%; padding: 6px 6px 6px 18px; background: var(--ink); color: var(--paper); border-radius: 0 12px 12px 12px; box-shadow: var(--shadow); pointer-events: auto; }
+.toast-action { white-space: nowrap; padding: 8px 4px; font-weight: 650; color: light-dark(#ffd76a, #4d21b3); text-decoration: underline; text-underline-offset: 3px; }
+.toast-close { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; opacity: 0.75; }
+.toast-close:hover { opacity: 1; }
+.toast-close .icon { width: 16px; height: 16px; }
+@media (prefers-reduced-motion: no-preference) {
+  .toast { animation: toast 0.18s ease-out; }
+  @keyframes toast { from { translate: 0 14px; opacity: 0; } }
+}
+
+@media (max-width: 980px) {
+  .quick { width: 150px; }
+  .top nav a { padding-inline: 9px; }
+  .brand { margin-right: 6px; }
+}
+/* Điện thoại: các mục chính xuống cạnh dưới, trong tầm ngón cái. */
+@media (max-width: 800px) {
+  .top { padding-block: 10px; }
+  .brand { margin-right: auto; }
+  .quick { flex: 1; width: auto; min-width: 0; max-width: 220px; }
+  .quick kbd { display: none; }
+  .top nav {
+    position: fixed; z-index: 20; inset: auto 0 0; margin: 0; gap: 0; justify-content: space-around; padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
+    background: var(--paper); border-top: 1px solid var(--line);
+  }
+  .top nav a { flex: 1; display: grid; justify-items: center; gap: 2px; padding: 7px 2px 5px; font-size: 12.5px; line-height: 1.2; }
+  .top nav a .icon { display: block; width: 23px; height: 23px; }
+  .top nav a[aria-current] { color: var(--violet); text-decoration: none; }
+  .top nav a:hover { background: none; }
+  .toaster { bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .page { padding-top: 14px; padding-bottom: 120px; }
+}

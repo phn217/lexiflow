@@ -1,0 +1,24 @@
+.tutor > h1 { margin-bottom: 8px; }
+.story-words { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.story-words legend { width: 100%; margin-bottom: 8px; padding: 0; font-weight: 600; }
+.story-words label { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; font-size: 19px; cursor: pointer; }
+.story-words input:not(:checked) + span { color: var(--ink-soft); }
+.story .field { max-width: 460px; }
+.practice-word + p { margin-top: 10px; }
+.story-past li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+
+.practice-word { display: flex; align-items: center; gap: 6px; font-size: clamp(38px, 6vw, 58px); font-weight: 560; line-height: 1.1; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.practice textarea { font-size: 19px; }
+.practice-result { gap: 10px; padding: 18px 20px; background: var(--paper-sunk); border-radius: 0 16px 16px 16px; }
+.practice-result .en { font-size: 19px; line-height: 1.5; }
+
+.chat { display: grid; gap: 18px; }
+.chat-openers { display: grid; gap: 8px; }
+.chat-openers button { text-align: left; }
+.chat-log { display: grid; gap: 18px; font-family: var(--font-ui); font-size: inherit; line-height: 1.6; }
+.bubble { display: grid; gap: 8px; max-width: 62ch; overflow-wrap: anywhere; }
+.bubble-user { justify-self: end; padding: 10px 16px; background: var(--paper-sunk); border-radius: 14px 14px 0 14px; }
+.chat-form { position: sticky; bottom: 0; display: flex; align-items: end; gap: 10px; padding: 10px 0; background: var(--paper); }
+.chat-form textarea { resize: none; min-height: 46px; max-height: 40dvh; padding-block: 11px; }
+.chat-form .btn { min-height: 46px; padding: 0 15px; }
+@media (max-width: 800px) { .chat-form { bottom: 66px; } }

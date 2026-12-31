@@ -1,0 +1,27 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "lexiflow",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+
+  // Bản web được phục vụ thẳng từ đây, không tốn lượt chạy mã. Chỉ /api/* mới chạy mã.
+  "assets": { "directory": "../web/dist", "run_worker_first": ["/api/*"] },
+
+  // Không cần điền database_id: wrangler tự tìm cơ sở dữ liệu theo tên.
+  "d1_databases": [{ "binding": "DB", "database_name": "lexiflow", "migrations_dir": "migrations" }],
+
+  // Chặn gọi dồn dập: tối đa 20 lần một phút cho mỗi việc nhạy cảm, tính theo mạng hoặc theo tài khoản.
+  "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }],
+
+  // Dọn mã ghép máy hết hạn và số liệu cũ, 3 giờ 17 sáng giờ Việt Nam.
+  "triggers": { "crons": ["17 20 * * *"] },
+
+  "vars": {
+    // Số lượt AI một ngày: cho mỗi tài khoản, và cho cả máy chủ. Con số sau là trần hoá đơn AI của bạn, nâng lên khi có nhiều người dùng.
+    "AI_DAILY_LIMIT": "50",
+    "AI_TOTAL_DAILY_LIMIT": "100"
+  }
+
+  // Muốn dùng AI miễn phí của Cloudflare, không cần khoá riêng, thì bỏ hai dấu gạch ở dòng dưới rồi triển khai lại.
+  // , "ai": { "binding": "AI" }
+}

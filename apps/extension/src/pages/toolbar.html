@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mực</title>
+    <link rel="stylesheet" href="./toolbar.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#" id="home"><img src="/icons/icon-48.png" width="28" height="28" alt="" /> Mực</a>
+      <button type="button" class="link" id="settings">Cài đặt</button>
+    </header>
+    <form id="search">
+      <input type="search" id="query" lang="en" placeholder="Tra từ" aria-label="Tra một từ hoặc cụm từ tiếng Anh" autocomplete="off" autocapitalize="off" spellcheck="false" />
+    </form>
+    <div id="result"></div>
+    <section id="due" aria-live="polite"></section>
+    <section id="here" aria-live="polite"></section>
+    <script type="module" src="./toolbar.ts"></script>
+  </body>
+</html>

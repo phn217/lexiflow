@@ -1,0 +1,11 @@
+.recap-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+.recap-head h1 { font-size: clamp(38px, 6vw, 64px); }
+.recap-head h1 .soft { font-weight: 400; }
+.recap-head nav { display: flex; }
+.recap-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 400px); gap: 34px clamp(32px, 7vw, 110px); align-items: start; }
+.recap-story { display: grid; gap: 0.75em; max-width: 22em; font-size: clamp(23px, 2.9vw, 33px); line-height: 1.32; letter-spacing: -0.012em; text-wrap: pretty; }
+.recap-story b { font-weight: 720; }
+.recap-story .en { font-size: 1.04em; }
+.recap-poster canvas { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 0 18px 18px 18px; }
+.recap-poster figcaption { margin-top: 14px; font-size: 14.5px; }
+@media (max-width: 900px) { .recap-main { grid-template-columns: minmax(0, 1fr); } }

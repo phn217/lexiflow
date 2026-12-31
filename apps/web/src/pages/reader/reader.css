@@ -1,0 +1,62 @@
+.paste { display: grid; gap: 14px; }
+.paste textarea { min-height: 190px; padding: 18px 20px; font-size: 18px; line-height: 1.65; border-radius: 0 16px 16px 16px; resize: vertical; }
+.docs li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 4px 20px; min-height: 54px; border-bottom: 1px solid var(--line); }
+.docs li > a, .docs li > .link { justify-self: start; font-size: 18px; font-weight: 580; overflow-wrap: anywhere; }
+.docs li > .link.en { font-weight: 540; font-size: 19px; }
+.docs + p { margin-top: 14px; }
+
+.reader { display: grid; grid-template-columns: minmax(0, 68ch) minmax(280px, 340px); justify-content: space-between; gap: 24px clamp(32px, 6vw, 88px); align-items: start; }
+.reader-head { position: relative; margin-bottom: 26px; padding-right: 96px; }
+.reader-head h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 560; line-height: 1.14; overflow-wrap: anywhere; }
+.reader-head p { margin-top: 10px; }
+.reader-tools { position: absolute; right: 0; top: 4px; display: flex; }
+.reader-tools span { font-weight: 650; line-height: 1; }
+.reader-text { line-height: 1.75; }
+.paragraph { position: relative; padding-bottom: 1.35em; content-visibility: auto; contain-intrinsic-size: auto 180px; }
+/* Nút trợ giúp chỉ hiện khi rê chuột hoặc tab tới, để không chen vào lúc đang đọc. */
+/* Nằm gọn trong khoảng trống giữa hai đoạn. */
+.paragraph-help { position: absolute; left: 0; bottom: 3px; color: var(--violet); font: 500 14px/1.4 var(--font-ui); text-decoration: underline; text-underline-offset: 3px; opacity: 0; }
+.paragraph:hover .paragraph-help, .paragraph-help:focus-visible { opacity: 1; }
+@media (hover: none) { .paragraph-help { opacity: 0.8; } }
+.help { display: grid; gap: 8px; margin-top: 10px; padding: 14px 18px; background: var(--paper-sunk); border-radius: 0 14px 14px 14px; font-size: 0.9em; line-height: 1.65; }
+.help [lang='vi'], .help[lang='vi'] { font-family: var(--font-ui); }
+.help .origin { font-size: 13.5px; }
+
+.reader > aside { position: sticky; top: 20px; }
+.coverage { display: grid; gap: 14px; }
+.coverage h2 { font-size: 24px; line-height: 1.2; }
+.gaps li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.gaps li > p:nth-child(2) { grid-row: 2; font-size: 14.5px; line-height: 1.4; }
+.gaps li > :last-child { grid-area: 1 / 2 / 3; align-self: center; font-size: 15px; }
+.gaps b { font-size: 18px; font-weight: 560; }
+.gaps a { text-decoration: none; color: var(--ink-soft); }
+.gap-actions { display: flex; gap: 14px; }
+.coverage-curve { margin-top: 6px; }
+.coverage-curve svg { width: 100%; touch-action: pan-y; }
+.coverage-curve figcaption { min-height: 3em; margin-top: 6px; }
+.coverage-curve .curve-dot { stroke: var(--paper); }
+
+.quiz { display: grid; gap: 14px; margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); }
+.questions { display: grid; gap: 30px; counter-reset: q; }
+.questions > li > .en { font-size: 19px; line-height: 1.5; }
+.question-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; margin-top: 12px; }
+.question-options button { padding: 10px 14px; border: 1px solid var(--ink-faded); border-radius: var(--radius); line-height: 1.4; }
+.question-options button:hover:not(:disabled) { border-color: var(--violet); }
+.question-options button:disabled { opacity: 0.6; }
+.question-options .is-right:disabled { opacity: 1; border-color: var(--violet); box-shadow: inset 0 0 0 1px var(--violet); font-weight: 620; }
+.question-options .is-wrong:disabled { opacity: 1; border-color: var(--alert); text-decoration: line-through; text-decoration-color: var(--alert); }
+.question-why { display: grid; gap: 4px; margin-top: 12px; padding-left: 14px; border-left: 3px solid var(--lamp); }
+.question-why .en { font-size: 16px; color: var(--ink-soft); }
+.reader-foot { margin-top: 44px; gap: 22px; }
+
+@media (max-width: 1000px) {
+  .reader { grid-template-columns: minmax(0, 1fr); }
+  .reader > aside { position: static; order: -1; padding: 12px 16px; background: var(--paper-sunk); border-radius: 0 14px 14px 14px; }
+  .reader > aside > details[open] > summary { margin-bottom: 14px; }
+  .reader > aside summary { font-size: 16px; font-weight: 600; color: var(--ink); }
+}
+@media (max-width: 600px) {
+  .docs li { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 0; }
+  .docs li > .soft { grid-row: 2; font-size: 14.5px; }
+  .docs li > .icon-btn { grid-area: 1 / 2 / 3; }
+}

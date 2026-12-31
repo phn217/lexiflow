@@ -1,0 +1,14 @@
+{
+  "name": "@lexiflow/store",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@lexiflow/core": "*",
+    "@lexiflow/dictionary": "*",
+    "dexie": "^4.4.7"
+  }
+}

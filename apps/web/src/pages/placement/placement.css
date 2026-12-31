@@ -1,0 +1,19 @@
+.placement h1 { margin-bottom: 8px; }
+.placement-words { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 22px 0 30px; }
+/* Từ chưa bấm là mực nhạt, bấm vào thì mực thấm đậm. */
+.placement-words button { padding: 5px 9px; font-size: clamp(25px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.02em; color: color-mix(in oklab, var(--ink) 52%, var(--paper)); border-radius: 8px; }
+.placement-words button:hover { background: var(--paper-sunk); }
+.placement-words [aria-pressed='true'] { color: var(--ink); text-decoration: underline 3px var(--violet); text-underline-offset: 0.18em; }
+@media (prefers-reduced-motion: no-preference) { .placement-words button { transition: color 0.18s; } }
+.placement-done { position: sticky; bottom: 0; padding: 14px 0; background: linear-gradient(transparent, var(--paper) 26%); }
+@media (max-width: 800px) { .placement-done { bottom: 66px; } }
+
+.placement-bands { display: grid; gap: 10px; margin: 14px 0 10px; }
+.placement-bands > div { display: grid; grid-template-columns: 168px 1fr; gap: 4px 18px; align-items: baseline; }
+.placement-bands dt { font-size: 14px; }
+.placement-bands dd { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 20px; }
+.placement-bands button { padding: 3px 0; color: color-mix(in oklab, var(--ink) 52%, var(--paper)); }
+.placement-bands button.is-known { color: var(--ink); }
+.placement-save { margin-top: 18px; }
+.placement-bands button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+@media (max-width: 600px) { .placement-bands > div { grid-template-columns: 1fr; } }

@@ -1,0 +1,6 @@
+# Luôn xuống dòng kiểu LF, kể cả trên Windows: dữ liệu từ điển được đọc theo từng dòng.
+* text=auto eol=lf
+*.png binary
+
+# Tệp do máy dựng ra, không cần hiện khi xem thay đổi.
+packages/dictionary/data/** linguist-generated=true

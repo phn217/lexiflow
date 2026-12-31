@@ -1,0 +1,13 @@
+{
+  "name": "@lexiflow/design",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.3",
+    "@fontsource-variable/literata": "^6.0.3"
+  }
+}

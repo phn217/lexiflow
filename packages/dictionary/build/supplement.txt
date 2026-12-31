@@ -1,0 +1,4400 @@
+# Phần biên tập riêng của dự án: bù từ mà Wiktionary tiếng Việt bị trống nghĩa,
+# và đưa nghĩa thông dụng ngày nay lên trước nghĩa cổ.
+# Cú pháp: từ | loại:nghĩa || loại:nghĩa   (n danh, v động, a tính, r trạng, p giới, c liên, o đại, d hạn định, i thán, h cụm, b viết tắt, m tên riêng);
+# nhiều từ chung một nghĩa thì cách nhau bằng dấu phẩy.
+table | n:cái bàn || n:bảng (số liệu) || v:hoãn bàn (Mỹ); đưa ra bàn (Anh)
+problem | n:vấn đề, khó khăn || n:bài toán
+white | a:trắng || n:màu trắng; lòng trắng (trứng)
+machine | n:máy, máy móc
+baby | n:em bé, trẻ sơ sinh || n:cưng (cách gọi thân mật)
+invitation | n:lời mời; thiệp mời
+opera | n:nhạc kịch, opera
+visa | n:thị thực, visa
+stove | n:bếp, bếp lò
+fur | n:lông thú; bộ lông
+gonna | b:sắp, sẽ (going to, văn nói)
+wanna | b:muốn (want to, văn nói)
+gotta | b:phải (have got to, văn nói)
+kinda | b:hơi, khá là (kind of, văn nói)
+his | d:của anh ấy, của ông ấy || o:cái của anh ấy
+hers | o:cái của cô ấy, cái của bà ấy
+ours | o:cái của chúng ta, cái của chúng tôi
+theirs | o:cái của họ, cái của chúng
+these | d:những … này || o:những cái này
+those | d:những … kia, những … đó || o:những người, những cái
+which | d:nào || o:cái mà, điều mà
+whose | d:của ai || o:mà … của họ, của nó
+should | v:nên, cần phải || v:hẳn là, chắc là
+himself | o:chính anh ấy; tự mình (nam)
+herself | o:chính cô ấy; tự mình (nữ)
+yourself | o:chính bạn; tự bạn
+oneself | o:chính mình, bản thân mình
+ourselves | o:chính chúng ta; tự chúng ta
+off | r:đi, rời khỏi; tắt || p:khỏi, cách || a:hỏng, bị huỷ
+towards | p:về phía, hướng tới || p:đối với
+ok | a:được, ổn || i:được rồi, đồng ý
+new | a:mới
+single | a:đơn, chỉ một || a:độc thân || n:đĩa đơn; vé một chiều
+latest | a:mới nhất, gần đây nhất
+opera house | n:nhà hát opera
+neighbor | n:hàng xóm, láng giềng
+neighboring | a:lân cận, bên cạnh
+neighborhood | n:khu phố, khu dân cư; vùng lân cận
+neighbourhood | n:khu phố, khu dân cư; vùng lân cận
+harbor | n:bến cảng || v:nuôi giữ (ý nghĩ); che giấu
+organise | v:tổ chức, sắp xếp
+organisation | n:tổ chức, cơ quan || n:sự sắp xếp
+organized | a:có tổ chức, ngăn nắp
+memorize | v:học thuộc lòng, ghi nhớ
+facilities | n:cơ sở vật chất, tiện nghi
+facility | n:cơ sở, trang thiết bị || n:tài khéo, sự dễ dàng
+fireplace | n:lò sưởi
+workplace | n:nơi làm việc
+teamwork | n:tinh thần đồng đội, làm việc nhóm
+teammate | n:đồng đội
+lifestyle | n:lối sống
+nightlife | n:các hoạt động giải trí về đêm
+nightclub | n:hộp đêm
+hometown | n:quê, thành phố quê nhà
+soundtrack | n:nhạc phim
+haircut | n:việc cắt tóc; kiểu tóc
+teen | n:thiếu niên || a:tuổi teen
+teenage | a:thuộc tuổi thiếu niên
+worldwide | r:trên toàn thế giới || a:toàn cầu
+worldview | n:thế giới quan
+countrywide | r:trên cả nước
+citywide | a:toàn thành phố
+wartime | n:thời chiến
+storyteller | n:người kể chuyện
+guidebook | n:sách hướng dẫn du lịch
+backpacking | n:du lịch bụi
+hiking | n:đi bộ đường dài, leo núi
+programming | n:việc lập trình
+coaching | n:sự huấn luyện, kèm cặp
+counseling | n:sự tư vấn (tâm lý)
+catering | n:dịch vụ nấu và phục vụ tiệc
+catalog | n:danh mục, catalô
+categorization | n:sự phân loại
+checkout | n:quầy thanh toán || n:sự trả phòng
+blogger | n:người viết blog
+bestseller | n:sách bán chạy nhất
+burger | n:bánh kẹp thịt, bơ-gơ
+cafe | n:quán cà phê
+rainforest | n:rừng mưa nhiệt đới
+rainstorm | n:mưa bão, mưa lớn
+seawater | n:nước biển
+soybean | n:đậu nành
+teaspoon | n:thìa cà phê
+tablespoon | n:thìa canh
+tablecloth | n:khăn trải bàn
+sweatshirt | n:áo nỉ dài tay
+tracksuit | n:bộ đồ thể thao
+stopwatch | n:đồng hồ bấm giờ
+wristwatch | n:đồng hồ đeo tay
+ferryboat | n:phà
+firewall | n:tường lửa
+genome | n:bộ gen
+showcase | v:giới thiệu, trưng bày (điểm mạnh) || n:dịp trình diễn; tủ trưng bày
+shortlist | n:danh sách rút gọn || v:đưa vào danh sách rút gọn
+giveaway | n:quà tặng miễn phí || n:dấu hiệu để lộ
+takeaway | n:đồ ăn mang về || n:điểm chính cần nhớ
+takeoff | n:sự cất cánh
+unease | n:sự bất an, cảm giác không yên
+rebound | v:bật lại; phục hồi || n:sự phục hồi
+reconsider | v:cân nhắc lại, xem xét lại
+downsize | v:cắt giảm nhân sự, thu hẹp quy mô
+judgement | n:sự đánh giá, phán đoán || n:phán quyết
+licence | n:giấy phép, bằng
+eco | b:thân thiện với môi trường, sinh thái
+bio | n:tiểu sử ngắn || b:sinh học
+known | a:được biết đến, đã biết
+given | p:xét đến, với điều kiện là || a:đã cho, cho trước
+fried | a:rán, chiên
+frozen | a:đông lạnh; đóng băng
+boiled | a:luộc
+broken | a:vỡ, hỏng, gãy
+hidden | a:ẩn, bị giấu
+lost | a:bị lạc; bị mất; thua
+dressed | a:mặc quần áo, ăn mặc
+drunk | a:say rượu
+worn | a:mòn, sờn cũ
+stuck | a:mắc kẹt, bị kẹt
+swollen | a:sưng
+forbidden | a:bị cấm
+proven | a:đã được chứng minh
+proposed | a:được đề xuất
+amazed | a:kinh ngạc
+amused | a:thấy buồn cười, thích thú
+bored | a:chán, buồn chán
+bothered | a:bận tâm, phiền lòng
+damaged | a:bị hư hại
+devastated | a:suy sụp, đau khổ tột cùng
+experienced | a:có kinh nghiệm
+exhausted | a:kiệt sức
+fascinated | a:bị cuốn hút, mê mẩn
+impressed | a:ấn tượng, thán phục
+infected | a:bị nhiễm (bệnh, virus)
+inspired | a:được truyền cảm hứng
+motivated | a:có động lực
+petrified | a:sợ chết khiếp
+shocked | a:bị sốc
+shaken | a:bàng hoàng, chấn động
+stressed | a:căng thẳng, bị áp lực
+thrilled | a:vô cùng phấn khích
+tanned | a:rám nắng
+twisted | a:méo mó, xoắn lại; bệnh hoạn
+estimated | a:ước tính
+compromised | a:bị xâm phạm, bị tổn hại
+contested | a:gây tranh cãi, bị tranh giành
+centralized | a:tập trung (quản lý)
+impoverished | a:nghèo khó, bị bần cùng hoá
+attuned | a:quen với, nhạy với
+deliberately | r:cố ý, có chủ đích
+emotionally | r:về mặt cảm xúc
+electronically | r:bằng phương tiện điện tử
+exclusively | r:chỉ riêng, độc quyền
+increasingly | r:ngày càng
+negatively | r:theo hướng tiêu cực
+patiently | r:một cách kiên nhẫn
+permanently | r:vĩnh viễn, lâu dài
+possessed | a:bị ám, bị nhập
+potentially | r:có khả năng, có thể
+skillfully | r:một cách khéo léo
+strongly | r:mạnh mẽ, kịch liệt
+temporarily | r:tạm thời
+traditionally | r:theo truyền thống
+urgently | r:khẩn cấp, gấp
+unmistakably | r:rõ ràng, không thể nhầm lẫn
+structurally | r:về mặt cấu trúc
+contextually | r:theo ngữ cảnh
+marginally | r:hơi, ở mức không đáng kể
+methodologically | r:về mặt phương pháp luận
+physiologically | r:về mặt sinh lý
+superficially | r:nhìn bề ngoài, hời hợt
+subtly | r:một cách tinh tế, khó nhận ra
+unequivocally | r:dứt khoát, không mập mờ
+tacitly | r:một cách ngầm hiểu
+wryly | r:một cách châm biếm nhẹ
+collaborative | a:mang tính hợp tác, cộng tác
+confrontational | a:có tính đối đầu
+counterproductive | a:phản tác dụng
+regulatory | a:thuộc về quản lý, điều tiết
+revelatory | a:hé lộ điều mới, gây ngỡ ngàng
+archival | a:thuộc lưu trữ
+burgeoning | a:đang phát triển nhanh
+unsustainable | a:không bền vững
+sustainably | r:một cách bền vững
+appalling | a:kinh khủng, tồi tệ
+uninspiring | a:tẻ nhạt, không gây hứng thú
+criteria | n:tiêu chí (số nhiều của criterion)
+stimuli | n:các tác nhân kích thích
+norms | n:chuẩn mực, quy phạm
+wares | n:hàng hoá bày bán
+antics | n:trò hề, hành vi lố bịch
+rudiments | n:kiến thức sơ đẳng
+adrenaline | n:adrenaline, hoóc-môn kích thích
+physicality | n:tính thể chất, sự va chạm cơ thể
+characterisation | n:sự khắc hoạ nhân vật; sự mô tả đặc điểm
+refurbishment | n:sự tân trang
+elitist | a:mang tính tinh hoa chủ nghĩa
+unnerve | v:làm mất bình tĩnh, làm bất an
+daydream | v:mơ màng, mơ mộng || n:giấc mơ ban ngày
+issue | n:vấn đề || v:ban hành, phát hành || n:số (báo, tạp chí)
+weird | a:kỳ lạ, kỳ quặc
+crazy | a:điên, điên rồ || a:say mê, cuồng
+times | n:lần; thời đại || p:nhân (phép nhân)
+trying | a:khó chịu, thử thách lòng kiên nhẫn
+might | v:có thể, có lẽ || n:sức mạnh, quyền lực
+damn | i:chết tiệt || v:nguyền rủa
+bother | v:làm phiền; bận tâm || n:điều phiền phức
+frank | a:thẳng thắn, thành thật
+scene | n:cảnh (phim, kịch); hiện trường || n:cảnh tượng
+certain | a:chắc chắn || d:nào đó, nhất định
+relax | v:thư giãn, nghỉ ngơi || v:nới lỏng
+involved | a:có liên quan, tham gia || a:rắc rối, phức tạp
+engine | n:động cơ, máy
+grand | a:hoành tráng, lộng lẫy || a:lớn, chính
+gay | a:đồng tính (nam) || a:vui vẻ (nghĩa cũ)
+freak | n:người lập dị; người cuồng || v:hoảng sợ (freak out)
+bunch | n:nhóm, đám; chùm, bó
+fellow | a:đồng nghiệp, cùng cảnh || n:anh chàng || n:nghiên cứu sinh, hội viên
+claim | v:khẳng định, cho rằng || n:lời khẳng định, tuyên bố || v:đòi, yêu cầu quyền lợi
+approach | n:cách tiếp cận, phương pháp || v:tiến lại gần; tiếp cận
+commander | n:chỉ huy, người chỉ huy
+nut | n:quả hạch, hạt || n:đai ốc || n:người gàn dở
+awful | a:tồi tệ, kinh khủng
+dump | v:đổ, vứt bỏ || n:bãi rác || v:bỏ rơi (người yêu)
+scare | v:làm sợ, doạ || n:nỗi sợ, sự hoảng hốt
+credit | n:tín dụng || n:công lao, sự ghi nhận || n:tín chỉ (môn học)
+click | v:nhấp chuột || n:tiếng lách cách
+fantastic | a:tuyệt vời || a:kỳ ảo, khó tin
+plate | n:cái đĩa || n:tấm, mảng
+united | a:thống nhất, đoàn kết
+honestly | r:thành thật, thật lòng mà nói
+text | n:văn bản || v:nhắn tin || n:tin nhắn
+dumb | a:ngu ngốc || a:câm
+tip | n:mẹo, lời khuyên || n:tiền boa || n:đầu mút, chóp
+bust | v:phá, bắt quả tang || n:tượng bán thân
+surgery | n:phẫu thuật
+rip | v:xé, làm rách
+community | n:cộng đồng
+fancy | a:cầu kỳ, sang trọng || v:thích, muốn
+tour | n:chuyến tham quan, chuyến lưu diễn || v:đi tham quan
+tire | v:làm mệt || n:lốp xe (Mỹ)
+grave | n:mộ || a:nghiêm trọng
+option | n:lựa chọn, phương án
+chip | n:chip, vi mạch || n:khoai tây chiên || n:mảnh vỡ
+barely | r:chỉ vừa đủ, hầu như không
+growing | a:ngày càng tăng, đang phát triển
+christian | a:thuộc Kitô giáo || n:người theo Kitô giáo
+cast | n:dàn diễn viên || v:tuyển vai; ném, quăng
+pity | n:lòng thương hại || n:điều đáng tiếc
+regular | a:thường xuyên, đều đặn || a:bình thường, cỡ vừa
+studio | n:phòng thu, trường quay; xưởng vẽ || n:căn hộ một phòng
+boot | n:giày ống, bốt || v:khởi động (máy tính)
+apply | v:nộp đơn, ứng tuyển || v:áp dụng || v:bôi, thoa
+badly | r:tệ, kém || r:rất, vô cùng (cần, muốn)
+boom | n:sự bùng nổ, thời kỳ phát triển nhanh || v:bùng nổ || n:tiếng nổ trầm
+scratch | v:cào, gãi || n:vết xước || h:(from scratch) từ đầu, từ con số không
+prime | a:chính, hàng đầu || n:thời kỳ đỉnh cao || n:số nguyên tố
+snap | v:gãy đánh tách; cáu gắt || v:chụp nhanh || n:tiếng tách
+pie | n:bánh nướng có nhân
+stink | v:bốc mùi hôi || n:mùi hôi thối
+pride | n:niềm tự hào, lòng kiêu hãnh || n:bầy (sư tử)
+available | a:có sẵn, sẵn có || a:rảnh
+theme | n:chủ đề, đề tài
+schedule | n:lịch trình, thời gian biểu || v:lên lịch
+junior | a:cấp dưới, ít thâm niên; trẻ hơn
+senior | a:cấp cao, thâm niên; lớn tuổi hơn || n:sinh viên năm cuối (Mỹ)
+flash | n:ánh chớp, tia loé || v:loé sáng, vụt qua
+decent | a:tử tế, đàng hoàng; khá ổn
+trash | n:rác, đồ bỏ đi
+tap | v:gõ nhẹ, chạm || n:vòi nước
+nasty | a:khó chịu, xấu xa; kinh tởm
+expose | v:phơi bày, để lộ || v:cho tiếp xúc với
+stake | n:cổ phần, phần lợi ích || n:tiền cược; cọc || h:(at stake) đang bị đe doạ
+sneak | v:lẻn, lén lút || n:kẻ lén lút
+engaged | a:đã đính hôn || a:đang tham gia, đang bận
+gorgeous | a:lộng lẫy, tuyệt đẹp
+id | b:giấy tờ tuỳ thân; mã định danh
+chill | v:thư giãn (thân mật); làm lạnh || n:sự ớn lạnh
+sheet | n:tờ, tấm || n:ga trải giường
+bump | v:va, đụng phải || n:chỗ sưng; ổ gà
+gee | i:ôi chao
+embarrassing | a:đáng xấu hổ, ngượng ngùng
+inch | n:inch (2,54 cm)
+version | n:phiên bản || n:cách kể, cách hiểu
+terrific | a:tuyệt vời
+pitch | n:bài chào hàng, lời thuyết phục || n:cao độ (âm thanh) || n:sân bóng || v:ném; trình bày ý tưởng
+locate | v:xác định vị trí || v:đặt tại, nằm ở
+flip | v:lật, tung
+dirt | n:bụi bẩn, đất
+recommend | v:khuyên dùng, đề xuất, giới thiệu
+crawl | v:bò, trườn; đi rất chậm
+wallet | n:cái ví
+script | n:kịch bản || n:chữ viết || n:đoạn mã lệnh
+massive | a:khổng lồ, to lớn
+stretch | v:kéo căng, duỗi || n:khoảng, dải
+refer | v:nhắc đến, đề cập || v:tham khảo || v:giới thiệu, chuyển đến
+log | n:nhật ký, bản ghi || n:khúc gỗ || v:ghi lại; đăng nhập (log in)
+swell | v:sưng lên, phồng lên
+turtle | n:con rùa
+civil | a:dân sự || a:lịch sự
+session | n:buổi, phiên
+sock | n:tất, vớ
+terribly | r:vô cùng, rất || r:rất tệ
+bum | n:kẻ lang thang, kẻ lười || n:mông (Anh)
+considering | p:xét đến, tính đến
+gym | n:phòng tập thể dục
+choke | v:nghẹn, ngạt thở; bóp nghẹt
+clinic | n:phòng khám
+fetch | v:đi lấy về, tìm nạp
+hop | v:nhảy lò cò, nhảy
+vice | n:thói xấu, tệ nạn || a:phó (vice president)
+routine | n:thói quen hằng ngày, lịch trình quen thuộc || a:thường lệ
+regard | v:coi như, xem là || n:sự quan tâm, kính trọng
+adopt | v:áp dụng, chọn theo || v:nhận con nuôi
+mount | v:trèo lên; gắn vào || v:tăng dần
+lean | v:nghiêng, dựa vào || a:gầy; tinh gọn
+shed | v:rụng, trút bỏ; toả (ánh sáng) || n:nhà kho, lán
+tag | n:nhãn, thẻ || v:gắn thẻ
+booth | n:gian hàng, quầy; buồng
+fee | n:phí, lệ phí
+awkward | a:ngượng ngùng, khó xử || a:vụng về
+pro | n:dân chuyên nghiệp || n:ưu điểm (pros and cons)
+con | n:nhược điểm (pros and cons) || v:lừa đảo || n:trò lừa
+determined | a:quyết tâm
+packed | a:chật kín, đông nghẹt || a:đóng gói sẵn
+lap | n:đùi (khi ngồi) || n:vòng đua
+atmosphere | n:bầu không khí || n:khí quyển
+commission | n:hoa hồng (tiền) || n:uỷ ban || v:đặt làm, uỷ thác
+native | a:bản xứ, bản địa || n:người bản xứ
+kit | n:bộ dụng cụ, bộ đồ nghề
+smooth | a:mịn, nhẵn; suôn sẻ
+heel | n:gót chân; gót giày
+annoying | a:phiền phức, gây khó chịu
+laundry | n:đồ giặt; việc giặt giũ
+pan | n:cái chảo
+lousy | a:tồi, dở tệ
+assignment | n:bài tập được giao; nhiệm vụ
+expense | n:chi phí, khoản chi
+uncomfortable | a:không thoải mái, khó chịu
+farewell | n:lời từ biệt || i:tạm biệt
+lick | v:liếm
+relief | n:sự nhẹ nhõm || n:cứu trợ
+engagement | n:sự tham gia, sự gắn kết || n:lễ đính hôn || n:cuộc hẹn
+bounce | v:nảy lên, bật lại
+ad | b:quảng cáo
+severe | a:nghiêm trọng, nặng; khắc nghiệt
+drain | v:rút cạn, làm kiệt sức || n:ống thoát nước
+lemon | n:quả chanh vàng
+vessel | n:tàu thuyền || n:mạch (máu) || n:bình chứa
+technically | r:về mặt kỹ thuật; nói đúng ra thì
+creepy | a:rợn người, đáng sợ
+meanwhile | r:trong khi đó
+drawer | n:ngăn kéo
+junk | n:đồ bỏ đi, rác || n:thuyền mành
+typical | a:điển hình, tiêu biểu
+soda | n:nước ngọt có ga
+sandy | a:có cát, như cát
+entry | n:lối vào; sự gia nhập || n:mục (từ điển, nhật ký) || n:bài dự thi
+serial | a:hàng loạt; nối tiếp || n:truyện, phim dài kỳ
+fabulous | a:tuyệt vời, lộng lẫy
+plug | n:phích cắm; nút || v:cắm vào, bịt lại
+mall | n:trung tâm mua sắm
+label | n:nhãn mác || v:dán nhãn, gán cho là
+constantly | r:liên tục, không ngừng
+nicely | r:một cách tốt đẹp, ổn thoả
+fond | a:thích, yêu mến (fond of)
+jersey | n:áo thi đấu; áo len
+gig | n:buổi diễn; công việc ngắn hạn
+rap | n:nhạc rap || v:gõ nhanh; đọc rap
+cruise | n:chuyến du thuyền || v:đi với tốc độ đều
+promotion | n:sự thăng chức || n:khuyến mãi, quảng bá
+pace | n:nhịp độ, tốc độ || n:bước chân
+grip | n:sự nắm chặt, kiểm soát || v:nắm chặt
+reservation | n:sự đặt chỗ || n:sự e ngại, dè dặt
+announcement | n:thông báo
+fuss | n:sự ồn ào, làm quá lên || v:rối rít, làm ầm ĩ
+lame | a:nhạt nhẽo, tệ (thân mật) || a:què
+euro | n:đồng euro
+tragic | a:bi thảm, bi kịch
+foul | a:hôi hám, bẩn thỉu || n:lỗi (thể thao)
+gum | n:kẹo cao su || n:lợi, nướu
+packing | n:việc đóng gói, xếp đồ
+clip | n:đoạn phim ngắn || n:cái kẹp || v:cắt, xén
+lighter | n:bật lửa || a:nhẹ hơn, sáng hơn
+cricket | n:môn cricket || n:con dế
+solo | a:một mình || n:màn độc diễn
+rubber | n:cao su
+specifically | r:cụ thể là; dành riêng cho
+glow | v:phát sáng dịu || n:ánh sáng dịu
+confront | v:đối mặt, đương đầu
+gallery | n:phòng trưng bày, phòng tranh
+bolt | n:bu-lông; then cửa || n:tia chớp || v:chạy vụt đi
+excitement | n:sự phấn khích, hào hứng
+sweater | n:áo len
+disgrace | n:sự ô nhục, nỗi nhục
+trailer | n:đoạn giới thiệu phim || n:xe moóc
+marked | a:rõ rệt || a:được đánh dấu
+tan | n:làn da rám nắng || v:phơi nắng cho rám da
+pale | a:nhợt nhạt, xanh xao; nhạt màu
+stack | n:chồng, xếp chồng || v:xếp chồng
+corrupt | a:tham nhũng, đồi bại || v:làm hỏng
+wizard | n:phù thuỷ (nam) || n:bậc thầy
+dash | v:lao đi, chạy vội || n:dấu gạch ngang || n:một chút
+dated | a:lỗi thời || a:có ghi ngày
+evolve | v:tiến hoá, phát triển dần
+pickle | n:dưa muối, dưa chua
+keen | a:háo hức, say mê || a:nhạy bén, sắc sảo
+dull | a:buồn tẻ, chán || a:cùn; xỉn màu
+destination | n:điểm đến
+tender | a:mềm; dịu dàng || n:sự đấu thầu
+estimate | v:ước tính || n:con số ước tính
+sunset | n:hoàng hôn
+risky | a:mạo hiểm, nhiều rủi ro
+resort | n:khu nghỉ dưỡng || v:phải dùng đến (resort to)
+recovery | n:sự phục hồi, bình phục
+neat | a:gọn gàng || a:hay, tuyệt (Mỹ)
+panel | n:nhóm chuyên gia, hội đồng || n:tấm, bảng (điều khiển)
+breeze | n:gió nhẹ || n:việc dễ dàng
+helpless | a:bất lực, không tự lo được
+strictly | r:một cách nghiêm ngặt; hoàn toàn
+vain | a:tự phụ, phù phiếm || a:vô ích (in vain)
+addict | n:người nghiện
+verdict | n:phán quyết
+rally | n:cuộc mít tinh || v:tập hợp; hồi phục
+entitle | v:cho quyền được || v:đặt tên, đặt đầu đề
+conviction | n:niềm tin vững chắc || n:sự kết án
+engineering | n:ngành kỹ thuật
+tricky | a:khó xử lý, rắc rối || a:xảo quyệt
+genetic | a:thuộc về di truyền
+undo | v:hoàn tác, làm lại như cũ; cởi, tháo
+vet | n:bác sĩ thú y || v:kiểm tra kỹ lưỡng
+depression | n:bệnh trầm cảm || n:suy thoái kinh tế
+honesty | n:sự trung thực
+disappoint | v:làm thất vọng
+toll | n:phí cầu đường || n:số thương vong, thiệt hại
+barbecue | n:tiệc nướng, đồ nướng
+gap | n:khoảng cách, lỗ hổng
+presentation | n:bài thuyết trình || n:cách trình bày
+prescription | n:đơn thuốc
+spite | n:sự ác ý, thù hằn || h:(in spite of) mặc dù
+entertain | v:giải trí, làm vui || v:tiếp đãi
+tremendous | a:to lớn, khủng khiếp; tuyệt vời
+healing | n:sự chữa lành
+barrier | n:rào cản, chướng ngại
+shocking | a:gây sốc, chấn động
+mortgage | n:khoản vay thế chấp mua nhà
+greedy | a:tham lam
+zip | n:khoá kéo || v:kéo khoá; nén tệp
+fare | n:giá vé, tiền xe
+bun | n:bánh bao, bánh mì tròn || n:búi tóc
+fabric | n:vải || n:kết cấu, nền tảng
+unlikely | a:khó có khả năng xảy ra
+generate | v:tạo ra, sinh ra
+lighting | n:sự chiếu sáng, ánh sáng
+balcony | n:ban công
+poverty | n:sự nghèo đói
+diaper | n:tã, bỉm
+rash | a:hấp tấp, thiếu suy nghĩ || n:phát ban
+rhyme | n:vần || v:ăn vần với
+variety | n:sự đa dạng, nhiều loại || n:giống, loại
+annual | a:hằng năm, thường niên
+stew | n:món hầm || v:hầm
+gown | n:áo choàng, váy dài dự tiệc
+dolphin | n:cá heo
+flaw | n:thiếu sót, khuyết điểm
+courtesy | n:sự lịch sự, nhã nhặn
+runner | n:người chạy bộ, vận động viên chạy
+slim | a:mảnh mai; mỏng manh (cơ hội)
+grasp | v:nắm chặt; hiểu rõ || n:sự hiểu biết, nắm bắt
+embarrass | v:làm xấu hổ, làm ngượng
+harmony | n:sự hài hoà, hoà hợp
+shiny | a:bóng loáng, sáng bóng
+shorts | n:quần soóc, quần đùi
+scissors | n:cái kéo
+sensible | a:hợp lý, biết điều
+distraction | n:điều gây xao nhãng
+grill | v:nướng || n:vỉ nướng
+obsession | n:nỗi ám ảnh, sự say mê quá mức
+acquaintance | n:người quen
+prop | n:đạo cụ || v:chống đỡ
+ignorant | a:thiếu hiểu biết, không biết
+salvation | n:sự cứu rỗi
+subtle | a:tinh tế, khó nhận ra
+caption | n:chú thích ảnh, phụ đề
+impose | v:áp đặt, bắt phải chịu
+carrier | n:hãng vận chuyển, nhà mạng || n:người mang mầm bệnh
+ambitious | a:tham vọng
+scramble | v:trèo, tranh giành vội vã || v:xáo trộn; bác (trứng)
+breakdown | n:sự hỏng hóc, suy sụp || n:bảng phân tích chi tiết
+tablet | n:máy tính bảng || n:viên thuốc
+deadline | n:hạn chót
+skate | v:trượt băng, trượt patin || n:giày trượt
+impulse | n:sự bốc đồng, thôi thúc
+satisfaction | n:sự hài lòng, thoả mãn
+strand | n:sợi, tao || v:làm mắc kẹt
+tackle | v:giải quyết, xử lý (vấn đề khó) || v:chặn bóng, vật ngã || n:dụng cụ
+pause | v:tạm dừng || n:sự tạm nghỉ
+glance | v:liếc nhìn || n:cái liếc
+rebuild | v:xây dựng lại
+heavenly | a:tuyệt trần, như thiên đường
+pointless | a:vô nghĩa, vô ích
+outsider | n:người ngoài cuộc
+queer | a:thuộc cộng đồng LGBT || a:kỳ quặc (nghĩa cũ)
+outrageous | a:quá đáng, thái quá
+mentor | n:người hướng dẫn, cố vấn
+utter | a:hoàn toàn || v:thốt ra
+prosecute | v:truy tố, khởi tố
+boost | v:thúc đẩy, tăng cường || n:sự thúc đẩy
+disconnect | v:ngắt kết nối || n:sự thiếu gắn kết
+loneliness | n:sự cô đơn
+salon | n:tiệm làm tóc, làm đẹp
+temptation | n:sự cám dỗ
+slash | v:cắt giảm mạnh; rạch || n:dấu gạch chéo
+edition | n:ấn bản, phiên bản
+disposal | n:sự vứt bỏ, xử lý (rác) || h:(at your disposal) tuỳ bạn sử dụng
+thoughtful | a:chu đáo, ân cần || a:trầm ngâm
+diving | n:môn lặn, nhảy cầu
+aisle | n:lối đi giữa các dãy (ghế, kệ hàng)
+caller | n:người gọi điện
+primitive | a:nguyên thuỷ, thô sơ
+foreman | n:quản đốc, đốc công
+freezer | n:tủ đông
+thoroughly | r:kỹ lưỡng, triệt để
+porch | n:hiên nhà
+specialty | n:món đặc sản; chuyên môn
+peculiar | a:kỳ lạ || a:đặc thù, riêng có (peculiar to)
+clutch | v:nắm chặt || n:côn xe, bộ ly hợp
+mend | v:sửa, vá
+overwhelming | a:quá lớn, choáng ngợp, áp đảo
+amuse | v:làm buồn cười, mua vui
+overtime | n:giờ làm thêm || r:ngoài giờ
+glimpse | n:cái nhìn thoáng qua || v:thoáng thấy
+depressing | a:gây chán nản, ảm đạm
+confuse | v:làm bối rối, nhầm lẫn
+addiction | n:chứng nghiện
+spicy | a:cay, nhiều gia vị
+sheer | a:tuyệt đối, hoàn toàn || a:dốc đứng; mỏng tang
+rental | n:việc cho thuê, tiền thuê
+unemployed | a:thất nghiệp
+stun | v:làm choáng, làm sững sờ
+premises | n:cơ sở, khuôn viên (nhà đất) || n:các tiền đề
+zoom | v:phóng to, thu phóng; lao vút
+aged | a:ở độ tuổi; già
+reassure | v:trấn an, làm yên lòng
+fascinate | v:mê hoặc, cuốn hút
+squash | v:đè bẹp || n:quả bí || n:môn bóng quần
+fossil | n:hoá thạch
+superb | a:tuyệt vời, xuất sắc
+sponge | n:miếng bọt biển
+overlap | v:chồng chéo, trùng nhau || n:phần trùng nhau
+rational | a:hợp lý, có lý trí
+nursery | n:nhà trẻ; phòng trẻ nhỏ || n:vườn ươm
+tame | a:đã thuần hoá, hiền || v:thuần hoá
+infant | n:trẻ sơ sinh, trẻ nhỏ
+mash | v:nghiền nát
+scooter | n:xe tay ga; xe trượt
+dusty | a:đầy bụi
+batch | n:đợt, mẻ, lô
+relay | v:truyền lại, chuyển tiếp || n:chạy tiếp sức
+swift | a:nhanh chóng, mau lẹ
+juvenile | a:thuộc vị thành niên || n:trẻ vị thành niên
+gadget | n:thiết bị nhỏ, đồ công nghệ
+idle | a:nhàn rỗi, không hoạt động || v:để không
+plunge | v:lao xuống, giảm mạnh || n:sự lao xuống
+qualify | v:đủ điều kiện, đủ tư cách
+specialize | v:chuyên về
+roughly | r:khoảng, xấp xỉ || r:một cách thô bạo
+capsule | n:viên nang; khoang (tàu vũ trụ)
+coverage | n:phạm vi bao phủ || n:sự đưa tin || n:phạm vi bảo hiểm
+console | v:an ủi || n:máy chơi game; bảng điều khiển
+chunk | n:khúc, mảng lớn, phần
+irony | n:sự mỉa mai, trớ trêu
+contempt | n:sự khinh miệt
+formality | n:thủ tục, hình thức || n:sự trang trọng
+allegation | n:lời cáo buộc
+grim | a:ảm đạm, u ám; nghiệt ngã
+funky | a:lạ mắt, cá tính || a:có mùi lạ
+indulge | v:chiều theo, tự cho phép hưởng thụ
+architecture | n:kiến trúc
+devotion | n:sự tận tuỵ, sùng kính
+blur | v:làm mờ || n:vệt mờ
+intrude | v:xâm phạm, xen vào
+queue | n:hàng người xếp chờ || v:xếp hàng
+quarantine | n:sự cách ly || v:cách ly
+arouse | v:khơi dậy, gợi lên
+crisp | a:giòn; sắc nét || n:khoai tây chiên lát (Anh)
+fiddle | v:nghịch, loay hoay || n:đàn viôlông
+frustration | n:sự bực bội, thất vọng
+jumper | n:áo len chui đầu (Anh)
+teller | n:giao dịch viên ngân hàng || n:người kể
+quiz | n:bài kiểm tra ngắn; câu đố
+exquisite | a:tinh xảo, thanh tú
+vanity | n:tính phù phiếm, tự phụ
+seminar | n:hội thảo chuyên đề
+batter | v:đánh liên tiếp || n:bột nhão để chiên
+bronze | n:đồng thiếc; huy chương đồng
+demo | n:bản dùng thử, buổi trình diễn mẫu || n:cuộc biểu tình
+evaluation | n:sự đánh giá
+divert | v:chuyển hướng, làm lệch
+recess | n:giờ ra chơi, giờ nghỉ || n:hốc tường
+clarify | v:làm rõ, giải thích rõ
+soar | v:bay vút lên, tăng vọt
+germ | n:vi trùng, mầm bệnh || n:mầm mống
+civilisation | n:nền văn minh
+closure | n:sự đóng cửa || n:cảm giác khép lại, thanh thản
+saloon | n:quán rượu (Mỹ); xe sedan (Anh)
+hover | v:lơ lửng; di chuột lên trên
+tuition | n:học phí || n:việc dạy kèm
+bumper | n:cản xe || a:bội thu
+trek | n:chuyến đi bộ dài vất vả || v:đi bộ đường dài
+cocoa | n:ca cao
+membership | n:tư cách thành viên
+grin | v:cười toe || n:nụ cười toe toét
+grab | v:chộp lấy, vớ lấy
+resilient | a:kiên cường, có sức bật, phục hồi nhanh || a:đàn hồi
+resilience | n:sức bật, khả năng phục hồi, sự kiên cường
+robust | a:vững chắc, mạnh mẽ, bền bỉ
+leverage | v:tận dụng || n:đòn bẩy, lợi thế
+insight | n:sự hiểu biết sâu sắc, góc nhìn mới
+outcome | n:kết quả, hệ quả
+framework | n:khung, khuôn khổ; bộ khung phần mềm
+feature | n:tính năng, đặc điểm || v:có sự góp mặt của, nêu bật
+impact | n:tác động, ảnh hưởng || v:tác động đến
+concern | n:mối lo ngại || v:liên quan đến; làm lo lắng
+challenge | n:thử thách, thách thức || v:thách thức, phản biện
+trend | n:xu hướng
+feedback | n:phản hồi, góp ý
+context | n:ngữ cảnh, bối cảnh
+assess | v:đánh giá
+significant | a:đáng kể, quan trọng; có ý nghĩa (thống kê)
+device | n:thiết bị
+platform | n:nền tảng || n:sân ga; bục
+network | n:mạng, mạng lưới || v:kết nối, tạo quan hệ
+server | n:máy chủ || n:người phục vụ
+browser | n:trình duyệt web
+cloud | n:đám mây || n:điện toán đám mây
+app | n:ứng dụng (phần mềm)
+online | a:trực tuyến || r:trên mạng
+offline | a:ngoại tuyến, không có mạng
+email | n:thư điện tử, email || v:gửi email
+website | n:trang web
+internet | n:mạng internet
+software | n:phần mềm
+hardware | n:phần cứng || n:đồ ngũ kim
+interface | n:giao diện
+update | v:cập nhật || n:bản cập nhật
+upgrade | v:nâng cấp || n:bản nâng cấp
+download | v:tải xuống || n:bản tải về
+upload | v:tải lên
+default | n:mặc định || v:vỡ nợ
+bug | n:lỗi phần mềm || n:con bọ || v:làm phiền
+deploy | v:triển khai
+release | v:phát hành, công bố; thả ra || n:bản phát hành
+scale | n:quy mô, thang đo || v:mở rộng quy mô || n:cái cân
+startup | n:công ty khởi nghiệp
+pipeline | n:quy trình xử lý nối tiếp || n:đường ống
+dataset | n:tập dữ liệu
+database | n:cơ sở dữ liệu
+algorithm | n:thuật toán
+input | n:đầu vào; ý kiến đóng góp || v:nhập (dữ liệu)
+output | n:đầu ra, sản lượng
+baseline | n:mức cơ sở để so sánh
+benchmark | n:chuẩn đối sánh || v:đo chuẩn
+trade-off | n:sự đánh đổi
+bias | n:sự thiên lệch, định kiến
+evidence | n:bằng chứng
+hypothesis | n:giả thuyết
+literature | n:văn học || n:các công trình nghiên cứu liên quan
+survey | n:khảo sát || v:khảo sát, xem xét tổng quát
+review | n:bài đánh giá, sự xem lại || v:ôn lại, xem lại
+argue | v:lập luận, cho rằng || v:tranh cãi
+address | n:địa chỉ || v:giải quyết, xử lý (vấn đề) || v:phát biểu trước
+account | n:tài khoản || v:giải thích; chiếm (account for)
+subject | n:chủ đề; môn học || n:đối tượng (nghiên cứu) || a:phải chịu (subject to)
+application | n:ứng dụng || n:đơn xin, đơn ứng tuyển || n:sự áp dụng
+environment | n:môi trường
+sustainable | a:bền vững
+consumer | n:người tiêu dùng
+overall | a:tổng thể, chung || r:nhìn chung
+comprehensive | a:toàn diện, đầy đủ
+novel | n:tiểu thuyết || a:mới lạ
+abstract | n:bản tóm tắt (bài báo khoa học) || a:trừu tượng
+conduct | v:tiến hành, thực hiện || n:hạnh kiểm, cách cư xử
+derive | v:bắt nguồn từ; rút ra
+emerge | v:nổi lên, xuất hiện
+enhance | v:nâng cao, cải thiện
+ensure | v:đảm bảo
+facilitate | v:tạo điều kiện, làm cho dễ dàng
+implement | v:triển khai, thực hiện || n:dụng cụ
+indicate | v:chỉ ra, cho thấy
+involve | v:bao gồm, liên quan đến
+maintain | v:duy trì || v:khẳng định
+obtain | v:đạt được, có được
+perceive | v:nhận thấy, cho là
+require | v:đòi hỏi, yêu cầu
+reveal | v:tiết lộ, cho thấy
+undergo | v:trải qua
+overlook | v:bỏ sót, không để ý || v:nhìn ra (từ trên cao)
+overwhelm | v:làm choáng ngợp, quá tải
+struggle | v:vật lộn, chật vật || n:cuộc đấu tranh
+thrive | v:phát triển mạnh
+ultimately | r:cuối cùng, suy cho cùng
+eventually | r:cuối cùng, rốt cuộc
+actually | r:thực ra
+literally | r:theo nghĩa đen; thật sự
+apparently | r:hình như, có vẻ như
+nevertheless | r:tuy nhiên, dù vậy
+furthermore | r:hơn nữa
+whereas | c:trong khi, ngược lại
+despite | p:mặc dù, bất chấp
+although | c:mặc dù
+therefore | r:vì vậy, do đó
+find out | h:phát hiện, tìm ra
+come up with | h:nghĩ ra, đưa ra (ý tưởng)
+deal with | h:xử lý, giải quyết
+end up | h:rốt cuộc, kết cục là
+get along | h:hoà thuận
+get over | h:vượt qua (cú sốc, bệnh)
+get rid of | h:loại bỏ, tống khứ
+keep up with | h:theo kịp
+look forward to | h:mong đợi, háo hức chờ
+make up for | h:bù đắp cho
+point out | h:chỉ ra
+put up with | h:chịu đựng
+rely on | h:dựa vào, phụ thuộc vào
+run out of | h:hết, cạn
+sort out | h:giải quyết, sắp xếp ổn thoả
+take into account | h:tính đến, cân nhắc
+as well as | h:cũng như
+due to | h:do, bởi vì
+in terms of | h:xét về mặt
+on the other hand | h:mặt khác
+once in a blue moon | h:năm thì mười hoạ, rất hiếm khi
+under the weather | h:hơi mệt, không khoẻ
+hit the nail on the head | h:nói trúng phóc
+the tip of the iceberg | h:phần nổi của tảng băng
+cut corners | h:làm ẩu, đi đường tắt
+on the same page | h:cùng hiểu như nhau, đồng quan điểm
+game changer | n:thứ làm thay đổi cục diện
+state of the art | h:hiện đại nhất, tối tân
+
+# Từ A1–A2 hay gặp
+you | o:bạn, anh, chị, ông, bà; các bạn
+be | v:là; thì; ở || v:(be + V-ing) đang || v:(be + V3) bị, được
+the | d:(mạo từ xác định) cái, con, người… đã biết rõ
+to | p:đến, tới || p:để (to + động từ) || p:cho, với (ai)
+it | o:nó; điều đó, việc đó
+of | p:của || p:về; trong số; bằng (chất liệu)
+do | v:làm || v:(trợ động từ trong câu hỏi và câu phủ định)
+in | p:trong, ở trong; ở (nơi chốn) || p:vào (tháng, năm, mùa) || r:vào, ở trong nhà
+have | v:có || v:(have + V3) đã, vừa, từng || v:(have to) phải || v:ăn, uống, dùng
+we | o:chúng ta, chúng tôi
+he | o:anh ấy, ông ấy, cậu ấy, hắn
+get | v:nhận được, có được, lấy || v:trở nên || v:đến, tới (nơi nào) || v:hiểu
+for | p:cho, dành cho || p:để (mục đích); vì || p:trong (khoảng thời gian) || c:vì, bởi vì
+on | p:trên || p:vào (ngày) || p:về (chủ đề) || r:tiếp tục; đang bật
+your | d:của bạn, của anh, của chị; của các bạn
+not | r:không
+so | c:nên, vì vậy || r:quá, đến mức; rất || r:như vậy, cũng vậy
+there | r:ở đó, đằng kia || o:(there is, there are) có
+come | v:đến, tới; lại đây
+she | o:cô ấy, bà ấy, chị ấy
+out | r:ra ngoài; ở ngoài || r:hết; tắt
+up | r:lên; ở trên || p:lên trên
+at | p:ở, tại || p:lúc, vào lúc || p:vào, nhằm vào
+him | o:anh ấy, ông ấy, cậu ấy (tân ngữ)
+say | v:nói; cho biết, bảo rằng || n:quyền có ý kiến
+now | r:bây giờ, lúc này
+well | r:tốt, giỏi || a:khoẻ || i:à, ừm, thôi được || n:cái giếng
+her | o:cô ấy, bà ấy (tân ngữ) || d:của cô ấy, của bà ấy
+good | a:tốt, hay, giỏi, ngoan || n:điều tốt, điều có lợi
+look | v:nhìn, xem || v:trông có vẻ || n:cái nhìn; vẻ ngoài
+take | v:lấy, cầm; mang theo; đưa đi || v:mất (thời gian) || v:nhận, chấp nhận
+as | c:khi, trong khi; vì; như || p:như, với tư cách là || r:(as … as) bằng, như
+let | v:để, cho phép || v:(let's) chúng ta hãy
+make | v:làm, làm ra, tạo ra || v:khiến, làm cho; bắt || n:nhãn hiệu
+who | o:ai || o:người mà
+yes | i:vâng, có, đúng
+an | d:một (đứng trước nguyên âm)
+okay | i:được, ừ || a:ổn, được
+us | o:chúng ta, chúng tôi (tân ngữ)
+would | v:sẽ (trong quá khứ hoặc điều giả định) || v:muốn (lời mời, yêu cầu lịch sự) || v:thường (thói quen trong quá khứ)
+them | o:họ, chúng (tân ngữ)
+thing | n:thứ, vật, đồ; điều, việc
+really | r:thật sự || r:rất || i:thật à?
+some | d:một vài, một số; một ít
+hey | i:này, ê
+down | r:xuống; ở dưới || p:xuống; dọc theo || a:buồn, chán
+leave | v:rời đi, rời khỏi || v:để lại, bỏ lại || n:kỳ nghỉ phép
+over | p:trên, phía trên; hơn; qua || r:xong, kết thúc; lần nữa
+guy | n:anh chàng, gã; người
+please | i:làm ơn, xin vui lòng || v:làm hài lòng
+thank | v:cảm ơn
+any | d:bất kỳ, bất cứ; (câu hỏi, câu phủ định) nào, chút nào
+stop | v:dừng lại, ngừng || v:ngăn chặn || n:điểm dừng, trạm dừng
+sir | n:thưa ngài, thưa ông
+put | v:đặt, để
+their | d:của họ, của chúng
+maybe | r:có lẽ, có thể
+great | a:tuyệt vời || a:to lớn, vĩ đại
+away | r:đi khỏi, rời xa; cách (bao xa)
+girl | n:cô gái, bé gái, con gái
+than | c:hơn (dùng khi so sánh)
+always | r:luôn luôn, lúc nào cũng
+place | n:nơi, chỗ, địa điểm || v:đặt, để
+play | v:chơi || v:đóng vai, diễn || n:vở kịch || n:sự vui chơi
+kid | n:đứa trẻ, trẻ con || v:đùa || n:con dê non
+bring | v:mang đến, đem theo, đưa đến
+ever | r:từng, bao giờ (trong câu hỏi) || r:từ trước đến nay
+old | a:già; cũ || a:(bao nhiêu) tuổi
+boy | n:cậu bé, con trai
+nice | a:tốt, đẹp, dễ chịu; tử tế
+hello | i:xin chào; a lô
+fine | a:ổn, khoẻ, tốt || a:mịn, mảnh, tinh tế || n:tiền phạt || v:phạt tiền
+someone | o:ai đó, một người nào đó
+course | n:khoá học, môn học || n:hướng đi, tiến trình || n:món (trong bữa ăn) || n:sân (gôn); đường đua
+own | a:của riêng mình || v:sở hữu
+bad | a:xấu, tệ, dở
+turn | v:quay, xoay; rẽ || v:trở nên, biến thành || n:lượt
+head | n:cái đầu || n:người đứng đầu || v:đi về phía; đứng đầu
+miss | v:nhớ (ai) || v:lỡ, bỏ lỡ; trượt || n:cô (đứng trước tên)
+next | a:tiếp theo, kế tiếp; tới, sau || r:sau đó
+hi | i:chào
+watch | v:xem, theo dõi || v:trông chừng, coi chừng || n:đồng hồ đeo tay
+child | n:đứa trẻ, trẻ em; con
+already | r:đã, rồi
+send | v:gửi; cử đi
+seem | v:dường như, có vẻ
+pretty | a:xinh, xinh xắn || r:khá, khá là
+used | a:đã qua sử dụng, cũ || a:quen (với việc gì) || v:(used to) đã từng, trước đây thường
+such | d:như thế, như vậy || d:quá, thật là
+yet | r:chưa; (câu hỏi) đã … chưa || c:nhưng, thế mà
+hard | a:khó, vất vả || a:cứng || r:chăm chỉ, hết sức; mạnh
+tomorrow | r:ngày mai
+everyone | o:mọi người, tất cả mọi người
+myself | o:chính tôi; tự tôi
+suppose | v:cho rằng, nghĩ là; giả sử || v:(be supposed to) phải, có nhiệm vụ
+doctor | n:bác sĩ || n:tiến sĩ
+fire | n:lửa; đám cháy || v:sa thải, đuổi việc || v:bắn, nổ súng
+true | a:đúng, thật
+fall | v:rơi, ngã; giảm xuống || n:mùa thu (Mỹ) || n:cú ngã; sự sụt giảm
+soon | r:sớm, chẳng bao lâu nữa
+deal | n:thoả thuận, giao dịch || v:(deal with) giải quyết, xử lý || v:chia (bài); buôn bán
+hit | v:đánh, đập, va vào || n:bài hát, bộ phim rất thành công
+probably | r:có lẽ, rất có thể
+order | v:gọi món, đặt hàng || n:thứ tự; trật tự || n:mệnh lệnh; đơn hàng || v:ra lệnh
+stuff | n:đồ đạc, thứ, mấy thứ || v:nhồi, nhét
+body | n:cơ thể, thân thể || n:thi thể || n:tổ chức, cơ quan; khối
+set | v:đặt, để; thiết lập || n:bộ (đồ vật) || v:(mặt trời) lặn
+save | v:cứu || v:tiết kiệm, để dành || v:lưu (dữ liệu)
+everybody | o:mọi người
+its | d:của nó
+cut | v:cắt || v:cắt giảm || n:vết cắt, vết đứt
+whatever | o:bất cứ điều gì, dù là gì || i:sao cũng được
+moment | n:khoảnh khắc, lúc, chốc lát
+dear | a:thân mến; yêu quý || i:ôi trời
+anyway | r:dù sao thì; dẫu thế nào
+somebody | o:ai đó, một người nào đó
+hate | v:ghét, căm ghét || n:sự căm ghét
+trouble | n:rắc rối, phiền phức, khó khăn || v:làm phiền, làm lo lắng
+power | n:sức mạnh; quyền lực || n:điện, năng lượng
+ring | n:chiếc nhẫn; vòng || v:reo, rung chuông; gọi điện
+mr | n:ông (đứng trước tên)
+almost | r:gần như, hầu như; suýt
+able | a:có thể, có khả năng (be able to)
+anymore | r:nữa, không còn nữa
+office | n:văn phòng, cơ quan || n:chức vụ
+town | n:thị trấn, thành phố nhỏ
+welcome | i:chào mừng || v:chào đón, hoan nghênh || a:được chào đón
+sign | n:dấu hiệu; biển báo || v:ký tên
+spend | v:tiêu (tiền) || v:dành (thời gian)
+yours | o:cái của bạn, của anh, của chị
+drop | v:làm rơi, rơi; giảm || n:giọt || n:sự sụt giảm
+bye | i:tạm biệt
+stupid | a:ngu ngốc, ngớ ngẩn
+sigh | v:thở dài || n:tiếng thở dài
+hurry | v:vội, nhanh lên || n:sự vội vàng
+early | r:sớm || a:sớm, đầu (giai đoạn)
+funny | a:buồn cười, hài hước || a:kỳ lạ
+stick | v:dính, dán; mắc kẹt || n:cái que, cây gậy || v:(stick to) bám theo, giữ vững
+chuckle | v:cười khúc khích, cười thầm || n:tiếng cười khúc khích
+date | n:ngày, ngày tháng || n:buổi hẹn hò || v:hẹn hò
+boss | n:sếp, ông chủ
+blow | v:thổi || n:cú đánh; cú sốc || v:(blow up) làm nổ
+dinner | n:bữa tối
+ahead | r:phía trước; trước
+state | n:tình trạng, trạng thái || n:nhà nước; bang || v:nói rõ, tuyên bố
+alright | a:ổn, được || i:được rồi
+scream | v:hét, la hét || n:tiếng hét
+wake | v:thức dậy, đánh thức
+sick | a:ốm, bệnh || a:buồn nôn; (sick of) chán ngấy
+serious | a:nghiêm trọng || a:nghiêm túc
+sense | n:giác quan, cảm giác || n:ý nghĩa; lẽ phải || v:cảm nhận, nhận thấy
+scared | a:sợ, sợ hãi
+meeting | n:cuộc họp; cuộc gặp
+ride | v:cưỡi (ngựa), đi (xe) || n:chuyến đi (xe)
+ten | n:mười, số mười
+cover | v:che, phủ, đậy || v:bao gồm; đưa tin về || n:bìa; vỏ bọc
+glad | a:vui, vui mừng
+movie | n:phim, bộ phim
+bet | v:cá cược; dám chắc || n:vụ cá cược
+air | n:không khí || n:bầu trời; hàng không
+charge | v:tính phí || n:phí, tiền phải trả || v:sạc (pin) || v:buộc tội || n:(in charge of) sự phụ trách
+luck | n:vận may, may mắn
+record | n:hồ sơ, bản ghi; kỷ lục || v:ghi lại, ghi âm || n:đĩa hát
+expect | v:mong đợi, trông chờ; cho là sẽ
+key | n:chìa khoá || a:then chốt, chủ chốt || n:phím; đáp án
+carry | v:mang, xách, chở
+somewhere | r:ở đâu đó
+train | n:tàu hoả || v:huấn luyện, đào tạo, tập luyện
+enjoy | v:thích, tận hưởng
+knock | v:gõ (cửa); đập, va || n:tiếng gõ
+fool | n:kẻ ngốc || v:lừa, đánh lừa
+rock | n:đá, tảng đá || n:nhạc rock || v:đung đưa, lắc lư
+dude | n:anh bạn, ông bạn (văn nói)
+realize | v:nhận ra, hiểu ra || v:thực hiện, biến thành hiện thực
+realise | v:nhận ra, hiểu ra || v:thực hiện, biến thành hiện thực
+mad | a:tức giận || a:điên
+joke | n:câu đùa, chuyện cười || v:nói đùa
+wonderful | a:tuyệt vời, kỳ diệu
+smell | n:mùi || v:ngửi; có mùi
+present | n:hiện tại || n:món quà || a:có mặt; hiện tại || v:trình bày, giới thiệu; trao tặng
+mess | n:tình trạng bừa bộn, lộn xộn || v:(mess up) làm hỏng, làm rối
+burn | v:đốt, cháy; làm bỏng || n:vết bỏng
+wedding | n:đám cưới, lễ cưới
+court | n:toà án || n:sân (quần vợt, bóng rổ) || n:triều đình
+none | o:không ai, không cái nào
+amazing | a:tuyệt vời, đáng kinh ngạc
+general | a:chung, tổng quát || n:tướng (quân đội)
+station | n:nhà ga, bến, trạm; đài (phát thanh)
+worried | a:lo lắng
+bar | n:quán bar, quầy rượu || n:thanh, thỏi || v:ngăn cấm
+crime | n:tội ác, tội phạm
+search | v:tìm kiếm || n:sự tìm kiếm
+birthday | n:sinh nhật
+during | p:trong suốt, trong lúc
+rise | v:tăng lên, dâng lên; mọc (mặt trời) || n:sự tăng lên
+weapon | n:vũ khí
+honor | n:danh dự, vinh dự || v:tôn vinh, kính trọng
+honour | n:danh dự, vinh dự || v:tôn vinh, kính trọng
+agent | n:người đại diện, đại lý; điệp viên || n:tác nhân
+completely | r:hoàn toàn
+tv | n:ti vi, truyền hình
+situation | n:tình huống, tình hình, hoàn cảnh
+instead | r:thay vào đó; (instead of) thay vì
+definitely | r:chắc chắn, nhất định
+boat | n:thuyền, tàu
+raise | v:nâng lên, giơ lên; tăng || v:nuôi dạy, nuôi || v:gây quỹ, quyên góp || n:sự tăng lương
+unless | c:trừ khi, nếu không
+waste | v:lãng phí || n:sự lãng phí; rác thải
+detective | n:thám tử
+lovely | a:đáng yêu, dễ thương, đẹp
+space | n:không gian, khoảng trống, chỗ || n:vũ trụ
+track | n:đường mòn; dấu vết; đường ray || v:theo dõi, lần theo || n:bài (trong album)
+lay | v:đặt, để; đẻ (trứng)
+interesting | a:thú vị, hay
+lunch | n:bữa trưa
+peace | n:hoà bình; sự yên tĩnh
+teacher | n:giáo viên, thầy cô giáo
+match | n:trận đấu || v:hợp với, khớp với || n:que diêm
+partner | n:đối tác; bạn đời; bạn cùng nhóm
+ice | n:nước đá, băng
+board | n:tấm bảng, tấm ván || n:ban, hội đồng || v:lên (tàu, máy bay)
+interested | a:quan tâm, thích thú
+shout | v:hét, la lớn || n:tiếng hét
+deserve | v:xứng đáng
+cross | v:đi qua, băng qua || n:dấu chéo; cây thánh giá || a:cáu, bực mình
+spot | n:chỗ, nơi || n:đốm, vết || v:phát hiện, nhận ra
+sad | a:buồn
+type | n:loại, kiểu || v:gõ (bàn phím)
+consider | v:cân nhắc, xem xét || v:coi là
+upset | a:buồn bực, khó chịu || v:làm buồn, làm đảo lộn
+mum | n:mẹ
+base | n:nền, đáy; cơ sở, căn cứ || v:dựa trên
+pop | n:nhạc pop || v:nổ bốp; ghé qua nhanh
+pleasure | n:niềm vui, sự thích thú
+draw | v:vẽ || v:kéo; thu hút || n:trận hoà
+photo | n:bức ảnh, tấm hình
+college | n:trường cao đẳng, đại học
+beer | n:bia
+difference | n:sự khác biệt, điểm khác nhau
+village | n:làng, ngôi làng
+impossible | a:không thể; bất khả thi
+obviously | r:rõ ràng, hiển nhiên
+bell | n:chuông, cái chuông
+enter | v:đi vào; tham gia; nhập (dữ liệu)
+owe | v:nợ; mang ơn
+cute | a:dễ thương, xinh xắn
+roll | v:lăn, cuộn || n:cuộn; ổ bánh mì nhỏ
+trick | n:trò lừa; mẹo; trò ảo thuật || v:lừa
+price | n:giá, giá cả
+glass | n:thuỷ tinh, kính || n:cái cốc, cái ly
+level | n:mức, mức độ, cấp độ; trình độ || n:tầng || a:bằng phẳng
+cook | v:nấu ăn || n:đầu bếp, người nấu ăn
+mrs | n:bà (đứng trước tên người đã có chồng)
+favor | n:sự giúp đỡ, ân huệ || v:ủng hộ, thiên về
+favour | n:sự giúp đỡ, ân huệ || v:ủng hộ, thiên về
+settle | v:giải quyết, dàn xếp || v:định cư, ổn định
+max | n:mức tối đa
+magic | n:phép thuật, ảo thuật || a:kỳ diệu
+yell | v:la hét, hét to || n:tiếng la hét
+remind | v:nhắc nhở; (remind of) gợi nhớ
+block | n:khối, tảng; dãy nhà || v:chặn, cản trở
+kitchen | n:nhà bếp
+rid | v:(get rid of) loại bỏ, tống khứ
+shake | v:lắc, rung; run || n:cái lắc
+video | n:video, đoạn phim
+everywhere | r:khắp nơi, mọi nơi
+conversation | n:cuộc trò chuyện
+themselves | o:chính họ; tự họ, tự chúng
+leader | n:người lãnh đạo, thủ lĩnh
+department | n:phòng, ban, khoa; bộ
+favorite | a:yêu thích, ưa thích nhất || n:người, vật được yêu thích nhất
+further | r:xa hơn; thêm nữa || a:thêm
+otherwise | r:nếu không thì; ngoài ra; khác đi
+awesome | a:tuyệt vời, rất ấn tượng
+driver | n:tài xế, người lái xe
+crash | n:vụ va chạm, tai nạn (xe, máy bay) || v:đâm, va; (máy tính) bị treo
+commit | v:phạm (tội, lỗi) || v:cam kết
+guilty | a:có tội; cảm thấy tội lỗi
+apart | r:cách xa nhau, tách ra || r:(apart from) ngoài … ra
+hat | n:cái mũ, nón
+closed | a:đóng, đóng cửa
+deliver | v:giao (hàng), phát (thư) || v:trình bày (bài phát biểu)
+blind | a:mù || n:rèm, mành che
+assume | v:cho là, giả định là || v:đảm nhận
+applause | n:tiếng vỗ tay, tràng pháo tay
+wild | a:hoang dã; dại || a:điên cuồng, dữ dội
+lift | v:nâng, nhấc lên || n:thang máy (Anh) || n:sự đi nhờ xe
+restaurant | n:nhà hàng, quán ăn
+cousin | n:anh, chị, em họ
+cup | n:cái tách, cái cốc || n:cúp, giải
+van | n:xe tải nhỏ, xe van
+hall | n:hội trường, sảnh; hành lang
+itself | o:chính nó; tự nó
+cake | n:bánh ngọt, bánh kem
+sight | n:thị lực; tầm nhìn || n:cảnh tượng; thắng cảnh
+excited | a:hào hứng, phấn khích
+mommy | n:mẹ
+pound | n:bảng Anh; pao (khoảng 0,45 kg) || v:đập mạnh, nện
+grace | n:vẻ duyên dáng || n:ân huệ; lời cầu nguyện trước bữa ăn
+post | v:đăng (lên mạng); gửi thư || n:bài đăng || n:vị trí, chức vụ || n:cột, trụ
+ridiculous | a:lố bịch, nực cười
+whom | o:ai, người nào (tân ngữ)
+bang | n:tiếng nổ, tiếng đập mạnh || v:đập mạnh
+due | a:đến hạn; dự kiến || p:(due to) vì, do, bởi
+chair | n:cái ghế || n:chủ toạ || v:chủ trì
+pants | n:quần dài (Mỹ); quần lót (Anh)
+excellent | a:xuất sắc, tuyệt vời
+rob | v:cướp
+poison | n:chất độc || v:đầu độc
+career | n:sự nghiệp, nghề nghiệp
+design | v:thiết kế || n:bản thiết kế, kiểu dáng
+manager | n:người quản lý, giám đốc
+grandma | n:bà
+investigation | n:cuộc điều tra
+hearing | n:thính giác || n:phiên điều trần, phiên toà
+pack | v:đóng gói, xếp đồ || n:gói, bộ; bầy (sói)
+whisper | v:thì thầm || n:tiếng thì thầm
+rush | v:vội vã, lao tới || n:sự vội vàng; (rush hour) giờ cao điểm
+center | n:trung tâm, giữa || v:tập trung vào
+grant | v:cấp, ban cho, chấp thuận || n:khoản trợ cấp
+somehow | r:bằng cách nào đó; không hiểu sao
+affair | n:việc, vấn đề || n:chuyện ngoại tình
+rent | v:thuê, cho thuê || n:tiền thuê nhà
+spread | v:lan ra, lan truyền; trải ra; phết || n:sự lan truyền
+super | a:tuyệt vời, siêu || r:cực kỳ
+warn | v:cảnh báo
+dancing | n:việc nhảy múa, khiêu vũ
+plus | p:cộng, cộng thêm || n:điểm cộng, lợi thế
+loud | a:to, ồn ào || r:to (tiếng)
+lab | n:phòng thí nghiệm
+doc | n:bác sĩ (văn nói)
+earn | v:kiếm (tiền); giành được, xứng đáng có
+nonsense | n:điều vô lý, chuyện vớ vẩn
+original | a:ban đầu, gốc; độc đáo || n:bản gốc
+audience | n:khán giả, thính giả
+grandpa | n:ông
+granddad | n:ông
+truly | r:thật sự, thật lòng
+onto | p:lên, lên trên
+owner | n:chủ, chủ sở hữu
+connection | n:sự kết nối, mối liên hệ
+separate | a:riêng, riêng biệt || v:tách ra; ly thân
+universe | n:vũ trụ
+birth | n:sự ra đời, sự sinh
+collect | v:thu thập, sưu tầm; đến lấy, đón
+stranger | n:người lạ
+pal | n:bạn, bạn thân (văn nói)
+speech | n:bài phát biểu; lời nói, khả năng nói
+usual | a:thường lệ, thông thường
+aware | a:nhận thức được, biết (of)
+social | a:(thuộc) xã hội || a:hoà đồng, giao tiếp
+trace | n:dấu vết || v:lần theo, truy tìm
+desk | n:bàn làm việc, bàn học
+cough | v:ho || n:cơn ho, chứng ho
+loss | n:sự mất, tổn thất; sự thua lỗ
+stare | v:nhìn chằm chằm || n:cái nhìn chằm chằm
+march | n:tháng ba (March) || v:diễu hành, hành quân || n:cuộc tuần hành
+statement | n:lời tuyên bố, câu phát biểu || n:bản kê (ngân hàng)
+lately | r:gần đây, dạo này
+staff | n:nhân viên, đội ngũ nhân viên
+threat | n:mối đe doạ, lời đe doạ
+bike | n:xe đạp; xe máy
+silence | n:sự im lặng
+site | n:địa điểm, nơi; trang web
+gentleman | n:quý ông, người đàn ông lịch thiệp
+funeral | n:đám tang, lễ tang
+authority | n:quyền, quyền hạn || n:nhà chức trách; chuyên gia có uy tín
+slowly | r:chậm, từ từ
+loose | a:lỏng, rộng || a:xổng, không bị buộc
+liar | n:kẻ nói dối
+insane | a:điên, điên rồ
+spell | v:đánh vần || n:câu thần chú || n:đợt, một thời gian ngắn
+basically | r:về cơ bản
+assistant | n:trợ lý, người phụ tá
+naked | a:trần truồng, khoả thân
+shift | v:chuyển, dịch chuyển || n:ca làm việc || n:sự thay đổi
+bedroom | n:phòng ngủ
+cheese | n:phô mai
+insist | v:khăng khăng, nhất quyết; nhấn mạnh
+football | n:bóng đá; quả bóng đá
+inform | v:thông báo, cho biết
+rough | a:gồ ghề, thô ráp || a:sơ bộ, phác thảo || a:khó khăn, dữ dội
+fortune | n:vận may, vận mệnh || n:gia tài, của cải
+defense | n:sự phòng thủ, sự bảo vệ || n:quốc phòng; bên bị (toà án)
+accuse | v:buộc tội, cáo buộc
+winner | n:người thắng cuộc
+ill | a:ốm, bệnh
+personally | r:cá nhân (tôi thấy); đích thân
+exciting | a:hấp dẫn, gây phấn khích, thú vị
+disturb | v:làm phiền, quấy rầy
+warning | n:lời cảnh báo, sự cảnh báo
+mystery | n:điều bí ẩn
+crush | v:nghiền nát, đè bẹp || n:sự cảm nắng (ai)
+goodness | n:lòng tốt || i:trời ơi
+reporter | n:phóng viên
+treasure | n:kho báu, châu báu || v:trân trọng
+scary | a:đáng sợ, rùng rợn
+jacket | n:áo khoác || n:bìa bọc
+grade | n:điểm số; lớp (Mỹ); cấp, hạng || v:chấm điểm
+downstairs | r:ở dưới nhà, ở tầng dưới
+behave | v:cư xử
+bowl | n:cái bát, cái tô
+mail | n:thư từ, bưu phẩm; thư điện tử || v:gửi qua bưu điện
+delicious | a:ngon
+edge | n:cạnh, rìa, mép || n:lợi thế
+glasses | n:kính mắt
+beast | n:con thú, quái vật
+link | n:mối liên hệ; đường dẫn (trên mạng) || v:liên kết, nối
+healthy | a:khoẻ mạnh; tốt cho sức khoẻ
+apple | n:quả táo
+awake | a:thức, tỉnh ngủ || v:đánh thức
+television | n:truyền hình; ti vi
+wrap | v:gói, bọc, quấn
+clever | a:thông minh, khéo léo
+confused | a:bối rối, lúng túng
+golden | a:bằng vàng; vàng óng || a:quý giá (cơ hội)
+gain | v:đạt được, giành được; tăng thêm || n:lợi ích; sự tăng
+soup | n:súp, canh
+wherever | c:bất cứ nơi nào; dù ở đâu
+courage | n:lòng can đảm, dũng khí
+physical | a:(thuộc) thể chất, cơ thể || a:(thuộc) vật chất, vật lý
+recover | v:hồi phục || v:lấy lại, thu hồi
+hunter | n:thợ săn
+piano | n:đàn piano
+disgusting | a:ghê tởm, kinh tởm
+secure | a:an toàn, chắc chắn || v:bảo vệ; giành được
+shopping | n:việc mua sắm
+develop | v:phát triển
+pot | n:cái nồi; ấm; chậu (cây)
+launch | v:ra mắt, khởi động; phóng (tên lửa) || n:buổi ra mắt; vụ phóng
+toast | n:bánh mì nướng || n:lời chúc rượu || v:nâng ly chúc mừng
+technology | n:công nghệ
+illegal | a:bất hợp pháp, trái luật
+sweat | n:mồ hôi || v:đổ mồ hôi
+unbelievable | a:không thể tin được
+former | a:trước đây, cũ || o:(the former) cái trước, người trước
+dramatic | a:kịch tính; mạnh mẽ, đột ngột || a:(thuộc) kịch
+crown | n:vương miện
+cab | n:xe taxi
+possibility | n:khả năng, điều có thể xảy ra
+mostly | r:hầu hết, chủ yếu là
+silent | a:im lặng, không nói
+bend | v:uốn cong, cúi xuống || n:khúc cua
+intelligence | n:trí thông minh || n:tình báo
+warrior | n:chiến binh
+respond | v:trả lời, đáp lại; phản ứng
+popular | a:phổ biến, được ưa chuộng
+someday | r:một ngày nào đó
+presence | n:sự có mặt, sự hiện diện
+advance | n:sự tiến bộ || v:tiến lên, tiến bộ || a:trước (đặt trước)
+smoking | n:việc hút thuốc
+successful | a:thành công
+giggle | v:cười khúc khích || n:tiếng cười khúc khích
+county | n:hạt, quận (đơn vị hành chính)
+stair | n:bậc thang, cầu thang
+current | a:hiện tại, hiện nay || n:dòng (nước, điện)
+garage | n:nhà để xe, ga-ra; tiệm sửa xe
+robbery | n:vụ cướp
+armed | a:có vũ trang
+sharp | a:sắc, nhọn || a:rõ nét; đột ngột || r:đúng (giờ)
+exercise | n:bài tập; sự tập thể dục || v:tập thể dục
+package | n:gói hàng, bưu kiện || n:gói (dịch vụ) || v:đóng gói
+robot | n:rô-bốt
+parking | n:việc đỗ xe, chỗ đỗ xe
+unusual | a:khác thường, hiếm thấy
+equipment | n:thiết bị, dụng cụ
+rude | a:thô lỗ, bất lịch sự
+leading | a:hàng đầu, quan trọng nhất
+strip | n:dải, mảnh dài || v:cởi, lột, tước bỏ
+identity | n:danh tính, bản sắc
+sometime | r:một lúc nào đó
+injury | n:chấn thương, vết thương
+drawing | n:bản vẽ, bức vẽ
+agreement | n:sự đồng ý; thoả thuận, hiệp định
+glory | n:vinh quang
+exam | n:kỳ thi, bài thi
+alcohol | n:rượu, đồ uống có cồn; cồn
+argument | n:cuộc tranh cãi || n:lập luận, lý lẽ
+jam | n:mứt || n:sự tắc nghẽn (traffic jam) || v:nhét chặt; làm kẹt
+prevent | v:ngăn chặn, ngăn ngừa, phòng tránh
+joint | a:chung || n:khớp (xương)
+pet | n:thú cưng || v:vuốt ve
+award | n:giải thưởng || v:trao tặng, trao giải
+pin | n:cái ghim; mã PIN || v:ghim
+tone | n:giọng, giọng điệu; tông màu
+dealer | n:người buôn bán, đại lý
+rumor | n:tin đồn
+item | n:món đồ, mục, khoản
+orange | n:quả cam || a:màu cam
+emotional | a:(thuộc) cảm xúc; dễ xúc động
+cap | n:mũ lưỡi trai || n:nắp || v:đặt mức trần
+fighter | n:chiến binh, võ sĩ; máy bay chiến đấu
+entirely | r:hoàn toàn
+extraordinary | a:phi thường, đặc biệt
+tale | n:câu chuyện, truyện
+host | n:chủ nhà; người dẫn chương trình || v:đăng cai, tổ chức
+useful | a:hữu ích, có ích
+violent | a:bạo lực; dữ dội
+potential | n:tiềm năng || a:tiềm tàng, có thể xảy ra
+heavily | r:nặng nề; rất nhiều
+shell | n:vỏ (sò, trứng, hạt) || n:đạn pháo
+impressive | a:ấn tượng, đáng khâm phục
+ceremony | n:nghi lễ, buổi lễ
+collection | n:bộ sưu tập; sự thu thập
+league | n:liên đoàn, giải đấu; liên minh
+monk | n:nhà sư, tu sĩ
+drama | n:kịch, phim chính kịch; sự kịch tính
+cruel | a:độc ác, tàn nhẫn
+lane | n:làn đường; ngõ, đường nhỏ
+inspire | v:truyền cảm hứng
+couch | n:ghế sofa, đi văng
+associate | v:liên tưởng, gắn với; giao du || n:đồng nghiệp, cộng sự
+complaint | n:lời phàn nàn, khiếu nại
+communication | n:sự giao tiếp, sự truyền đạt
+self | n:bản thân, cái tôi
+admire | v:ngưỡng mộ, khâm phục
+unknown | a:chưa biết, không rõ; vô danh
+hopefully | r:hy vọng là; đầy hy vọng
+appeal | n:sức hấp dẫn; lời kêu gọi || v:hấp dẫn (ai); kêu gọi; kháng cáo
+rolling | a:lăn, cuộn; nhấp nhô
+fantasy | n:trí tưởng tượng, điều viển vông; thể loại kỳ ảo
+steady | a:đều đặn, ổn định, vững
+miserable | a:khốn khổ, khổ sở
+valuable | a:có giá trị, quý giá
+response | n:câu trả lời, sự phản hồi, phản ứng
+recording | n:bản ghi âm, ghi hình
+sauce | n:nước xốt, nước chấm
+marine | a:(thuộc) biển || n:lính thuỷ đánh bộ
+aboard | r:trên tàu, trên máy bay
+afterwards | r:sau đó, về sau
+afterward | r:sau đó, về sau
+purse | n:ví (phụ nữ); túi xách (Mỹ)
+instruction | n:chỉ dẫn, hướng dẫn; chỉ thị
+
+# Từ B1
+toss | v:ném, tung
+towel | n:khăn tắm, khăn lau
+tube | n:ống || n:tàu điện ngầm (London)
+chemical | n:hoá chất || a:(thuộc) hoá học
+headache | n:cơn đau đầu
+dial | v:quay số, bấm số || n:mặt đồng hồ, mặt số
+symbol | n:biểu tượng, ký hiệu
+festival | n:lễ hội, liên hoan
+tick | n:dấu tích || v:đánh dấu tích; kêu tích tắc || n:con ve (ký sinh)
+incredibly | r:cực kỳ, đến khó tin
+ward | n:khu bệnh, phòng bệnh || n:phường, khu (thành phố)
+needle | n:cái kim
+foolish | a:ngốc nghếch, dại dột
+bake | v:nướng (bánh, bằng lò)
+someplace | r:ở nơi nào đó
+possession | n:sự sở hữu; tài sản, đồ đạc
+pleasant | a:dễ chịu, thú vị
+forth | r:ra phía trước; (back and forth) qua lại
+burst | v:nổ, vỡ tung; bật ra || n:sự bùng lên
+superior | a:tốt hơn, cao cấp hơn || n:cấp trên
+unhappy | a:không vui, buồn
+behalf | n:(on behalf of) thay mặt cho
+gray | a:màu xám || n:màu xám
+motor | n:động cơ, mô tơ
+net | n:lưới || a:ròng (sau khi trừ) || n:mạng internet
+steak | n:bít tết, miếng thịt nướng
+thus | r:do đó, như vậy
+jar | n:lọ, hũ
+blanket | n:chăn, mền
+downtown | n:khu trung tâm thành phố
+twist | v:xoắn, vặn || n:khúc ngoặt (câu chuyện)
+rotten | a:thối, mục nát
+eliminate | v:loại bỏ
+development | n:sự phát triển
+reserve | v:đặt trước; để dành || n:nguồn dự trữ; khu bảo tồn
+banana | n:quả chuối
+slightly | r:hơi, một chút
+chirp | v:hót líu lo, kêu chiêm chiếp || n:tiếng hót, tiếng chiêm chiếp
+deposit | n:tiền đặt cọc; tiền gửi ngân hàng || v:gửi tiền; đặt xuống || n:lớp lắng đọng; mỏ (khoáng sản)
+lecture | n:bài giảng (đại học) || v:giảng bài; lên lớp (ai)
+palm | n:lòng bàn tay || n:cây cọ
+income | n:thu nhập
+rely | v:dựa vào, tin cậy (on)
+encounter | v:gặp phải, bắt gặp || n:cuộc chạm trán
+bucket | n:cái xô
+necklace | n:vòng cổ, dây chuyền
+expression | n:sự diễn đạt; nét mặt || n:cụm từ, cách nói
+discovery | n:sự khám phá, phát hiện
+slice | n:lát, miếng mỏng || v:thái lát
+pursue | v:theo đuổi
+math | n:môn toán
+compete | v:cạnh tranh, thi đấu
+unable | a:không thể, không có khả năng
+blonde | a:tóc vàng || n:cô gái tóc vàng
+worthy | a:xứng đáng, đáng
+suitcase | n:va li
+furniture | n:đồ nội thất
+softly | r:nhẹ nhàng, khẽ
+snack | n:đồ ăn vặt, bữa ăn nhẹ
+fascinating | a:hấp dẫn, lôi cuốn
+southern | a:(thuộc) miền nam, phía nam
+northern | a:(thuộc) miền bắc, phía bắc
+discussion | n:cuộc thảo luận
+jewel | n:viên ngọc, đá quý
+rubbish | n:rác; chuyện vớ vẩn
+helpful | a:hữu ích; hay giúp đỡ
+supper | n:bữa tối (nhẹ)
+neighbour | n:hàng xóm
+dive | v:lặn; nhảy lao đầu xuống nước || n:cú lặn
+thirsty | a:khát nước
+peaceful | a:yên bình, thanh bình; hoà bình
+improve | v:cải thiện, nâng cao; tiến bộ
+dedicate | v:cống hiến, dành cho; đề tặng
+baker | n:thợ làm bánh
+seize | v:nắm lấy, chộp lấy; chiếm giữ, tịch thu
+comic | n:truyện tranh || a:hài hước
+temper | n:tính khí; sự nóng nảy
+sorrow | n:nỗi buồn, nỗi đau
+promote | v:thúc đẩy; thăng chức; quảng bá
+stall | n:quầy hàng, gian hàng || v:(xe) chết máy; trì hoãn
+assign | v:giao (việc), phân công
+editor | n:biên tập viên || n:phần mềm soạn thảo
+critical | a:cực kỳ quan trọng; nguy kịch || a:hay chỉ trích; (thuộc) phản biện
+diary | n:nhật ký
+cinema | n:rạp chiếu phim
+peanut | n:đậu phộng, lạc
+raw | a:sống, chưa nấu; thô, chưa xử lý
+fridge | n:tủ lạnh
+designer | n:nhà thiết kế
+stream | n:dòng suối; dòng, luồng || v:phát trực tuyến
+daisy | n:hoa cúc dại
+nap | n:giấc ngủ ngắn || v:chợp mắt
+shortly | r:ngay, không lâu (trước hoặc sau); sắp
+basketball | n:bóng rổ
+sausage | n:xúc xích
+freezing | a:lạnh cóng, rét buốt
+skirt | n:chân váy, váy
+error | n:lỗi, sai sót
+strain | n:sự căng thẳng, áp lực || v:căng ra, cố sức || n:chủng (vi khuẩn, vi rút)
+pepper | n:hạt tiêu; ớt chuông
+roast | v:quay, nướng, rang || n:món thịt quay
+sew | v:may, khâu
+gossip | n:chuyện tầm phào, chuyện ngồi lê đôi mách || v:buôn chuyện
+effective | a:hiệu quả, có hiệu lực
+retired | a:đã nghỉ hưu
+zoo | n:sở thú, vườn bách thú
+blank | a:trống, để trắng || n:chỗ trống
+cookie | n:bánh quy
+crossing | n:chỗ sang đường; chuyến vượt biển
+entertainment | n:sự giải trí
+predict | v:dự đoán
+terrified | a:kinh hãi, khiếp sợ
+mug | n:cốc có quai || v:trấn lột
+difficulty | n:sự khó khăn
+persuade | v:thuyết phục
+regarding | p:về, liên quan đến
+tomato | n:quả cà chua
+motorcycle | n:xe máy, mô tô
+cleaner | n:người dọn dẹp; chất tẩy rửa
+tin | n:thiếc; hộp thiếc, lon
+length | n:chiều dài, độ dài
+tension | n:sự căng thẳng
+jewelry | n:đồ trang sức
+jewellery | n:đồ trang sức
+lodge | n:nhà nghỉ || v:nộp (đơn); ở trọ; mắc kẹt
+physically | r:về mặt thể chất
+visual | a:(thuộc) thị giác, hình ảnh
+tempt | v:cám dỗ, lôi kéo
+oven | n:lò nướng
+shade | n:bóng râm; sắc thái màu || v:che bóng
+misery | n:sự khốn khổ, nỗi đau khổ
+practical | a:thực tế, thiết thực
+adorable | a:đáng yêu
+purple | a:màu tím || n:màu tím
+sponsor | n:nhà tài trợ || v:tài trợ
+engage | v:tham gia (in); thu hút (sự chú ý) || v:thuê; giao chiến
+december | n:tháng mười hai
+onion | n:hành tây, củ hành
+luckily | r:may mắn thay
+hesitate | v:do dự, ngần ngại
+bracelet | n:vòng tay
+bra | n:áo ngực
+picnic | n:buổi dã ngoại
+bare | a:trần, trơ trụi; tối thiểu
+mere | a:chỉ là, chỉ riêng
+waitress | n:nữ phục vụ bàn
+addition | n:sự thêm vào; phép cộng || n:(in addition) ngoài ra
+surprising | a:đáng ngạc nhiên
+painter | n:hoạ sĩ; thợ sơn
+campus | n:khuôn viên trường
+january | n:tháng một, tháng giêng
+ginger | n:gừng
+hobby | n:sở thích
+kindly | r:tử tế; xin vui lòng
+nickname | n:biệt danh
+pacific | n:Thái Bình Dương (the Pacific) || a:hiền hoà, yêu hoà bình
+splash | v:bắn, té (nước) || n:tiếng nước bắn
+dentist | n:nha sĩ
+password | n:mật khẩu
+bald | a:hói
+behaviour | n:hành vi, cách cư xử
+behavior | n:hành vi, cách cư xử
+absence | n:sự vắng mặt; sự thiếu
+mourn | v:thương tiếc, để tang
+volume | n:âm lượng; khối lượng, thể tích || n:quyển, tập
+olympic | a:(thuộc) Olympic, Thế vận hội
+outer | a:bên ngoài, phía ngoài
+specialist | n:chuyên gia
+handy | a:tiện dụng, tiện tay
+bloom | v:nở hoa || n:hoa; sự nở rộ
+fork | n:cái nĩa || n:ngã rẽ || v:rẽ nhánh
+marvelous | a:tuyệt vời, kỳ diệu
+marvellous | a:tuyệt vời, kỳ diệu
+wax | n:sáp
+endless | a:vô tận, không ngừng
+ingredient | n:nguyên liệu, thành phần
+anyhow | r:dù sao đi nữa
+sequence | n:trình tự, chuỗi, dãy
+maker | n:nhà sản xuất, người làm ra
+physics | n:vật lý, môn vật lý
+rail | n:đường sắt; lan can, thanh chắn
+acquire | v:đạt được, có được; tiếp thu (kỹ năng); mua lại
+boxing | n:quyền Anh, đấm bốc
+hockey | n:khúc côn cầu
+craft | n:nghề thủ công || n:tàu, thuyền, phi thuyền
+magician | n:ảo thuật gia; pháp sư
+applaud | v:vỗ tay tán thưởng; hoan nghênh
+settlement | n:khu định cư; sự dàn xếp, thoả thuận
+carrot | n:củ cà rốt
+dizzy | a:chóng mặt
+exclusive | a:độc quyền, dành riêng; cao cấp
+chemistry | n:hoá học; sự ăn ý
+delete | v:xoá
+lottery | n:xổ số
+jeans | n:quần jean, quần bò
+reunion | n:cuộc họp mặt, sự đoàn tụ
+ache | v:đau nhức || n:cơn đau
+ape | n:vượn, khỉ không đuôi
+messy | a:bừa bộn, lộn xộn
+earring | n:bông tai, khuyên tai
+curiosity | n:sự tò mò
+tremble | v:run, run rẩy
+fountain | n:đài phun nước
+flu | n:bệnh cúm
+demonstration | n:cuộc biểu tình; sự trình diễn, minh hoạ
+accountant | n:kế toán viên
+businessman | n:doanh nhân
+businesswoman | n:nữ doanh nhân
+scarf | n:khăn quàng cổ
+discount | n:sự giảm giá, chiết khấu || v:giảm giá; bỏ qua, xem nhẹ
+trousers | n:quần dài
+stumble | v:vấp; (stumble upon) tình cờ bắt gặp
+correctly | r:đúng, chính xác
+decline | v:giảm sút, suy giảm || v:từ chối || n:sự suy giảm
+headline | n:tiêu đề, tít báo
+logical | a:hợp lý, có logic
+boil | v:đun sôi, sôi, luộc
+sailing | n:việc đi thuyền, môn thuyền buồm
+reliable | a:đáng tin cậy
+camping | n:việc cắm trại
+sofa | n:ghế sofa
+advertising | n:ngành quảng cáo, việc quảng cáo
+elbow | n:khuỷu tay
+relate | v:liên quan, liên hệ (to); đồng cảm
+importantly | r:quan trọng là
+container | n:thùng chứa, đồ đựng; công-ten-nơ
+cheque | n:séc, chi phiếu
+lyric | n:lời bài hát
+violin | n:đàn vi-ô-lông
+wheelchair | n:xe lăn
+unpleasant | a:khó chịu
+graduation | n:sự tốt nghiệp, lễ tốt nghiệp
+cartoon | n:phim hoạt hình; tranh biếm hoạ
+conscious | a:tỉnh táo, có ý thức; nhận thức được
+clone | n:bản sao, sinh vật nhân bản || v:nhân bản
+mentally | r:về mặt tinh thần; trong đầu
+beautifully | r:đẹp, tuyệt đẹp
+scholar | n:học giả
+digital | a:kỹ thuật số
+scold | v:la mắng, trách mắng
+photography | n:nhiếp ảnh, nghề chụp ảnh
+riddle | n:câu đố; điều bí ẩn
+sneeze | v:hắt hơi || n:cái hắt hơi
+delightful | a:thú vị, dễ chịu, làm say mê
+amusing | a:buồn cười, vui
+delight | n:niềm vui sướng || v:làm vui thích
+dj | n:người chỉnh nhạc (DJ)
+disco | n:vũ trường, nhạc disco
+underwater | a:dưới nước || r:dưới nước
+yoga | n:môn yoga
+racket | n:cái vợt || n:tiếng ồn ào
+voyage | n:chuyến đi dài (bằng đường biển)
+guidance | n:sự hướng dẫn, chỉ dẫn
+inevitable | a:không thể tránh khỏi
+bandage | n:băng (vết thương) || v:băng bó
+jelly | n:thạch; mứt
+historical | a:(thuộc) lịch sử
+uncover | v:phát hiện ra, khám phá; mở nắp
+supermarket | n:siêu thị
+frustrated | a:bực bội, nản lòng
+classroom | n:phòng học, lớp học
+respectable | a:đáng kính, đàng hoàng
+hike | n:chuyến đi bộ đường dài; sự tăng mạnh (giá) || v:đi bộ đường dài
+tuna | n:cá ngừ
+popcorn | n:bỏng ngô
+workshop | n:buổi thực hành, hội thảo; xưởng
+efficient | a:hiệu quả, có năng suất
+surf | v:lướt sóng; lướt (web) || n:sóng vỗ bờ
+terminal | n:nhà ga (sân bay), bến cuối || a:giai đoạn cuối (bệnh) || n:cửa sổ dòng lệnh (máy tính)
+instructor | n:người hướng dẫn, giảng viên
+exhibition | n:cuộc triển lãm
+souvenir | n:quà lưu niệm
+spaceship | n:tàu vũ trụ
+thump | n:tiếng đập mạnh || v:đấm, đập mạnh
+comedian | n:diễn viên hài
+supposedly | r:được cho là
+nod | v:gật đầu || n:cái gật đầu
+backpack | n:ba lô || v:du lịch bụi
+extent | n:mức độ, phạm vi
+chili | n:ớt
+chilli | n:ớt
+refrigerator | n:tủ lạnh
+curry | n:cà ri
+overseas | r:ở nước ngoài || a:(thuộc) nước ngoài
+cupboard | n:tủ (đựng bát đĩa, đồ ăn)
+admission | n:sự nhận vào, nhập học; vé vào cửa || n:sự thú nhận
+rating | n:sự đánh giá, xếp hạng
+advisor | n:cố vấn, người tư vấn
+adviser | n:cố vấn, người tư vấn
+hamburger | n:bánh hamburger
+improvement | n:sự cải thiện, sự tiến bộ
+garlic | n:tỏi
+cherish | v:trân trọng, yêu quý
+unlucky | a:không may, xui xẻo
+handwriting | n:chữ viết tay
+challenging | a:đầy thử thách, khó
+babysit | v:trông trẻ
+petrol | n:xăng
+sunrise | n:bình minh, lúc mặt trời mọc
+competitor | n:đối thủ cạnh tranh
+liberate | v:giải phóng
+cheerful | a:vui vẻ, tươi tỉnh
+warmth | n:sự ấm áp; hơi ấm
+semester | n:học kỳ
+burglar | n:kẻ trộm (đột nhập nhà)
+recite | v:đọc thuộc lòng, kể lại
+shiver | v:run, rùng mình || n:cơn rùng mình
+paddle | n:mái chèo || v:chèo (xuồng)
+aspirin | n:thuốc aspirin
+annoyed | a:bực mình, khó chịu
+monument | n:tượng đài, đài kỷ niệm
+blush | v:đỏ mặt || n:sự đỏ mặt; phấn má
+greatly | r:rất, rất nhiều
+audio | a:(thuộc) âm thanh
+stem | v:bắt nguồn từ (from) || n:thân cây, cuống
+elderly | a:cao tuổi, già
+careless | a:bất cẩn, cẩu thả
+carelessness | n:sự bất cẩn
+separation | n:sự chia cắt, sự tách rời; ly thân
+academic | a:(thuộc) học thuật, học tập || n:giảng viên, học giả
+thirst | n:cơn khát
+trim | v:cắt tỉa || a:gọn gàng
+traveler | n:khách du lịch, lữ khách
+traveller | n:khách du lịch, lữ khách
+mustard | n:mù tạt
+elementary | a:cơ bản, sơ cấp; tiểu học
+dissolve | v:hoà tan, tan ra; giải tán
+criticize | v:chỉ trích, phê bình
+criticise | v:chỉ trích, phê bình
+playground | n:sân chơi
+successfully | r:thành công
+strangely | r:một cách kỳ lạ
+limp | v:đi khập khiễng || a:mềm nhũn, ẻo lả
+disabled | a:khuyết tật; bị vô hiệu hoá
+gifted | a:có năng khiếu, tài năng
+tile | n:gạch lát; ngói
+weekly | a:hằng tuần || r:mỗi tuần
+knit | v:đan (len)
+runaway | n:người bỏ trốn || a:mất kiểm soát
+diver | n:thợ lặn
+reef | n:rạn san hô, đá ngầm
+terrorism | n:chủ nghĩa khủng bố
+surprisingly | r:đáng ngạc nhiên là
+superstar | n:siêu sao
+disturbance | n:sự quấy rầy; sự náo loạn
+govern | v:cai trị, quản lý; chi phối
+harness | v:khai thác (năng lượng, sức mạnh) || n:bộ dây đai, yên cương
+regional | a:(thuộc) vùng, khu vực
+annoy | v:làm bực mình
+curly | a:xoăn
+gallon | n:ga-lông (khoảng 3,8 lít ở Mỹ, 4,5 lít ở Anh)
+impatient | a:thiếu kiên nhẫn, nóng vội
+undress | v:cởi quần áo
+juicy | a:mọng nước
+unpack | v:dỡ đồ, mở (hành lý)
+heating | n:hệ thống sưởi; sự đun nóng
+vase | n:bình hoa, lọ hoa
+renew | v:gia hạn; làm mới
+fisherman | n:ngư dân, người đánh cá
+historic | a:có ý nghĩa lịch sử
+loaf | n:ổ bánh mì
+disappointing | a:đáng thất vọng
+supportive | a:hay ủng hộ, giúp đỡ
+embarrassment | n:sự ngượng ngùng, xấu hổ
+unpredictable | a:khó đoán trước
+bakery | n:tiệm bánh, lò bánh
+ecstasy | n:sự ngây ngất; thuốc lắc
+relaxing | a:thư giãn, dễ chịu
+motivation | n:động lực
+bathe | v:tắm
+gravy | n:nước xốt thịt
+rainy | a:có mưa, hay mưa
+devastating | a:tàn phá nặng nề; gây sốc, đau lòng
+melon | n:dưa (dưa lưới, dưa vàng)
+yogurt | n:sữa chua
+yoghurt | n:sữa chua
+requirement | n:yêu cầu, điều kiện cần
+dazzle | v:làm chói mắt, loá mắt; làm kinh ngạc
+tornado | n:lốc xoáy, vòi rồng
+parcel | n:bưu kiện, gói hàng
+boast | v:khoe khoang; tự hào có
+hardship | n:sự gian khổ, khó khăn
+shameful | a:đáng xấu hổ
+tumble | v:ngã nhào; sụt giảm mạnh || n:cú ngã
+pineapple | n:quả dứa, trái thơm
+orderly | a:ngăn nắp, có trật tự
+shampoo | n:dầu gội đầu
+skiing | n:môn trượt tuyết
+excess | n:sự dư thừa, sự quá mức || a:dư thừa
+stressful | a:căng thẳng
+smoothly | r:suôn sẻ, êm ả
+initially | r:ban đầu
+wither | v:héo, khô héo
+certainty | n:sự chắc chắn; điều chắc chắn
+amusement | n:sự vui thích; trò giải trí
+sphere | n:khối cầu, quả cầu; lĩnh vực, phạm vi
+abnormal | a:bất thường
+discourage | v:làm nản lòng; ngăn cản
+substantial | a:đáng kể, lớn
+horrify | v:làm kinh hãi
+sparkle | v:lấp lánh || n:ánh lấp lánh
+worthwhile | a:đáng, bõ công
+damp | a:ẩm ướt || n:sự ẩm ướt
+hairdresser | n:thợ làm tóc
+interact | v:tương tác, giao tiếp
+historian | n:nhà sử học
+examiner | n:giám khảo
+shortage | n:sự thiếu hụt
+jug | n:bình có tay cầm (đựng nước)
+saucer | n:đĩa lót tách
+decrease | v:giảm || n:sự giảm
+grilled | a:nướng (trên vỉ)
+whichever | d:bất cứ cái nào
+prosperity | n:sự thịnh vượng
+literary | a:(thuộc) văn học, văn chương
+unfold | v:mở ra; diễn ra, dần lộ ra
+inhabitant | n:cư dân
+jog | v:chạy bộ chậm || n:buổi chạy bộ
+tightly | r:chặt, sát
+fasten | v:buộc, cài, thắt chặt
+hasty | a:vội vàng, hấp tấp
+colorful | a:nhiều màu sắc, sặc sỡ
+colourful | a:nhiều màu sắc, sặc sỡ
+educational | a:(thuộc) giáo dục; có tính giáo dục
+bulletin | n:bản tin, thông báo
+flavour | n:hương vị
+flavor | n:hương vị
+cucumber | n:dưa chuột
+heater | n:lò sưởi, máy sưởi
+awareness | n:nhận thức, sự hiểu biết
+typically | r:thường, điển hình là
+enquiry | n:câu hỏi, yêu cầu thông tin; cuộc điều tra
+differ | v:khác, khác nhau (from)
+mischief | n:trò nghịch ngợm, tinh quái
+swimmer | n:người bơi, vận động viên bơi lội
+controversial | a:gây tranh cãi
+enthusiastic | a:nhiệt tình, hăng hái
+garment | n:quần áo, hàng may mặc
+hostel | n:nhà nghỉ tập thể, nhà trọ giá rẻ
+firefighter | n:lính cứu hoả
+endanger | v:gây nguy hiểm, đe doạ
+lettuce | n:rau xà lách
+electron | n:electron, điện tử
+underpants | n:quần lót
+cultivate | v:trồng trọt, canh tác; trau dồi, bồi dưỡng
+uneasy | a:bất an, không thoải mái
+refund | n:tiền hoàn lại || v:hoàn tiền
+folder | n:thư mục; bìa đựng hồ sơ
+extinction | n:sự tuyệt chủng
+leisure | n:thời gian rảnh, sự giải trí
+hiv | n:HIV, vi rút gây suy giảm miễn dịch ở người
+racial | a:(thuộc) chủng tộc
+economics | n:kinh tế học
+onstage | r:trên sân khấu
+tiring | a:mệt, gây mệt mỏi
+wrapping | n:giấy gói, bao bì
+reclaim | v:đòi lại, lấy lại; cải tạo (đất)
+simultaneously | r:đồng thời, cùng lúc
+cassette | n:băng cát-xét
+receptionist | n:nhân viên lễ tân
+sandal | n:dép xăng-đan
+intensive | a:chuyên sâu, cường độ cao
+endangered | a:có nguy cơ tuyệt chủng
+geography | n:địa lý, môn địa lý
+creativity | n:sự sáng tạo, óc sáng tạo
+graphic | n:hình đồ hoạ || a:(thuộc) đồ hoạ; sống động, chi tiết
+graphics | n:đồ hoạ
+omelet | n:trứng ốp lết, trứng cuộn
+omelette | n:trứng ốp lết, trứng cuộn
+animation | n:phim hoạt hình, hoạt ảnh; sự sôi nổi
+toothpaste | n:kem đánh răng
+vivid | a:sống động, rõ nét; rực rỡ
+dishonest | a:không trung thực, gian dối
+memorable | a:đáng nhớ
+preference | n:sở thích, sự ưa thích hơn
+reproduce | v:sinh sản; sao chép, tái tạo
+meditate | v:thiền; suy ngẫm
+disability | n:sự khuyết tật
+headphone | n:tai nghe
+jogging | n:việc chạy bộ
+unexpectedly | r:bất ngờ
+beginner | n:người mới bắt đầu
+socially | r:về mặt xã hội; trong giao tiếp
+largely | r:phần lớn, chủ yếu
+admiration | n:sự ngưỡng mộ
+fitness | n:thể lực, sự khoẻ khoắn; sự phù hợp
+oppress | v:áp bức, đàn áp
+wildly | r:điên cuồng, dữ dội; cực kỳ
+flunk | v:thi trượt
+glide | v:lướt, lượn || n:sự lướt
+gardening | n:việc làm vườn
+mislead | v:làm hiểu lầm, đánh lạc hướng
+genetically | r:về mặt di truyền
+unwell | a:không khoẻ
+interviewer | n:người phỏng vấn
+pollute | v:làm ô nhiễm
+carton | n:hộp giấy (đựng sữa), thùng các-tông
+inconvenient | a:bất tiện
+inscription | n:dòng chữ khắc
+playful | a:vui đùa, tinh nghịch
+fashionable | a:hợp thời trang, thời thượng
+drugstore | n:hiệu thuốc
+cola | n:nước ngọt cola
+crossroads | n:ngã tư; bước ngoặt
+unwanted | a:không mong muốn
+energetic | a:tràn đầy năng lượng, năng động
+aloud | r:to, thành tiếng
+cloudy | a:nhiều mây; đục
+violently | r:dữ dội, một cách bạo lực
+dishwasher | n:máy rửa bát
+bedside | n:cạnh giường
+politely | r:một cách lịch sự
+attain | v:đạt được
+stylish | a:phong cách, sành điệu
+disable | v:vô hiệu hoá, tắt; làm tàn tật
+dangerously | r:một cách nguy hiểm
+grammar | n:ngữ pháp
+accuracy | n:độ chính xác
+gymnastics | n:thể dục dụng cụ
+foggy | a:nhiều sương mù
+persuasive | a:có sức thuyết phục
+enjoyable | a:thú vị
+unusually | r:khác thường
+sophomore | n:sinh viên năm hai (Mỹ)
+tights | n:quần tất, quần bó
+broccoli | n:bông cải xanh
+narrative | n:câu chuyện, lời kể
+stormy | a:có bão; sóng gió, dữ dội
+motivate | v:thúc đẩy, tạo động lực
+fortnight | n:hai tuần
+swimsuit | n:đồ bơi
+settler | n:người định cư
+commonly | r:thường, phổ biến
+seaweed | n:rong biển
+doze | v:ngủ gật, chợp mắt || n:giấc ngủ lơ mơ
+entertainer | n:nghệ sĩ giải trí
+festive | a:(thuộc) lễ hội, vui như hội
+parental | a:(thuộc) cha mẹ
+unhealthy | a:không lành mạnh; ốm yếu
+sleepless | a:mất ngủ, không ngủ
+discomfort | n:sự khó chịu
+technological | a:(thuộc) công nghệ
+gall | n:sự trơ tráo; mật
+unfit | a:không phù hợp; không khoẻ mạnh
+moisture | n:độ ẩm, hơi ẩm
+nectar | n:mật hoa
+coastal | a:(thuộc) ven biển
+enclose | v:bao quanh; gửi kèm
+residential | a:(thuộc) khu dân cư, để ở
+safari | n:chuyến đi xem thú hoang (châu Phi)
+likeness | n:sự giống nhau
+snowy | a:có tuyết, phủ tuyết
+irritate | v:làm khó chịu, chọc tức; làm rát (da)
+hearty | a:nồng nhiệt; thịnh soạn
+ironing | n:việc ủi (là) quần áo
+turbulence | n:sự xáo trộn; vùng nhiễu động (máy bay)
+earnest | a:nghiêm túc, chân thành
+daze | v:làm choáng váng || n:trạng thái choáng váng
+unrelated | a:không liên quan
+penniless | a:không một xu dính túi
+diverse | a:đa dạng
+enjoyment | n:sự thích thú, niềm vui
+overweight | a:thừa cân
+unheard | a:(unheard of) chưa từng nghe thấy; không được lắng nghe
+animated | a:hoạt hình; sôi nổi
+accessible | a:dễ tiếp cận, có thể tới được
+pence | n:xu (số nhiều của penny, tiền Anh)
+brightly | r:sáng, rực rỡ
+overwork | v:làm việc quá sức || n:sự làm việc quá sức
+improper | a:không đúng, không phù hợp
+talkative | a:nói nhiều, thích trò chuyện
+conservation | n:sự bảo tồn
+encyclopedia | n:bách khoa toàn thư
+encyclopaedia | n:bách khoa toàn thư
+timetable | n:thời khoá biểu; lịch trình
+housework | n:việc nhà
+owing | p:(owing to) do, bởi vì
+photocopy | n:bản photo || v:photo, sao chụp
+advert | n:quảng cáo
+abundant | a:dồi dào, phong phú
+evenly | r:đều, bằng nhau
+specialise | v:chuyên về (in)
+impair | v:làm suy giảm
+remembrance | n:sự tưởng nhớ, sự hồi tưởng
+thriller | n:phim, truyện giật gân
+calculator | n:máy tính bỏ túi
+oily | a:nhiều dầu, nhờn
+enthusiast | n:người say mê, người đam mê
+format | n:định dạng, hình thức || v:định dạng
+preschool | n:trường mầm non
+diligence | n:sự chăm chỉ
+geology | n:địa chất học
+willingness | n:sự sẵn lòng
+revision | n:sự ôn tập; sự chỉnh sửa
+breathless | a:hết hơi, thở không kịp
+curriculum | n:chương trình học
+excitedly | r:một cách hào hứng
+cooker | n:bếp, nồi nấu
+consequently | r:do đó, vì vậy
+questionnaire | n:bảng câu hỏi khảo sát
+motorway | n:đường cao tốc
+nutritious | a:bổ dưỡng
+counselling | n:sự tư vấn tâm lý
+guitarist | n:nghệ sĩ ghi ta
+escalator | n:thang cuốn
+roundabout | n:vòng xuyến, bùng binh || a:vòng vo
+characterize | v:là đặc trưng của; mô tả
+scenic | a:có cảnh đẹp
+intermission | n:giờ giải lao
+retrospect | n:(in retrospect) khi nhìn lại
+underline | v:gạch chân; nhấn mạnh
+internationally | r:trên toàn thế giới, quốc tế
+anxiously | r:một cách lo lắng
+weekday | n:ngày trong tuần (thứ hai đến thứ sáu)
+ecological | a:(thuộc) sinh thái
+outweigh | v:vượt trội hơn, quan trọng hơn
+brainstorm | v:động não, cùng nhau nêu ý tưởng
+stomachache | n:cơn đau bụng
+lessen | v:làm giảm bớt
+informative | a:giàu thông tin, bổ ích
+shadowy | a:mờ tối; bí ẩn
+goalkeeper | n:thủ môn
+environmentalist | n:nhà hoạt động môi trường
+webcam | n:máy quay gắn máy tính, webcam
+nervousness | n:sự lo lắng, hồi hộp
+extensively | r:rộng rãi, trên diện rộng
+favourable | a:thuận lợi; có thiện cảm
+untidy | a:bừa bộn, luộm thuộm
+annoyance | n:sự bực mình, điều phiền toái
+annually | r:hằng năm
+intermediate | a:trung cấp; trung gian
+innovator | n:người đổi mới, nhà cải cách
+uninteresting | a:không thú vị, tẻ nhạt
+thunderous | a:ầm vang như sấm
+glint | v:loé sáng || n:tia sáng loé
+acknowledgement | n:sự thừa nhận; lời cảm ơn
+eagerness | n:sự háo hức
+calmness | n:sự bình tĩnh
+punctuation | n:dấu câu, cách chấm câu
+haven | n:nơi trú ẩn, chốn an toàn
+bilingual | a:song ngữ
+chronological | a:theo trình tự thời gian
+commute | v:đi lại hằng ngày giữa nhà và nơi làm || n:quãng đường đi làm hằng ngày
+loan | n:khoản vay, tiền cho vay || v:cho vay, cho mượn
+affordable | a:giá phải chăng, vừa túi tiền
+drown out | h:át đi, làm không nghe thấy (âm thanh khác)
+be drowned out | h:bị át đi (âm thanh)
+
+# Từ B2
+master | n:bậc thầy; chủ; thạc sĩ || v:thành thạo, nắm vững
+darling | n:anh yêu, em yêu; cưng
+moving | a:cảm động || a:đang chuyển động
+idiot | n:kẻ ngốc
+gasp | v:thở hổn hển; há hốc miệng || n:tiếng thở gấp
+mama | n:mẹ
+mamma | n:mẹ
+client | n:khách hàng
+mate | n:bạn, bạn thân || v:giao phối
+madam | n:thưa bà, quý bà
+narrator | n:người kể chuyện
+shooting | n:vụ nổ súng; việc quay phim
+crack | n:vết nứt || v:làm nứt; giải được (mật mã)
+crew | n:phi hành đoàn, thuỷ thủ đoàn; đội, nhóm
+odd | a:kỳ lạ || a:lẻ (số)
+hook | n:cái móc; lưỡi câu || v:móc vào
+spare | a:dự phòng; rảnh || v:dành cho (thời gian, tiền); tha cho
+expected | a:được mong đợi, dự kiến
+buzz | n:tiếng vo ve; sự xôn xao || v:kêu vo ve
+threaten | v:đe doạ
+sob | v:khóc nức nở || n:tiếng nức nở
+investigate | v:điều tra
+dna | n:ADN (vật chất di truyền)
+sexy | a:gợi cảm, quyến rũ
+madame | n:bà (cách gọi lịch sự, gốc Pháp)
+wipe | v:lau, chùi || n:khăn giấy ướt
+identify | v:nhận diện, xác định
+data | n:dữ liệu, số liệu
+mask | n:mặt nạ; khẩu trang || v:che giấu
+stock | n:hàng tồn kho; cổ phiếu || v:dự trữ, bán (mặt hàng)
+sexual | a:(thuộc) tình dục; giới tính
+stab | v:đâm || n:vết đâm
+spin | v:quay tròn, xoay || n:vòng quay
+bind | v:buộc, trói; ràng buộc
+remains | n:phần còn lại; di tích; thi hài
+smash | v:đập vỡ, đập tan || n:tiếng vỡ
+hunting | n:việc săn bắn
+colleague | n:đồng nghiệp
+swing | v:đu đưa, lắc lư || n:cái xích đu; sự thay đổi đột ngột
+chop | v:chặt, thái || n:miếng sườn
+destiny | n:số phận, định mệnh
+employee | n:nhân viên
+coward | n:kẻ hèn nhát
+estate | n:bất động sản, điền trang; tài sản để lại
+slap | v:tát, vỗ || n:cái tát
+charming | a:duyên dáng, quyến rũ
+coincidence | n:sự trùng hợp ngẫu nhiên
+bud | n:nụ, chồi
+ally | n:đồng minh || v:liên minh
+pee | v:đi tiểu
+whip | n:cái roi || v:quất; đánh (kem, trứng)
+ranger | n:kiểm lâm, nhân viên bảo vệ rừng
+rub | v:cọ, xoa, chà
+sniff | v:ngửi, hít hít || n:cái hít
+outfit | n:bộ quần áo, trang phục
+mighty | a:hùng mạnh, to lớn
+guts | n:lòng can đảm; ruột
+slam | v:đóng sầm; chỉ trích gay gắt
+suspicious | a:đáng ngờ; nghi ngờ
+gross | a:kinh tởm || a:tổng (trước khi trừ)
+procedure | n:quy trình, thủ tục
+bid | v:đấu giá, bỏ thầu || n:sự trả giá; nỗ lực giành
+hail | n:mưa đá || v:ca ngợi; vẫy gọi (taxi)
+therapy | n:liệu pháp, sự trị liệu
+squeeze | v:ép, vắt, siết
+helicopter | n:trực thăng
+distract | v:làm mất tập trung, làm xao nhãng
+payment | n:khoản thanh toán, sự trả tiền
+landing | n:sự hạ cánh, đổ bộ
+shield | n:cái khiên || v:che chở
+obey | v:vâng lời, tuân theo
+profile | n:hồ sơ, trang cá nhân; tiểu sử tóm tắt || n:dáng nhìn nghiêng
+execute | v:thực hiện, thi hành || v:hành quyết
+hood | n:mũ trùm đầu; nắp ca-pô (Mỹ)
+timing | n:sự chọn thời điểm
+widow | n:goá phụ
+rebel | n:người nổi loạn, quân nổi dậy || v:nổi loạn, chống lại
+offense | n:sự xúc phạm; hành vi phạm tội
+offend | v:xúc phạm, làm mất lòng
+cable | n:dây cáp
+prick | v:châm, chích
+vanish | v:biến mất
+underwear | n:đồ lót
+worrying | a:đáng lo
+beam | n:tia, chùm sáng; xà nhà || v:cười rạng rỡ
+rattle | v:kêu lạch cạch; làm bối rối
+dock | n:bến tàu
+embrace | v:ôm; đón nhận (ý tưởng, thay đổi)
+gambling | n:cờ bạc
+pose | v:đặt ra, gây ra (vấn đề, mối đe doạ); tạo dáng || n:tư thế
+obsess | v:ám ảnh
+worm | n:con giun, con sâu
+priority | n:sự ưu tiên, việc ưu tiên
+medication | n:thuốc men
+bruise | n:vết bầm tím || v:làm bầm
+grief | n:nỗi đau buồn (mất mát)
+massage | n:sự xoa bóp || v:xoa bóp
+attached | a:gắn bó; đính kèm
+naughty | a:hư, nghịch ngợm
+nerves | n:dây thần kinh; sự lo lắng
+doom | n:sự diệt vong, kết cục bi thảm
+ram | v:đâm mạnh vào || n:cừu đực
+recruit | v:tuyển dụng || n:tân binh, người mới
+phase | n:giai đoạn
+ritual | n:nghi thức, nghi lễ
+barn | n:nhà kho (nông trại)
+rocky | a:nhiều đá; khó khăn, trắc trở
+paperwork | n:giấy tờ, việc giấy tờ
+madness | n:sự điên rồ
+reference | n:sự nhắc đến, sự tham khảo; tài liệu tham khảo
+stain | n:vết bẩn, vết ố || v:làm bẩn, nhuộm màu
+valentine | n:thiệp Lễ Tình nhân; người yêu (ngày Valentine)
+clap | v:vỗ tay || n:tiếng vỗ tay
+detect | v:phát hiện
+necessarily | r:nhất thiết, tất yếu
+humble | a:khiêm tốn; bình dị
+radar | n:ra-đa
+deceive | v:lừa dối
+solar | a:(thuộc) mặt trời
+prom | n:dạ hội cuối cấp (Mỹ)
+scandal | n:vụ bê bối
+operator | n:người vận hành, tổng đài viên; nhà khai thác
+murmur | v:thì thầm || n:tiếng rì rầm
+gently | r:nhẹ nhàng
+snore | v:ngáy || n:tiếng ngáy
+backwards | r:về phía sau, lùi; ngược
+backward | r:về phía sau, lùi; ngược
+petty | a:vặt vãnh; nhỏ nhen
+spark | n:tia lửa || v:châm ngòi, khơi dậy
+consult | v:hỏi ý kiến, tham khảo
+pad | n:miếng đệm; tập giấy
+absurd | a:vô lý, lố bịch
+adore | v:yêu quý, rất thích
+creation | n:sự tạo ra; tác phẩm
+mortal | a:có thể chết; chí tử || n:người phàm
+fame | n:danh tiếng
+laser | n:tia laze
+hint | n:gợi ý, lời ám chỉ || v:ám chỉ
+enterprise | n:doanh nghiệp; tinh thần kinh doanh
+embassy | n:đại sứ quán
+relieved | a:nhẹ nhõm
+personnel | n:nhân sự
+factor | n:yếu tố, nhân tố
+anonymous | a:ẩn danh, giấu tên
+investigator | n:điều tra viên
+discharge | v:cho ra viện, cho xuất ngũ; thải ra || n:sự thải ra
+resume | v:tiếp tục lại || n:sơ yếu lý lịch (résumé)
+therapist | n:nhà trị liệu
+corporal | n:hạ sĩ || a:(thuộc) thân thể
+tub | n:bồn tắm, chậu
+cease | v:ngừng, chấm dứt
+rusty | a:bị gỉ; cùn đi (kỹ năng)
+sustain | v:duy trì; chịu đựng
+corporate | a:(thuộc) công ty, doanh nghiệp
+hush | v:im lặng, làm im || n:sự im lặng
+justify | v:biện minh, chứng minh là đúng
+pancake | n:bánh kếp
+worthless | a:vô giá trị
+employ | v:thuê, tuyển dụng; sử dụng
+violate | v:vi phạm, xâm phạm
+olive | n:quả ô liu
+genuine | a:thật, chính hãng; chân thành
+mutter | v:lẩm bẩm
+mumble | v:nói lầm bầm
+somewhat | r:hơi, phần nào
+institution | n:tổ chức, cơ quan; thể chế
+mansion | n:dinh thự, biệt thự lớn
+cellar | n:tầng hầm, hầm rượu
+peel | v:bóc vỏ, gọt vỏ || n:vỏ (quả)
+technical | a:(thuộc) kỹ thuật, chuyên môn
+laptop | n:máy tính xách tay
+stammer | v:nói lắp
+pine | n:cây thông
+imply | v:ngụ ý, hàm ý
+thread | n:sợi chỉ; chuỗi bình luận; mạch (truyện)
+rug | n:tấm thảm nhỏ
+bearing | n:sự liên quan, ảnh hưởng; phương hướng; ổ bi
+rider | n:người cưỡi ngựa, người đi xe (đạp, máy)
+tickle | v:cù, làm nhột
+quarrel | v:cãi nhau || n:cuộc cãi vã
+originally | r:ban đầu, vốn
+dose | n:liều lượng
+retirement | n:sự nghỉ hưu
+fatal | a:gây chết người, chí mạng
+rack | n:giá, kệ
+grain | n:hạt, ngũ cốc; thớ (gỗ)
+blink | v:chớp mắt, nháy || n:cái chớp mắt
+scheduled | a:đã lên lịch
+herb | n:thảo mộc, rau thơm
+hilarious | a:rất buồn cười
+expectation | n:sự kỳ vọng, mong đợi
+dreadful | a:kinh khủng, tệ hại
+racist | a:phân biệt chủng tộc || n:người phân biệt chủng tộc
+manual | n:sách hướng dẫn || a:thủ công, bằng tay
+passionate | a:đam mê, nồng nhiệt
+versus | p:đấu với; so với
+descend | v:đi xuống, hạ xuống
+creek | n:con lạch, suối nhỏ
+tumor | n:khối u
+tumour | n:khối u
+harmless | a:vô hại
+bartender | n:nhân viên pha chế
+arrogant | a:kiêu ngạo
+memorial | n:đài tưởng niệm || a:để tưởng niệm
+caring | a:chu đáo, biết quan tâm
+savings | n:tiền tiết kiệm
+cottage | n:nhà nhỏ ở nông thôn
+educated | a:có học thức
+wit | n:sự hóm hỉnh, trí thông minh
+collector | n:người sưu tầm
+sincere | a:chân thành
+pursuit | n:sự theo đuổi
+crucial | a:cực kỳ quan trọng, then chốt
+thrill | n:sự hồi hộp, cảm giác phấn khích || v:làm phấn khích
+donation | n:khoản quyên góp, sự hiến tặng
+verse | n:câu thơ, khổ thơ; lời (bài hát)
+ridge | n:sống núi, gờ
+brag | v:khoe khoang
+divided | a:bị chia rẽ
+grieve | v:đau buồn, thương tiếc
+honorable | a:đáng kính, danh dự
+honourable | a:đáng kính, danh dự
+supervisor | n:người giám sát, người hướng dẫn (luận văn)
+toxic | a:độc hại
+villager | n:dân làng
+regardless | r:bất chấp, dù thế nào (of)
+biological | a:(thuộc) sinh học; ruột (cha mẹ)
+duel | n:cuộc đấu tay đôi
+millionaire | n:triệu phú
+conceal | v:che giấu
+relevant | a:liên quan, thích hợp
+mold | n:nấm mốc; khuôn đúc || v:đúc, nặn
+mould | n:nấm mốc; khuôn đúc || v:đúc, nặn
+peep | v:nhìn trộm, hé nhìn || n:cái nhìn trộm
+gaze | v:nhìn chăm chú || n:cái nhìn chăm chú
+physician | n:bác sĩ
+desperately | r:tuyệt vọng; hết sức, vô cùng
+developing | a:đang phát triển
+instruct | v:hướng dẫn, chỉ thị
+retrieve | v:lấy lại, tìm lại
+transmit | v:truyền, phát
+unto | p:đến, cho (từ cổ của to)
+superintendent | n:người quản lý, giám đốc (khu, sở)
+burial | n:việc chôn cất
+yacht | n:du thuyền
+cane | n:gậy chống; cây mía
+itch | v:ngứa || n:sự ngứa; ham muốn
+sharply | r:mạnh, đột ngột; gay gắt
+disappearance | n:sự biến mất
+compassion | n:lòng trắc ẩn
+investor | n:nhà đầu tư
+anticipate | v:dự đoán, lường trước; mong đợi
+blaze | n:đám cháy lớn, ngọn lửa || v:cháy rực
+tramp | n:kẻ lang thang || v:đi nặng nề
+demanding | a:đòi hỏi cao, khắt khe
+recommendation | n:sự giới thiệu, lời khuyên
+legendary | a:huyền thoại, lừng danh
+yield | v:mang lại (sản lượng, kết quả); nhường || n:sản lượng
+identification | n:giấy tờ tuỳ thân; sự nhận dạng
+partnership | n:quan hệ đối tác, sự hợp tác
+spa | n:spa, khu nghỉ dưỡng nước khoáng
+carnival | n:lễ hội đường phố, hội hoá trang
+mustache | n:ria mép
+moustache | n:ria mép
+hairy | a:nhiều lông; nguy hiểm, rợn tóc gáy
+employer | n:chủ lao động, nhà tuyển dụng
+childish | a:trẻ con, ấu trĩ
+universal | a:phổ quát, chung cho tất cả
+relieve | v:làm giảm bớt, làm nhẹ (đau, lo)
+prospect | n:triển vọng, viễn cảnh
+vitamin | n:vi-ta-min
+microphone | n:micrô
+confine | v:giới hạn; giam giữ
+clumsy | a:vụng về
+curl | v:uốn cong, cuộn lại || n:lọn tóc xoăn
+dorm | n:ký túc xá
+dormitory | n:ký túc xá
+naval | a:(thuộc) hải quân
+arena | n:nhà thi đấu, đấu trường; lĩnh vực
+packet | n:gói nhỏ
+humiliating | a:nhục nhã, bẽ mặt
+reminder | n:lời nhắc nhở
+wink | v:nháy mắt || n:cái nháy mắt
+cube | n:hình lập phương, khối
+urban | a:(thuộc) thành thị, đô thị
+adoption | n:sự nhận con nuôi; sự áp dụng, chấp nhận
+lighten | v:làm nhẹ bớt; làm sáng lên
+conceive | v:hình dung, nghĩ ra; thụ thai
+paramedic | n:nhân viên cấp cứu
+tread | v:bước đi, giẫm lên
+consultant | n:cố vấn, chuyên gia tư vấn
+masterpiece | n:kiệt tác
+striking | a:nổi bật, gây ấn tượng
+plumber | n:thợ sửa ống nước
+dread | v:sợ hãi, lo sợ || n:nỗi kinh sợ
+agony | n:nỗi đau đớn tột cùng
+concerning | p:về, liên quan đến || a:đáng lo
+peer | n:người ngang hàng, bạn đồng lứa || v:nhìn kỹ, nheo mắt nhìn
+pluck | v:nhổ, hái; gảy (đàn)
+irresponsible | a:vô trách nhiệm
+entertaining | a:thú vị, mang tính giải trí
+detailed | a:chi tiết, tỉ mỉ
+refuge | n:nơi trú ẩn
+assumption | n:giả định
+decoration | n:sự trang trí, đồ trang trí
+microwave | n:lò vi sóng
+regime | n:chế độ
+cozy | a:ấm cúng
+cosy | a:ấm cúng
+overboard | r:xuống nước (từ trên tàu); (go overboard) làm quá
+maestro | n:bậc thầy (âm nhạc), nhạc trưởng
+humiliation | n:sự nhục nhã
+yummy | a:ngon tuyệt
+clam | n:con nghêu
+compensation | n:tiền bồi thường, sự đền bù
+yawn | v:ngáp || n:cái ngáp
+nuisance | n:điều phiền toái, kẻ gây phiền
+presidential | a:(thuộc) tổng thống
+revelation | n:điều tiết lộ, sự phát hiện bất ngờ
+distinguished | a:xuất sắc, lỗi lạc
+addicted | a:nghiện
+equip | v:trang bị
+yearn | v:khao khát, mong mỏi
+peacefully | r:một cách yên bình
+dearly | r:vô cùng, tha thiết; (pay dearly) trả giá đắt
+pentagon | n:hình ngũ giác; Lầu Năm Góc (the Pentagon)
+royalty | n:hoàng gia; tiền bản quyền
+cathedral | n:nhà thờ lớn
+inspect | v:kiểm tra, thanh tra
+burglary | n:vụ trộm (đột nhập nhà)
+litter | n:rác vứt bừa bãi || v:xả rác || n:lứa (chó, mèo con)
+revive | v:hồi sinh, phục hồi
+ignorance | n:sự thiếu hiểu biết
+unbearable | a:không thể chịu nổi
+merge | v:hợp nhất, sáp nhập
+medieval | a:(thuộc) thời Trung cổ
+unacceptable | a:không thể chấp nhận
+startle | v:làm giật mình
+bourbon | n:rượu whisky ngô (Mỹ)
+catastrophe | n:thảm hoạ
+understandable | a:dễ hiểu, có thể thông cảm
+ghetto | n:khu ổ chuột, khu của người thiểu số
+marathon | n:cuộc chạy ma-ra-tông
+firearm | n:súng, vũ khí cầm tay
+spectacle | n:cảnh tượng, màn trình diễn ngoạn mục || n:(spectacles) kính mắt
+faculty | n:khoa (đại học); giảng viên; năng lực
+priceless | a:vô giá
+conductor | n:nhạc trưởng; người soát vé; chất dẫn (điện)
+belongings | n:đồ đạc cá nhân
+pajamas | n:đồ ngủ
+pyjamas | n:đồ ngủ
+transcript | n:bảng điểm; bản ghi lời nói
+trader | n:nhà buôn, nhà giao dịch
+hijack | v:cướp (máy bay, xe)
+soaked | a:ướt sũng
+surge | n:sự tăng vọt || v:tăng vọt, dâng trào
+skilled | a:lành nghề, có kỹ năng
+karaoke | n:karaoke
+linger | v:nán lại, kéo dài
+unaware | a:không biết, không nhận ra
+caravan | n:nhà lưu động (kéo sau xe); đoàn lữ hành
+secondly | r:thứ hai là
+genuinely | r:thật sự, chân thành
+suburb | n:ngoại ô, vùng ven
+astonishing | a:đáng kinh ngạc
+supplier | n:nhà cung cấp
+calmly | r:một cách bình tĩnh
+gulp | v:nuốt ực || n:ngụm lớn
+extensive | a:rộng lớn, bao quát
+optimistic | a:lạc quan
+bravery | n:lòng dũng cảm
+diversion | n:sự chuyển hướng; trò tiêu khiển
+revenue | n:doanh thu, nguồn thu
+getaway | n:kỳ nghỉ ngắn; sự tẩu thoát
+leash | n:dây dắt chó
+ax | n:cái rìu
+generosity | n:sự hào phóng
+breakup | n:sự chia tay, tan vỡ
+holder | n:người giữ, người sở hữu; đồ để giữ
+margin | n:lề (trang); khoảng chênh lệch; biên lợi nhuận
+venue | n:địa điểm tổ chức
+doorway | n:ô cửa, lối vào
+electronics | n:điện tử học; đồ điện tử
+daytime | n:ban ngày
+cheeky | a:láu lỉnh, hỗn xược (một cách đùa cợt)
+cruelty | n:sự tàn nhẫn, độc ác
+separately | r:riêng biệt, riêng ra
+effectively | r:một cách hiệu quả; trên thực tế
+soak | v:ngâm, làm ướt sũng
+rim | n:vành, mép
+twinkle | v:lấp lánh, nhấp nháy
+clog | v:làm tắc nghẽn || n:guốc gỗ
+presumably | r:có lẽ là, chắc là
+span | n:khoảng (thời gian, chiều dài) || v:kéo dài, trải dài
+hedge | n:hàng rào cây || v:phòng ngừa rủi ro
+inquire | v:hỏi, điều tra (into)
+moody | a:buồn rầu, hay thay đổi tâm trạng
+upright | a:thẳng đứng; ngay thẳng
+duplicate | v:sao chép || n:bản sao
+outlet | n:cửa hàng, đại lý; ổ cắm điện (Mỹ); cách giải toả
+enforce | v:thực thi (luật)
+exhausting | a:làm kiệt sức
+fragrance | n:hương thơm; nước hoa
+standby | n:sự dự phòng, trạng thái chờ
+probable | a:có khả năng xảy ra
+predictable | a:có thể đoán trước
+expansion | n:sự mở rộng
+trample | v:giẫm lên, chà đạp
+haste | n:sự vội vàng
+existing | a:hiện có
+trait | n:nét, đặc điểm (tính cách)
+daft | a:ngớ ngẩn
+straightforward | a:đơn giản, dễ hiểu; thẳng thắn
+bellow | v:gầm lên, rống lên
+glamorous | a:quyến rũ, hào nhoáng
+housewife | n:người nội trợ
+gloomy | a:ảm đạm, u ám
+motorbike | n:xe máy
+undoubtedly | r:chắc chắn, không nghi ngờ gì
+posh | a:sang trọng
+nomination | n:sự đề cử
+jeopardize | v:gây nguy hiểm, đe doạ
+jeopardise | v:gây nguy hiểm, đe doạ
+disregard | v:bất chấp, phớt lờ || n:sự coi thường
+funk | n:nhạc funk; tâm trạng chán nản
+deem | v:cho là, coi là
+icy | a:đóng băng, lạnh buốt
+needy | a:nghèo túng; cần được quan tâm nhiều
+dilemma | n:tình thế tiến thoái lưỡng nan
+refresh | v:làm tỉnh táo lại; làm mới
+dictator | n:nhà độc tài
+trivial | a:tầm thường, không quan trọng
+irritating | a:gây khó chịu
+fume | n:khói, hơi độc || v:nổi giận
+feat | n:kỳ tích
+accommodation | n:chỗ ở
+demolish | v:phá huỷ, phá dỡ
+thrilling | a:ly kỳ, hồi hộp
+formidable | a:đáng gờm, đáng nể
+irresistible | a:không thể cưỡng lại
+interruption | n:sự gián đoạn
+stride | n:bước dài; bước tiến || v:sải bước
+implication | n:hàm ý; hệ quả
+anguish | n:nỗi thống khổ
+inventor | n:nhà phát minh
+desperation | n:sự tuyệt vọng
+taunt | v:chế nhạo, chọc tức || n:lời chế nhạo
+evaluate | v:đánh giá
+nominee | n:người được đề cử
+folly | n:sự dại dột
+competent | a:có năng lực, thành thạo
+entrepreneur | n:doanh nhân khởi nghiệp, chủ doanh nghiệp
+stepmother | n:mẹ kế
+hesitation | n:sự do dự
+unlimited | a:không giới hạn
+remarkably | r:đáng kể, một cách đáng chú ý
+financially | r:về mặt tài chính
+merger | n:sự sáp nhập (công ty)
+awe | n:sự kinh ngạc, nể phục
+cardboard | n:bìa cứng, các-tông
+everlasting | a:vĩnh cửu
+rural | a:(thuộc) nông thôn
+immoral | a:trái đạo đức
+impulsive | a:bốc đồng
+flutter | v:vỗ (cánh), bay phấp phới
+journalism | n:nghề báo, báo chí
+pavement | n:vỉa hè (Anh); mặt đường (Mỹ)
+navigate | v:định hướng, tìm đường; lái (tàu, máy bay)
+offshore | a:ngoài khơi; ở nước ngoài (tài chính)
+brochure | n:tờ quảng cáo, sách giới thiệu
+bestow | v:ban tặng
+devote | v:cống hiến, dành cho
+shaky | a:run rẩy, lung lay
+barren | a:cằn cỗi
+qualification | n:bằng cấp, trình độ chuyên môn
+tenderness | n:sự dịu dàng; độ mềm
+attendance | n:sự có mặt, số người tham dự
+balanced | a:cân bằng, cân đối
+setback | n:trở ngại, bước lùi
+muse | n:nàng thơ, nguồn cảm hứng || v:trầm ngâm
+supervision | n:sự giám sát
+tack | n:hướng đi, cách tiếp cận; đinh nhỏ
+catalogue | n:danh mục, ca-ta-lô
+soaking | a:ướt sũng
+sincerity | n:sự chân thành
+landlady | n:bà chủ nhà trọ
+tulip | n:hoa tu-líp
+dignify | v:làm cho trang trọng, tôn lên
+preferably | r:tốt nhất là
+exhaust | v:làm kiệt sức; dùng hết || n:khí thải, ống xả
+catastrophic | a:thảm khốc
+partisan | a:đảng phái, thiên vị || n:người ủng hộ cuồng nhiệt; du kích
+troublesome | a:gây phiền phức
+rubble | n:đống gạch vụn, đổ nát
+diarrhea | n:bệnh tiêu chảy
+diarrhoea | n:bệnh tiêu chảy
+restriction | n:sự hạn chế, giới hạn
+witty | a:hóm hỉnh, dí dỏm
+accumulate | v:tích luỹ, tích tụ
+unstoppable | a:không thể ngăn cản
+foresee | v:thấy trước, lường trước
+amaze | v:làm kinh ngạc
+intersection | n:giao lộ, ngã tư; điểm giao
+gateway | n:cổng vào, cửa ngõ
+toil | v:làm việc vất vả || n:công việc cực nhọc
+chaotic | a:hỗn loạn
+picky | a:kén chọn
+inhabit | v:sống ở, cư trú
+manufacturing | n:ngành sản xuất, chế tạo
+proudly | r:một cách tự hào
+tabloid | n:báo lá cải
+rosy | a:hồng hào; lạc quan
+accordingly | r:theo đó, cho phù hợp; do đó
+rightly | r:một cách đúng đắn
+obedient | a:ngoan ngoãn, biết vâng lời
+satisfactory | a:thoả đáng, đạt yêu cầu
+enroll | v:ghi danh, đăng ký học
+comfortably | r:thoải mái, dễ dàng
+presidency | n:chức tổng thống, nhiệm kỳ tổng thống
+aluminum | n:nhôm
+commonwealth | n:khối thịnh vượng chung
+delicacy | n:món ngon, đặc sản; sự tinh tế
+skim | v:đọc lướt; hớt (váng, kem)
+dramatically | r:đáng kể, đột ngột
+imitation | n:sự bắt chước; đồ giả
+truthful | a:trung thực
+illustrate | v:minh hoạ
+lest | c:kẻo, để khỏi
+persist | v:kiên trì; kéo dài dai dẳng
+intrusion | n:sự xâm nhập, sự xen vào
+indifferent | a:thờ ơ, dửng dưng
+prestige | n:uy tín, thanh thế
+invoke | v:viện dẫn; gọi ra, khơi gợi
+coalition | n:liên minh
+unreliable | a:không đáng tin cậy
+preoccupy | v:làm bận tâm
+prehistoric | a:(thuộc) thời tiền sử
+precede | v:đi trước, xảy ra trước
+glare | n:ánh sáng chói; cái nhìn giận dữ || v:nhìn trừng trừng
+ponder | v:suy ngẫm
+disapprove | v:không tán thành
+outing | n:chuyến đi chơi ngắn
+casually | r:một cách thoải mái, tình cờ
+redo | v:làm lại
+disqualify | v:loại, tước quyền tham dự
+reasonably | r:khá là; một cách hợp lý
+endorse | v:ủng hộ, xác nhận; quảng cáo cho
+flawless | a:hoàn hảo, không tì vết
+ethnic | a:(thuộc) sắc tộc, dân tộc
+racism | n:nạn phân biệt chủng tộc
+ideology | n:hệ tư tưởng
+anticipation | n:sự mong đợi; sự dự liệu
+compassionate | a:giàu lòng trắc ẩn
+ironically | r:trớ trêu thay
+cello | n:đàn xe-lô
+shabby | a:tồi tàn, sờn cũ
+participation | n:sự tham gia
+endeavor | n:nỗ lực || v:cố gắng
+compatible | a:tương thích, hợp nhau
+obsessive | a:bị ám ảnh, quá mức
+electrician | n:thợ điện
+respiratory | a:(thuộc) hô hấp
+faulty | a:bị lỗi, hỏng
+handicap | n:bất lợi, trở ngại; tật nguyền
+overturn | v:lật đổ; lật ngược (phán quyết)
+affectionate | a:trìu mến, âu yếm
+carefree | a:vô tư, vô lo
+adventurous | a:thích phiêu lưu
+stereotype | n:khuôn mẫu, định kiến rập khuôn
+scribble | v:viết nguệch ngoạc || n:chữ viết nguệch ngoạc
+irritated | a:bực tức, khó chịu
+worldly | a:trần tục; từng trải
+transfusion | n:sự truyền máu
+potent | a:mạnh, có hiệu lực mạnh
+gorge | n:hẻm núi || v:ăn ngấu nghiến
+proximity | n:sự ở gần
+unavailable | a:không có sẵn; không rảnh
+conversion | n:sự chuyển đổi; sự cải đạo
+desirable | a:đáng mong muốn, hấp dẫn
+considerably | r:đáng kể
+discredit | v:làm mất uy tín
+skateboard | n:ván trượt
+mediocre | a:tầm thường, xoàng
+fulfil | v:thực hiện, hoàn thành; đáp ứng
+converse | v:trò chuyện || a:trái ngược
+prestigious | a:danh giá, có uy tín
+holocaust | n:cuộc tàn sát; nạn diệt chủng người Do Thái (the Holocaust)
+canon | n:bộ tác phẩm chuẩn mực; nguyên tắc
+exhaustion | n:sự kiệt sức; sự cạn kiệt
+unauthorized | a:trái phép, không được phép
+unauthorised | a:trái phép, không được phép
+acquisition | n:sự tiếp thu (ngôn ngữ, kỹ năng); sự mua lại
+luxurious | a:sang trọng, xa hoa
+magnify | v:phóng to, phóng đại
+wondrous | a:kỳ diệu
+trolley | n:xe đẩy (siêu thị, hành lý)
+righteousness | n:sự chính trực
+eternally | r:mãi mãi
+costly | a:tốn kém, đắt đỏ
+novelty | n:sự mới lạ, vật mới lạ
+doubtful | a:nghi ngờ; không chắc
+abolish | v:bãi bỏ
+indebted | a:mang ơn; mắc nợ
+excel | v:xuất sắc, giỏi vượt trội
+compile | v:biên soạn, tổng hợp
+conceit | n:tính tự phụ
+scarcely | r:hầu như không; vừa mới
+specify | v:chỉ rõ, quy định cụ thể
+literal | a:theo nghĩa đen
+prawn | n:con tôm
+mover | n:người chuyển nhà; người khởi xướng
+lucrative | a:sinh lợi, béo bở
+orchestral | a:(thuộc) dàn nhạc
+endlessly | r:không ngừng, bất tận
+obituary | n:cáo phó
+predicament | n:tình thế khó khăn
+deduction | n:sự suy luận; khoản khấu trừ
+migration | n:sự di cư
+downfall | n:sự sụp đổ, suy vong
+unfamiliar | a:không quen thuộc
+overhear | v:tình cờ nghe được
+fascination | n:sự say mê, sức cuốn hút
+microscopic | a:cực nhỏ, chỉ thấy qua kính hiển vi
+inflate | v:bơm phồng; thổi phồng (giá)
+actively | r:một cách tích cực, chủ động
+bossy | a:hách dịch, thích ra lệnh
+extraordinarily | r:cực kỳ, phi thường
+immerse | v:nhúng, ngâm; đắm mình vào
+brilliantly | r:xuất sắc; rực rỡ
+hospitalize | v:cho nhập viện
+hospitalise | v:cho nhập viện
+recollection | n:ký ức, sự nhớ lại
+recession | n:suy thoái kinh tế
+upbringing | n:sự nuôi dạy
+elegance | n:sự thanh lịch
+ample | a:dư dả, nhiều
+serene | a:thanh bình, yên ả
+tremor | n:cơn run; rung chấn nhỏ
+fictional | a:hư cấu
+ecstatic | a:sung sướng ngây ngất
+weakly | r:một cách yếu ớt
+nomad | n:dân du mục
+punctual | a:đúng giờ
+lush | a:tươi tốt, um tùm
+splatter | v:bắn tung toé
+shipwreck | n:vụ đắm tàu, xác tàu đắm
+pharmacist | n:dược sĩ
+exceptionally | r:đặc biệt, hiếm có
+fearsome | a:đáng sợ
+applicant | n:người nộp đơn, ứng viên
+informal | a:thân mật, không trang trọng
+selfless | a:vị tha, quên mình
+distortion | n:sự bóp méo, xuyên tạc
+wrongly | r:một cách sai lầm
+shoplifting | n:việc ăn cắp trong cửa hàng
+persuasion | n:sự thuyết phục
+sympathize | v:thông cảm, đồng cảm
+sympathise | v:thông cảm, đồng cảm
+unsafe | a:không an toàn
+liner | n:tàu chở khách lớn; lớp lót
+deficit | n:thâm hụt, sự thiếu hụt
+relaxation | n:sự thư giãn; sự nới lỏng
+brewery | n:nhà máy bia
+breathtaking | a:đẹp ngoạn mục, ngỡ ngàng
+unimaginable | a:không thể tưởng tượng
+catchy | a:dễ nhớ, bắt tai
+articulate | v:diễn đạt rõ ràng || a:ăn nói lưu loát
+bloodstream | n:dòng máu
+psychologically | r:về mặt tâm lý
+advancement | n:sự tiến bộ; sự thăng tiến
+adorn | v:trang trí, tô điểm
+innovative | a:sáng tạo, đổi mới
+guideline | n:hướng dẫn, nguyên tắc chỉ đạo
+nationwide | a:toàn quốc || r:trên toàn quốc
+silverware | n:đồ dùng bằng bạc; dao nĩa thìa
+inspirational | a:truyền cảm hứng
+inseparable | a:không thể tách rời
+excursion | n:chuyến tham quan ngắn
+passionately | r:một cách say mê
+tiresome | a:phiền phức, gây mệt mỏi
+gleam | v:sáng lấp lánh || n:tia sáng yếu
+unrest | n:tình trạng bất ổn, náo động
+nourish | v:nuôi dưỡng
+unwilling | a:không sẵn lòng, miễn cưỡng
+shopkeeper | n:chủ cửa hàng
+hone | v:mài giũa, trau dồi (kỹ năng)
+socialize | v:giao lưu, giao tiếp xã hội
+socialise | v:giao lưu, giao tiếp xã hội
+analogy | n:phép so sánh tương đồng
+dreamy | a:mơ màng, mộng mơ
+leaflet | n:tờ rơi
+chemotherapy | n:hoá trị
+amplify | v:khuếch đại, làm mạnh thêm
+benevolent | a:nhân từ, nhân hậu
+tremendously | r:vô cùng, cực kỳ
+refinery | n:nhà máy lọc (dầu, đường)
+forthcoming | a:sắp tới; cởi mở
+revival | n:sự hồi sinh, phục hưng
+seasonal | a:theo mùa
+unofficial | a:không chính thức
+sulfur | n:lưu huỳnh
+momentarily | r:trong giây lát; ngay lập tức (Mỹ)
+indispensable | a:không thể thiếu
+redundant | a:thừa, không cần thiết; bị cho nghỉ việc
+bustle | v:hối hả, nhộn nhịp || n:sự nhộn nhịp
+realization | n:sự nhận ra; sự thực hiện
+unsuccessful | a:không thành công
+hospice | n:cơ sở chăm sóc bệnh nhân cuối đời
+overstep | v:vượt quá (giới hạn)
+impolite | a:bất lịch sự
+dependable | a:đáng tin cậy
+stylist | n:nhà tạo mẫu (tóc, thời trang)
+puzzled | a:bối rối, khó hiểu
+mortify | v:làm xấu hổ, làm bẽ mặt
+bureaucracy | n:bộ máy hành chính, sự quan liêu
+playmate | n:bạn cùng chơi
+bracket | n:dấu ngoặc; khung, nhóm (thu nhập, tuổi)
+unhappiness | n:sự bất hạnh
+width | n:chiều rộng
+sanitation | n:vệ sinh môi trường
+engulf | v:nhấn chìm, bao trùm
+stagger | v:loạng choạng; làm sửng sốt
+handout | n:tài liệu phát tay; của bố thí
+timeless | a:vượt thời gian
+newscaster | n:phát thanh viên thời sự
+eagerly | r:một cách háo hức
+programmer | n:lập trình viên
+impartial | a:công bằng, không thiên vị
+thoughtless | a:vô tâm, thiếu suy nghĩ
+adversity | n:nghịch cảnh
+generously | r:một cách hào phóng
+prevention | n:sự ngăn ngừa, phòng chống
+prance | v:nhảy nhót, đi nhún nhảy
+coarse | a:thô, ráp; thô tục
+incur | v:gánh chịu, chuốc lấy
+disorderly | a:lộn xộn, gây rối
+exaggeration | n:sự phóng đại
+unpopular | a:không được ưa chuộng
+bewilder | v:làm hoang mang, bối rối
+misleading | a:gây hiểu lầm
+distressing | a:đau lòng, gây lo buồn
+polio | n:bệnh bại liệt
+micro | a:cực nhỏ, vi mô
+vigorous | a:mạnh mẽ, đầy sức sống
+quotation | n:lời trích dẫn; bảng báo giá
+ideally | r:lý tưởng nhất là
+radically | r:một cách triệt để, căn bản
+gook | n:(từ miệt thị người châu Á, không nên dùng)
+aggressively | r:một cách hung hăng, quyết liệt
+inflammation | n:chứng viêm
+unbeatable | a:không thể đánh bại
+sag | v:võng xuống, chùng xuống
+appropriately | r:một cách thích hợp
+compulsory | a:bắt buộc
+uneven | a:không bằng phẳng; không đều
+unrealistic | a:không thực tế
+nutshell | n:(in a nutshell) nói ngắn gọn; vỏ hạt
+admittedly | r:phải thừa nhận là
+labourer | n:người lao động chân tay
+dropout | n:người bỏ học giữa chừng
+nourishment | n:chất dinh dưỡng
+mobility | n:khả năng di chuyển, tính cơ động
+dissatisfied | a:không hài lòng
+tenderly | r:một cách dịu dàng
+falter | v:chùn bước, ngập ngừng, suy yếu
+perseverance | n:sự kiên trì
+catalyst | n:chất xúc tác, tác nhân thúc đẩy
+standstill | n:sự đình trệ, đứng yên
+dandelion | n:hoa bồ công anh
+denim | n:vải bò, vải denim
+bitterly | r:một cách cay đắng; (lạnh) buốt
+typhoid | n:bệnh thương hàn
+tiptoe | v:đi nhón chân
+repetition | n:sự lặp lại
+improbable | a:khó có thể xảy ra
+lengthy | a:dài dòng, kéo dài
+decorative | a:để trang trí
+pessimistic | a:bi quan
+playwright | n:nhà viết kịch
+cascade | n:thác nước nhỏ || v:đổ xuống ào ạt
+disillusion | v:làm vỡ mộng
+foolishly | r:một cách dại dột
+momentary | a:thoáng qua, nhất thời
+sanitary | a:hợp vệ sinh, (thuộc) vệ sinh
+presenter | n:người dẫn chương trình
+alcoholism | n:chứng nghiện rượu
+narcissistic | a:tự yêu mình thái quá
+persistence | n:sự kiên trì, bền bỉ
+cardigan | n:áo len cài khuy
+tatter | n:mảnh rách, giẻ rách
+skillful | a:khéo léo, thành thạo
+skilful | a:khéo léo, thành thạo
+deceptive | a:dễ gây nhầm lẫn, lừa dối
+comprehension | n:sự hiểu; bài đọc hiểu
+cornerstone | n:nền tảng, yếu tố cốt lõi
+critically | r:cực kỳ, nghiêm trọng; một cách phản biện
+misconception | n:quan niệm sai lầm
+overestimate | v:đánh giá quá cao
+unforeseen | a:không lường trước
+loosely | r:lỏng lẻo; một cách đại khái
+conceivable | a:có thể hình dung được
+clerical | a:(thuộc) công việc văn phòng
+cruelly | r:một cách tàn nhẫn
+delicately | r:một cách tinh tế, nhẹ nhàng
+vocalist | n:ca sĩ
+corona | n:quầng mặt trời, vành nhật hoa
+instill | v:thấm nhuần, truyền dần (giá trị)
+coherent | a:mạch lạc, chặt chẽ
+finely | r:(thái) nhỏ, mịn; một cách tinh tế
+piracy | n:nạn vi phạm bản quyền; nạn cướp biển
+papaya | n:quả đu đủ
+educator | n:nhà giáo dục
+stimulant | n:chất kích thích
+masseur | n:thợ xoa bóp (nam)
+oversize | a:quá khổ
+appreciative | a:biết ơn, biết trân trọng
+gravestone | n:bia mộ
+agonize | v:trăn trở, day dứt (over)
+hourly | a:hằng giờ, theo giờ
+revolutionize | v:cách mạng hoá, thay đổi hoàn toàn
+punctuality | n:sự đúng giờ
+suspiciously | r:một cách đáng ngờ, nghi ngờ
+jeweller | n:thợ kim hoàn
+transient | a:nhất thời, ngắn ngủi
+doubly | r:gấp đôi
+decomposition | n:sự phân huỷ
+repertoire | n:vốn tiết mục; tập hợp kỹ năng
+mastery | n:sự tinh thông, thành thạo
+stockpile | n:kho dự trữ || v:tích trữ
+preferable | a:tốt hơn, đáng chọn hơn
+inaccurate | a:không chính xác
+artificially | r:một cách nhân tạo
+transistor | n:bóng bán dẫn
+mogul | n:ông trùm, nhân vật có thế lực
+outback | n:vùng hẻo lánh (nước Úc)
+impressionist | n:hoạ sĩ trường phái ấn tượng; người nhại giọng
+humbug | n:trò bịp bợm
+politeness | n:sự lịch sự
+expressive | a:giàu biểu cảm
+reflective | a:phản chiếu; trầm tư
+metric | n:thước đo, chỉ số || a:(thuộc) hệ mét
+interactive | a:có tính tương tác
+dissident | n:người bất đồng chính kiến
+hatching | n:sự nở (trứng)
+circuitry | n:hệ thống mạch điện
+picturesque | a:đẹp như tranh
+leisurely | a:thong thả, nhàn nhã
+unjustly | r:một cách bất công
+anchorage | n:chỗ neo đậu
+debit | n:khoản ghi nợ || v:trừ tiền (tài khoản)
+irritation | n:sự khó chịu; chỗ rát, ngứa
+disorganized | a:thiếu tổ chức, lộn xộn
+retina | n:võng mạc
+invariably | r:luôn luôn, lúc nào cũng
+unmistakable | a:không thể nhầm lẫn
+originality | n:sự độc đáo
+culmination | n:đỉnh điểm, cao trào
+workaholic | n:người nghiện công việc
+pallet | n:tấm kê hàng, pa-lét
+impossibility | n:điều không thể
+vigorously | r:một cách mạnh mẽ
+motorist | n:người lái ô tô
+advent | n:sự xuất hiện, sự ra đời
+culturally | r:về mặt văn hoá
+vigor | n:sức mạnh, sự sung sức
+vigour | n:sức mạnh, sự sung sức
+frantically | r:cuống cuồng, điên cuồng
+filial | a:(thuộc) đạo làm con, hiếu thảo
+artistry | n:tài nghệ, tính nghệ thuật
+effectiveness | n:sự hiệu quả
+amazement | n:sự kinh ngạc
+benevolence | n:lòng nhân từ
+indescribable | a:không thể tả được
+adequately | r:một cách đầy đủ, thoả đáng
+rafter | n:rui, xà (mái nhà)
+fantastically | r:một cách tuyệt vời, cực kỳ
+idolize | v:thần tượng, tôn sùng
+ungodly | a:trái khoáy (giờ giấc), quá đáng
+thirdly | r:thứ ba là
+refute | v:bác bỏ, phản bác
+desolation | n:sự hoang tàn; nỗi cô quạnh
+scythe | n:cái liềm cán dài, lưỡi hái
+softness | n:sự mềm mại
+innocently | r:một cách ngây thơ
+availability | n:sự có sẵn; lịch rảnh
+publicize | v:công khai, quảng bá
+emergence | n:sự xuất hiện, nổi lên
+displeasure | n:sự không hài lòng
+inanimate | a:vô tri, vô sinh
+adaptable | a:dễ thích nghi
+barometer | n:khí áp kế; thước đo
+mournful | a:buồn thảm
+certification | n:chứng chỉ, sự chứng nhận
+droop | v:rũ xuống, cụp xuống
+inflammatory | a:(thuộc) viêm; kích động
+elective | n:môn tự chọn || a:không bắt buộc
+burgle | v:đột nhập ăn trộm
+desktop | n:máy tính để bàn; màn hình nền
+infer | v:suy ra
+disapproval | n:sự không tán thành
+inert | a:trơ, bất động
+pastoral | a:đồng quê, (thuộc) chăn nuôi
+pandemic | n:đại dịch
+offhand | a:xuề xoà, cộc lốc || r:ngay lúc này, không cần nghĩ
+neurosis | n:chứng loạn thần kinh
+outpatient | n:bệnh nhân ngoại trú
+bothersome | a:phiền toái
+furiously | r:một cách giận dữ; điên cuồng
+frugal | a:tiết kiệm, đạm bạc
+ambiguity | n:sự mơ hồ, nhập nhằng
+nano | a:cỡ na-nô, siêu nhỏ
+countryman | n:đồng hương; người nông thôn
+broadcaster | n:phát thanh viên; đài phát sóng
+waistcoat | n:áo ghi-lê
+environmentally | r:về mặt môi trường
+frigate | n:tàu khu trục nhỏ, tàu hộ vệ
+globally | r:trên toàn cầu
+steely | a:sắt đá, lạnh lùng
+undersea | a:dưới đáy biển
+successive | a:liên tiếp
+indulgent | a:nuông chiều
+untreated | a:chưa được điều trị; chưa xử lý
+temperate | a:ôn hoà, ôn đới
+footnote | n:chú thích cuối trang
+perspiration | n:mồ hôi
+undergraduate | n:sinh viên đại học
+emphatically | r:một cách dứt khoát, nhấn mạnh
+powerfully | r:một cách mạnh mẽ
+dissatisfaction | n:sự không hài lòng
+intravenous | a:(tiêm, truyền) tĩnh mạch
+improperly | r:không đúng cách
+cyberspace | n:không gian mạng
+authoritative | a:có uy tín, đáng tin cậy
+enthusiastically | r:một cách nhiệt tình
+outdo | v:vượt trội hơn
+malady | n:căn bệnh; tệ nạn
+forestry | n:lâm nghiệp
+gaiety | n:sự vui vẻ
+sexism | n:sự phân biệt giới tính
+additionally | r:thêm vào đó, ngoài ra
+absentee | n:người vắng mặt
+paintbrush | n:cọ vẽ, chổi sơn
+personify | v:nhân cách hoá; là hiện thân của
+unsatisfactory | a:không đạt yêu cầu, không thoả đáng
+shoplifter | n:kẻ ăn cắp trong cửa hàng
+atypical | a:không điển hình
+tactile | a:(thuộc) xúc giác
+visibly | r:rõ ràng, thấy rõ
+homeward | r:về nhà
+reorganize | v:tổ chức lại
+impatiently | r:một cách sốt ruột
+broadband | n:mạng băng thông rộng
+walkabout | n:chuyến đi bộ lang thang
+densely | r:dày đặc
+statewide | a:toàn bang
+orator | n:nhà hùng biện
+outgrow | v:lớn vượt quá, không còn vừa
+stopover | n:chặng dừng chân
+cellist | n:nghệ sĩ xe-lô
+familiarize | v:làm quen (with)
+salesperson | n:nhân viên bán hàng
+uncomfortably | r:một cách khó chịu
+bookmark | n:dấu trang || v:đánh dấu trang
+interpersonal | a:giữa người với người
+animate | v:làm cho sống động; tạo hoạt hình
+penalize | v:phạt, trừng phạt
+inference | n:sự suy luận
+alternatively | r:hoặc là, một cách khác là
+mystify | v:làm khó hiểu, hoang mang
+bulimia | n:chứng cuồng ăn
+outshine | v:toả sáng hơn, vượt trội
+pedantic | a:câu nệ tiểu tiết, ra vẻ mô phạm
+unconcerned | a:không quan tâm, không lo lắng
+apostrophe | n:dấu phẩy trên, dấu lược (')
+humanist | n:người theo chủ nghĩa nhân văn
+attentively | r:một cách chăm chú
+gravitation | n:lực hấp dẫn
+quantify | v:định lượng, lượng hoá
+descriptive | a:mang tính mô tả
+unhelpful | a:không giúp ích
+newsworthy | a:đáng đưa tin
+figurative | a:(nghĩa) bóng, ẩn dụ
+predictive | a:mang tính dự đoán
+resonant | a:vang, âm vang
+permanence | n:tính lâu dài
+attractiveness | n:sức hấp dẫn
+hyperbole | n:phép cường điệu, lời nói quá
+personification | n:phép nhân hoá; hiện thân
+overbook | v:nhận đặt chỗ quá số lượng
+modernize | v:hiện đại hoá
+practicality | n:tính thực tiễn
+olympiad | n:kỳ thi Olympic; Thế vận hội
+
+# Từ C1
+scoff | v:chế giễu, nhạo báng
+honk | v:bấm còi (xe) || n:tiếng còi xe
+rumble | v:kêu ầm ầm || n:tiếng ầm ầm
+removed | a:xa cách, tách biệt
+woo | v:lấy lòng, tán tỉnh
+hack | v:xâm nhập trái phép (máy tính); chặt mạnh || n:mẹo
+wicked | a:độc ác, xấu xa; (lóng) tuyệt
+flatter | v:tâng bốc, nịnh
+forensic | a:(thuộc) pháp y
+psychiatrist | n:bác sĩ tâm thần
+gypsy | n:người Digan
+strap | n:dây đeo, quai || v:thắt, buộc bằng dây
+fuse | n:cầu chì; ngòi nổ || v:hợp nhất
+torment | v:giày vò, hành hạ || n:sự đau khổ
+vicious | a:hung dữ, độc ác; (vòng) luẩn quẩn
+compel | v:buộc phải, thôi thúc
+legacy | n:di sản, tài sản thừa kế
+buzzer | n:chuông báo
+quest | n:cuộc tìm kiếm, hành trình
+sentimental | a:đa cảm, uỷ mị; (giá trị) tình cảm
+rustle | v:xào xạc, sột soạt
+slack | a:lỏng, chùng; lơ là || v:lười nhác
+resent | v:bực tức, oán giận
+classy | a:sang trọng, đẳng cấp
+flick | v:búng, gạt nhẹ || n:cái búng
+contractor | n:nhà thầu
+pioneer | n:người tiên phong || v:đi đầu
+stoke | v:nhóm thêm (lửa); khơi dậy
+expire | v:hết hạn
+parasite | n:ký sinh trùng; kẻ ăn bám
+render | v:khiến cho, làm cho; kết xuất (hình ảnh)
+crumble | v:vỡ vụn, sụp đổ
+maneuver | n:thao tác khéo léo; cuộc diễn tập || v:điều khiển khéo
+manoeuvre | n:thao tác khéo léo; cuộc diễn tập || v:điều khiển khéo
+whilst | c:trong khi
+psychiatric | a:(thuộc) tâm thần
+hypocrite | n:kẻ đạo đức giả
+bliss | n:niềm hạnh phúc tột cùng
+jurisdiction | n:thẩm quyền, quyền tài phán
+allege | v:cáo buộc, cho là (chưa có bằng chứng)
+plaster | n:vữa, thạch cao; băng cá nhân
+malfunction | n:sự trục trặc || v:trục trặc
+suspension | n:sự đình chỉ; hệ thống giảm xóc
+hostess | n:nữ chủ nhà; nữ tiếp viên
+flourish | v:phát triển mạnh, hưng thịnh
+testament | n:minh chứng; di chúc
+heroine | n:nữ nhân vật chính; nữ anh hùng
+immense | a:mênh mông, to lớn
+refreshing | a:sảng khoái; mới mẻ
+sprout | v:nảy mầm || n:mầm cây
+elevate | v:nâng lên, nâng cao
+grumble | v:càu nhàu
+descent | n:sự đi xuống; nguồn gốc, dòng dõi
+crumb | n:mẩu vụn
+intuition | n:trực giác
+wrench | n:cờ lê; cú vặn mạnh || v:giật mạnh, vặn
+insecure | a:tự ti, bất an; không an toàn
+plumbing | n:hệ thống ống nước
+clinical | a:(thuộc) lâm sàng
+peacock | n:con công
+salvage | v:cứu vớt, vớt vát
+marvel | v:kinh ngạc, thán phục || n:kỳ quan
+remotely | r:từ xa; (not remotely) chút nào
+confide | v:tâm sự, thổ lộ
+crave | v:thèm khát
+privileged | a:có đặc quyền; vinh dự
+munch | v:nhai rau ráu
+cynical | a:hoài nghi, bi quan về lòng người
+debut | n:sự ra mắt, lần đầu trình diễn
+comply | v:tuân thủ (with)
+stretching | n:sự co giãn, bài giãn cơ
+fusion | n:sự hợp nhất, kết hợp; nhiệt hạch
+traumatic | a:gây chấn thương tâm lý
+craving | n:cơn thèm
+credibility | n:sự đáng tin, uy tín
+implicate | v:làm liên luỵ, cho thấy có dính líu
+insensitive | a:vô cảm, thiếu tế nhị
+accustomed | a:quen với (to)
+mingle | v:trộn lẫn, hoà vào; trò chuyện với nhiều người
+bulk | n:phần lớn; số lượng lớn
+tinker | v:mày mò sửa chữa
+sauna | n:phòng xông hơi
+terrain | n:địa hình
+ingenious | a:tài tình, khéo léo
+phenomenal | a:phi thường
+twitch | v:co giật, giật nhẹ
+hedgehog | n:con nhím
+sarcastic | a:mỉa mai, châm biếm
+fiend | n:kẻ tàn ác; người nghiện, người mê
+extortion | n:sự tống tiền
+forfeit | v:bị mất (quyền), bị tước || n:tiền phạt
+duration | n:khoảng thời gian, thời lượng
+smug | a:tự mãn
+align | v:căn chỉnh, làm cho thống nhất
+voluntarily | r:một cách tự nguyện
+portray | v:miêu tả, khắc hoạ; đóng vai
+sedate | v:cho dùng thuốc an thần || a:trầm tĩnh
+beforehand | r:trước, từ trước
+oversee | v:giám sát
+blister | n:vết phồng rộp
+persecute | v:ngược đãi, bức hại
+credential | n:bằng cấp, chứng nhận; thông tin đăng nhập
+reap | v:gặt hái
+superficial | a:hời hợt, nông cạn; ngoài da
+graft | n:sự ghép (da, cây); sự tham nhũng
+provisions | n:lương thực, đồ dự trữ; điều khoản
+misplace | v:để thất lạc
+climax | n:cao trào, đỉnh điểm
+sarcasm | n:sự mỉa mai
+conjure | v:gợi lên (up); làm ảo thuật
+neutralize | v:trung hoà, vô hiệu hoá
+neutralise | v:trung hoà, vô hiệu hoá
+slob | n:người luộm thuộm, lười biếng
+impersonate | v:giả dạng, mạo danh
+spartan | a:khắc khổ, giản dị
+appliance | n:thiết bị gia dụng
+farce | n:trò hề
+invoice | n:hoá đơn
+predecessor | n:người tiền nhiệm
+aquarium | n:bể cá; thuỷ cung
+radiator | n:lò sưởi; bộ tản nhiệt
+gruesome | a:ghê rợn
+intellect | n:trí tuệ
+posture | n:tư thế, dáng
+scorn | n:sự khinh miệt || v:khinh bỉ
+confinement | n:sự giam giữ
+elusive | a:khó nắm bắt, khó tìm
+turmoil | n:sự hỗn loạn
+ferocious | a:dữ tợn, hung dữ
+adversary | n:đối thủ, kẻ địch
+buffer | n:vùng đệm, vật giảm chấn
+loom | v:lờ mờ hiện ra, sắp xảy đến || n:khung cửi
+staggering | a:gây sửng sốt, khổng lồ
+tedious | a:tẻ nhạt, chán ngắt
+commend | v:khen ngợi
+manicure | n:việc làm móng tay
+tantrum | n:cơn ăn vạ, cơn giận dỗi
+flask | n:bình giữ nhiệt; bình thót cổ
+maternal | a:(thuộc) người mẹ; đằng ngoại
+plausible | a:hợp lý, đáng tin
+midwife | n:nữ hộ sinh
+deceit | n:sự lừa dối
+battered | a:tơi tả, móp méo; bị đánh đập
+endorsement | n:sự ủng hộ, sự chứng thực
+somber | a:u ám, ảm đạm
+sombre | a:u ám, ảm đạm
+indefinitely | r:vô thời hạn
+sequel | n:phần tiếp theo (phim, truyện)
+ploy | n:mưu mẹo
+recharge | v:sạc lại; nạp lại năng lượng
+dissect | v:mổ xẻ, phân tích kỹ
+timid | a:rụt rè, nhút nhát
+dispense | v:phân phát; (dispense with) bỏ qua
+ventilation | n:sự thông gió
+flicker | v:nhấp nháy, bập bùng
+gourmet | n:người sành ăn || a:cao cấp (món ăn)
+frosty | a:giá lạnh; lạnh nhạt
+hypocrisy | n:thói đạo đức giả
+psyche | n:tâm lý, tâm hồn
+atmospheric | a:(thuộc) khí quyển; có không khí riêng
+unplug | v:rút phích cắm
+poise | n:sự điềm tĩnh, tự chủ
+prowl | v:đi rình mò
+persecution | n:sự ngược đãi, bức hại
+squander | v:phung phí
+agreeable | a:dễ chịu; bằng lòng
+bribery | n:sự hối lộ
+geological | a:(thuộc) địa chất
+wary | a:thận trọng, cảnh giác
+stamina | n:sức bền, sức chịu đựng
+churn | v:khuấy; (bụng) nôn nao || n:tỉ lệ khách rời bỏ
+elude | v:lẩn tránh, thoát khỏi
+antiquity | n:thời cổ đại; cổ vật
+exert | v:sử dụng, gây (sức ép, ảnh hưởng)
+detest | v:ghê tởm, căm ghét
+flattery | n:lời nịnh hót
+relapse | n:sự tái phát || v:tái phát, tái nghiện
+fatality | n:ca tử vong
+itinerary | n:lịch trình chuyến đi
+apt | a:thích hợp; dễ, có xu hướng (to)
+enormously | r:vô cùng, cực kỳ
+ludicrous | a:lố bịch, nực cười
+alienate | v:làm cho xa lánh
+provocative | a:khiêu khích; khơi gợi suy nghĩ
+complimentary | a:miễn phí (tặng kèm); khen ngợi
+degrade | v:làm suy giảm; hạ thấp phẩm giá
+gnaw | v:gặm
+unison | n:(in unison) đồng thanh, cùng lúc
+startling | a:đáng kinh ngạc, gây giật mình
+grapefruit | n:bưởi chùm
+ingenuity | n:sự khéo léo, tài sáng chế
+bubbly | a:sôi nổi, hoạt bát; có bọt
+clench | v:nghiến (răng), nắm chặt (tay)
+benign | a:lành tính; hiền lành
+plummet | v:lao xuống, giảm mạnh
+heighten | v:làm tăng, nâng cao
+pounce | v:vồ, chộp lấy
+conservatory | n:nhà kính; nhạc viện
+ordinarily | r:thông thường
+perceptive | a:nhạy bén, tinh ý
+degrading | a:làm mất phẩm giá
+likelihood | n:khả năng xảy ra
+scrutiny | n:sự xem xét kỹ lưỡng
+temperament | n:tính khí
+devotee | n:người hâm mộ, người sùng đạo
+occupant | n:người đang ở, người trong xe
+gape | v:há hốc miệng nhìn
+candid | a:thẳng thắn, chân thật
+utensil | n:dụng cụ (nhà bếp)
+claustrophobic | a:sợ không gian kín
+unsettling | a:gây bất an
+lapse | n:sự sơ suất; khoảng thời gian trôi qua || v:hết hiệu lực
+rarity | n:sự hiếm có
+lavatory | n:nhà vệ sinh
+tangle | n:mớ rối || v:làm rối
+aqua | a:màu xanh nước biển nhạt
+appal | v:làm kinh hoàng
+unconventional | a:khác thường, độc đáo
+alignment | n:sự căn chỉnh; sự liên kết
+reminisce | v:hồi tưởng
+compulsion | n:sự thôi thúc; sự ép buộc
+amid | p:giữa, trong lúc
+occupational | a:(thuộc) nghề nghiệp
+spacious | a:rộng rãi
+spontaneously | r:một cách tự phát
+expedite | v:đẩy nhanh
+deprivation | n:sự thiếu thốn
+tycoon | n:ông trùm, trùm tư bản
+quirky | a:khác người (một cách thú vị)
+bequeath | v:để lại (di sản)
+exodus | n:cuộc di cư ồ ạt
+conscientious | a:tận tâm, chu đáo
+insubordination | n:sự không phục tùng
+retrace | v:đi lại (đường cũ), lần lại
+nocturnal | a:hoạt động về đêm
+clutter | n:đống lộn xộn || v:làm bừa bộn
+tranquility | n:sự yên bình
+commendation | n:lời khen ngợi, tuyên dương
+anthropologist | n:nhà nhân học
+demographic | a:(thuộc) nhân khẩu học || n:nhóm dân số
+trampoline | n:bạt nhún
+niche | n:thị trường ngách; chỗ phù hợp
+haggle | v:mặc cả
+snooze | v:ngủ gà ngủ gật || n:giấc ngủ ngắn
+quirk | n:nét kỳ quặc, điều lạ lùng
+resonate | v:vang vọng; gây đồng cảm (with)
+fiddler | n:người chơi vĩ cầm
+exhilarating | a:phấn khích, sảng khoái
+tact | n:sự tế nhị
+magnetism | n:từ tính; sức hút
+repute | n:danh tiếng
+rendering | n:bản dựng hình; cách thể hiện
+pertinent | a:liên quan, thích đáng
+inexplicable | a:không thể giải thích
+intuitive | a:trực quan, theo trực giác
+bureaucratic | a:quan liêu
+dismal | a:ảm đạm, tồi tệ
+shambles | n:tình trạng hỗn độn
+sprawl | v:nằm ườn; trải rộng lộn xộn || n:sự mở rộng tràn lan
+concur | v:đồng ý, nhất trí
+negligent | a:cẩu thả, tắc trách
+compliance | n:sự tuân thủ
+latent | a:tiềm ẩn
+dismay | n:sự thất vọng, mất tinh thần || v:làm thất vọng
+formulate | v:xây dựng, trình bày (kế hoạch, ý tưởng)
+pinnacle | n:đỉnh cao
+knowledgeable | a:hiểu biết rộng
+gusto | n:sự hăng hái, thích thú
+rapport | n:mối quan hệ hoà hợp
+blockbuster | n:phim bom tấn
+tranquil | a:yên bình
+anthropology | n:nhân học
+profess | v:tự nhận, tuyên bố
+connoisseur | n:người sành (nghệ thuật, ẩm thực)
+physique | n:vóc dáng
+gushing | a:tuôn trào; khen quá lời
+drawback | n:nhược điểm, mặt hạn chế
+professionalism | n:tính chuyên nghiệp
+paternal | a:(thuộc) người cha; đằng nội
+degradation | n:sự suy thoái, xuống cấp
+docile | a:ngoan ngoãn, dễ bảo
+advisory | a:(thuộc) tư vấn, cố vấn
+headstrong | a:bướng bỉnh, cứng đầu
+daunting | a:đáng ngại, gây nản lòng
+rediscover | v:khám phá lại
+disdain | n:sự khinh thường || v:khinh thường
+specification | n:thông số kỹ thuật, yêu cầu chi tiết
+protagonist | n:nhân vật chính
+inexcusable | a:không thể tha thứ
+alleviate | v:làm giảm bớt, xoa dịu
+strapping | a:cao to, vạm vỡ
+cynicism | n:sự hoài nghi, yếm thế
+cynic | n:người hay hoài nghi
+adjoining | a:liền kề
+comprise | v:bao gồm
+desertion | n:sự đào ngũ, bỏ rơi
+temperamental | a:thất thường, nóng nảy
+bulky | a:cồng kềnh
+discourse | n:diễn ngôn, bài luận thuyết
+unsettle | v:làm bất an
+impede | v:cản trở
+unmanned | a:không người lái
+insightful | a:sâu sắc
+methodical | a:có phương pháp, ngăn nắp
+pleasurable | a:thú vị, dễ chịu
+screenwriter | n:biên kịch
+individuality | n:cá tính
+macabre | a:rùng rợn
+dissection | n:sự mổ xẻ, giải phẫu
+sponsorship | n:sự tài trợ
+pedicure | n:việc làm móng chân
+wrangle | v:cãi cọ, tranh cãi
+monotonous | a:đơn điệu
+homely | a:ấm cúng, giản dị (Anh); không đẹp (Mỹ)
+recognizable | a:dễ nhận ra
+recognisable | a:dễ nhận ra
+supple | a:mềm dẻo
+domesticate | v:thuần hoá
+reassurance | n:sự trấn an
+realist | n:người thực tế
+impediment | n:sự cản trở; tật (nói)
+apprehensive | a:lo sợ, e ngại
+inherently | r:vốn dĩ, về bản chất
+impersonal | a:lạnh lùng, không có tính cá nhân
+estimation | n:sự ước lượng, đánh giá
+riveting | a:cuốn hút
+roundup | n:bản tóm tắt tin; cuộc vây bắt
+apprenticeship | n:thời gian học nghề
+rudimentary | a:sơ đẳng, thô sơ
+avid | a:say mê, cuồng nhiệt
+respite | n:sự tạm nghỉ, thời gian nghỉ ngơi
+dislodge | v:đẩy ra khỏi chỗ
+upheaval | n:biến động lớn
+stately | a:trang nghiêm, uy nghi
+impersonation | n:sự mạo danh; sự nhại lại
+uneventful | a:yên ả, không có gì đáng kể
+substantially | r:đáng kể
+panorama | n:toàn cảnh
+seedling | n:cây con
+clammy | a:ẩm lạnh, nhớp nháp
+succulent | a:mọng nước || n:cây mọng nước
+antiquated | a:lỗi thời, cổ lỗ
+dutiful | a:có trách nhiệm, biết vâng lời
+tactful | a:khéo léo, tế nhị
+impersonator | n:người đóng giả, nhại giọng
+prolific | a:sáng tác nhiều; sinh sôi nhiều
+impervious | a:không thấm; không bị ảnh hưởng (to)
+claustrophobia | n:chứng sợ không gian kín
+voracious | a:phàm ăn; ham mê (đọc)
+indefinite | a:không xác định, vô thời hạn
+enterprising | a:năng động, dám nghĩ dám làm
+wry | a:hóm hỉnh châm biếm, nhăn nhó
+reminiscent | a:gợi nhớ (of)
+notwithstanding | p:mặc dù, bất chấp
+glean | v:thu lượm, góp nhặt (thông tin)
+extravagance | n:sự xa hoa, phung phí
+telltale | a:tố cáo, làm lộ
+ethically | r:về mặt đạo đức
+effortless | a:dễ dàng, không tốn sức
+abound | v:có rất nhiều
+perpetuate | v:duy trì mãi, kéo dài mãi
+personalize | v:cá nhân hoá
+speculative | a:có tính suy đoán; đầu cơ
+eclectic | a:đa dạng, chiết trung
+inexplicably | r:không thể giải thích được
+fanciful | a:hoang đường, kỳ lạ
+unwavering | a:kiên định, không lay chuyển
+monotony | n:sự đơn điệu
+retention | n:sự ghi nhớ; sự giữ lại
+gush | v:phun ra, tuôn trào || n:dòng phun
+engross | v:cuốn hút hoàn toàn
+unoccupied | a:trống, không có người
+wooded | a:có nhiều cây
+remedial | a:phụ đạo; khắc phục
+insubordinate | a:không phục tùng
+compliant | a:tuân thủ; dễ bảo
+inclusion | n:sự bao gồm; sự hoà nhập
+commercially | r:về mặt thương mại
+suburbia | n:vùng ngoại ô, lối sống ngoại ô
+altruistic | a:vị tha
+altruism | n:lòng vị tha
+overdraft | n:khoản thấu chi
+conformity | n:sự tuân theo, sự phù hợp
+exuberant | a:hồ hởi, tràn đầy sức sống
+exuberance | n:sự hồ hởi, sức sống dồi dào
+congregate | v:tụ tập
+symptomatic | a:có triệu chứng; là dấu hiệu của
+toughness | n:sự bền bỉ, cứng rắn
+artistically | r:một cách nghệ thuật
+acutely | r:một cách sâu sắc, gay gắt
+inexhaustible | a:vô tận
+pathos | n:sức gợi thương cảm
+lethargic | a:uể oải, lờ đờ
+lethargy | n:sự uể oải
+raunchy | a:tục tĩu, khiêu dâm
+tantamount | a:tương đương với (to)
+fabulously | r:tuyệt vời; cực kỳ (giàu)
+convoluted | a:rắc rối, phức tạp
+interject | v:nói xen vào
+detriment | n:sự tổn hại
+ornamental | a:để trang trí
+complementary | a:bổ sung cho nhau
+torturous | a:đau đớn, cực hình
+enviable | a:đáng ghen tị
+aesthetically | r:về mặt thẩm mỹ
+ventilate | v:thông gió
+panoramic | a:toàn cảnh
+immortalize | v:làm cho bất tử
+scrutinize | v:xem xét kỹ lưỡng
+settee | n:ghế sofa nhỏ
+exhibitionist | n:người thích phô trương
+nondescript | a:không có gì nổi bật
+gruelling | a:mệt nhoài, gian khổ
+versatility | n:tính linh hoạt, đa năng
+naivety | n:sự ngây thơ
+scathing | a:gay gắt, cay độc
+exhilaration | n:sự phấn chấn
+oddity | n:điều kỳ quặc
+synopsis | n:bản tóm tắt
+zany | a:ngộ nghĩnh, khôi hài
+undaunted | a:không nản lòng
+cessation | n:sự chấm dứt
+refurbish | v:tân trang
+quip | n:câu nói dí dỏm || v:nói đùa dí dỏm
+incisor | n:răng cửa
+restorative | a:giúp phục hồi
+innovate | v:đổi mới, sáng tạo
+
+# Từ C2
+echo | n:tiếng vang, tiếng vọng || v:vang vọng; nhắc lại
+whir | v:kêu vù vù
+interrogation | n:sự thẩm vấn
+interrogate | v:thẩm vấn
+tactic | n:chiến thuật, cách thức
+hitch | v:đi nhờ xe; buộc vào || n:trục trặc nhỏ
+proposition | n:đề nghị; mệnh đề
+informant | n:người cung cấp tin, chỉ điểm
+hysterical | a:cuồng loạn, kích động; cực kỳ buồn cười
+babble | v:nói lắp bắp, bi bô
+solitary | a:đơn độc, một mình
+artifact | n:hiện vật, đồ tạo tác
+hull | n:thân tàu; vỏ (hạt)
+scroll | v:cuộn (trang) || n:cuộn giấy
+transmitter | n:máy phát
+splinter | n:mảnh vụn, cái dằm
+moor | n:đồng hoang || v:neo tàu
+eminence | n:sự lỗi lạc
+apprehend | v:bắt giữ; hiểu
+trifle | n:chuyện vặt
+solitude | n:sự một mình, tĩnh lặng
+brink | n:bờ vực
+diminish | v:giảm bớt, suy giảm
+menace | n:mối đe doạ
+treacherous | a:phản trắc; nguy hiểm ngầm
+bogus | a:giả mạo
+parameter | n:tham số, thông số; giới hạn
+brood | v:nghiền ngẫm, ủ ê || n:đàn (con)
+reconcile | v:hoà giải; dung hoà
+helm | n:bánh lái; (at the helm) nắm quyền điều hành
+embed | v:gắn vào, nhúng
+herald | v:báo trước, mở ra
+gravitational | a:(thuộc) hấp dẫn, trọng lực
+unravel | v:gỡ rối, làm sáng tỏ; đổ vỡ
+huddle | v:túm tụm lại || n:nhóm túm tụm
+vermin | n:động vật gây hại
+rift | n:vết nứt; sự rạn nứt
+slab | n:phiến, tấm dày
+knack | n:tài, sở trường
+hoist | v:kéo lên, nâng lên
+hypothetical | a:giả định
+prone | a:dễ bị, dễ mắc (to); nằm sấp
+exorcism | n:lễ trừ tà
+fabricate | v:bịa đặt; chế tạo
+scavenger | n:động vật ăn xác thối; người nhặt nhạnh
+perch | v:đậu (chim), ngồi vắt vẻo || n:chỗ đậu
+maverick | n:người độc lập, không theo lề lối
+grievance | n:lời khiếu nại, nỗi bất bình
+malicious | a:ác ý, độc hại
+hysteria | n:sự cuồng loạn, kích động
+succumb | v:khuất phục, chịu thua (to)
+dribble | v:nhỏ dãi; rê bóng
+conduit | n:ống dẫn; kênh trung gian
+hermit | n:ẩn sĩ
+nostalgia | n:nỗi hoài niệm
+nostalgic | a:hoài niệm
+contraption | n:thiết bị kỳ cục
+cocoon | n:cái kén
+provocation | n:sự khiêu khích
+perverse | a:ngang ngược, trái khoáy
+paramount | a:tối quan trọng
+wallow | v:đắm chìm (in); đằm mình
+armory | n:kho vũ khí
+misdemeanor | n:tội nhẹ
+choreography | n:biên đạo múa
+lament | v:than khóc, than vãn || n:lời than khóc
+shimmer | v:lung linh, lấp lánh
+solicit | v:xin, kêu gọi (đóng góp, ý kiến)
+reproach | v:trách mắng || n:lời trách
+quiver | v:run rẩy || n:ống đựng tên
+palate | n:vòm miệng; khẩu vị
+ravish | v:làm mê hồn; cưỡng hiếp
+squirm | v:ngọ nguậy, lúng túng
+condone | v:dung túng, bỏ qua
+meticulous | a:tỉ mỉ
+meticulously | r:một cách tỉ mỉ
+whirlwind | n:cơn lốc || a:chóng vánh
+wholly | r:hoàn toàn
+loiter | v:la cà, lảng vảng
+brim | n:miệng, vành (cốc, mũ)
+infernal | a:(thuộc) địa ngục; đáng nguyền rủa
+corpus | n:kho ngữ liệu; tập hợp tác phẩm
+vandal | n:kẻ phá hoại (của công)
+rhetorical | a:tu từ
+requisition | n:lệnh trưng dụng, phiếu yêu cầu
+blubber | n:mỡ cá voi || v:khóc sướt mướt
+nigh | r:gần (từ cổ)
+topple | v:lật đổ; ngã nhào
+patronize | v:tỏ vẻ bề trên; là khách quen của
+patronise | v:tỏ vẻ bề trên; là khách quen của
+seismic | a:(thuộc) địa chấn; chấn động
+mangle | v:làm nát, xé nát
+anonymity | n:sự ẩn danh
+hindsight | n:sự nhận ra khi đã muộn
+agile | a:nhanh nhẹn, linh hoạt
+feign | v:giả vờ
+integration | n:sự hội nhập, tích hợp
+etch | v:khắc
+deviant | a:lệch chuẩn || n:kẻ lệch chuẩn
+fluctuation | n:sự dao động
+callous | a:nhẫn tâm, chai sạn
+adhere | v:tuân thủ; dính vào (to)
+electrode | n:điện cực
+rapture | n:sự sung sướng tột độ
+assimilate | v:đồng hoá, hoà nhập; tiếp thu
+assimilation | n:sự đồng hoá, hoà nhập
+squint | v:nheo mắt
+shoal | n:đàn (cá); bãi cạn
+consignment | n:lô hàng ký gửi
+subsidy | n:trợ cấp
+mesh | n:lưới || v:ăn khớp
+practitioner | n:người hành nghề (bác sĩ, luật sư)
+coax | v:dỗ dành
+blight | n:bệnh tàn rụi; tai hoạ || v:làm hỏng
+exalted | a:cao quý
+euphoria | n:cảm giác hưng phấn tột độ
+euphoric | a:hưng phấn, sung sướng tột độ
+gambit | n:nước cờ, mưu tính mở đầu
+tenacious | a:kiên trì, bền bỉ
+tenacity | n:sự kiên trì
+spatial | a:(thuộc) không gian
+allot | v:phân bổ
+allotment | n:phần được chia; mảnh đất trồng rau
+infallible | a:không bao giờ sai
+instantaneous | a:tức thì
+resuscitate | v:hồi sức cấp cứu
+resuscitation | n:sự hồi sức cấp cứu
+crippling | a:gây tê liệt, tàn phá nặng nề
+homestead | n:trang trại, nhà và đất
+notoriously | r:nổi tiếng (về điều xấu)
+notoriety | n:tai tiếng
+venomous | a:có nọc độc; hằn học
+patronizing | a:ra vẻ bề trên
+patronising | a:ra vẻ bề trên
+euphemism | n:uyển ngữ, cách nói giảm
+seedy | a:tồi tàn, mờ ám
+aptitude | n:năng khiếu
+contagion | n:sự lây lan
+philanthropist | n:nhà từ thiện
+philanthropy | n:hoạt động từ thiện
+philanthropic | a:từ thiện
+cull | v:chọn lọc; tiêu huỷ (gia súc)
+recluse | n:người sống ẩn dật
+crony | n:bạn bè thân hữu (hàm ý xấu)
+derelict | a:bỏ hoang, đổ nát
+baroque | a:(phong cách) ba-rốc, cầu kỳ
+myriad | n:vô số || a:vô vàn
+agility | n:sự nhanh nhẹn
+autonomous | a:tự trị; tự động, tự hành
+spire | n:chóp nhọn (tháp)
+meager | a:ít ỏi, đạm bạc
+meagre | a:ít ỏi, đạm bạc
+frolic | v:nô đùa
+materialize | v:trở thành hiện thực, xuất hiện
+innuendo | n:lời ám chỉ
+angst | n:nỗi bất an, lo âu
+accountability | n:trách nhiệm giải trình
+superfluous | a:thừa
+adept | a:thành thạo
+diffuse | v:khuếch tán, lan toả
+diligently | r:một cách chăm chỉ
+deterrent | n:biện pháp răn đe
+haughty | a:kiêu kỳ
+jargon | n:biệt ngữ, thuật ngữ khó hiểu
+forlorn | a:cô quạnh, tuyệt vọng
+conglomerate | n:tập đoàn đa ngành
+punitive | a:mang tính trừng phạt
+emulate | v:noi theo, bắt chước
+qualm | n:sự băn khoăn, áy náy
+imposition | n:sự áp đặt
+elated | a:phấn khởi, hân hoan
+elation | n:niềm hân hoan
+abject | a:cùng cực, thảm hại
+magnate | n:ông trùm (kinh doanh)
+testimonial | n:lời chứng thực, nhận xét của khách hàng
+flit | v:bay vụt, lướt nhanh
+aberration | n:sự khác thường, sai lệch
+abundantly | r:dồi dào; hết sức (rõ)
+spontaneity | n:sự ngẫu hứng, tự phát
+swivel | v:xoay || n:khớp xoay
+clinch | v:giành được, chốt được
+lyrical | a:trữ tình
+rife | a:lan tràn, đầy rẫy
+proprietary | a:độc quyền, có chủ sở hữu
+dampen | v:làm ẩm; làm giảm (nhiệt tình)
+depressive | a:trầm cảm, gây chán nản
+ebb | v:rút xuống, suy giảm || n:thuỷ triều rút
+belligerent | a:hiếu chiến
+vandalize | v:phá hoại (tài sản)
+additive | n:chất phụ gia
+menial | a:(việc) tay chân, tầm thường
+resounding | a:vang dội
+materialistic | a:thực dụng, ham vật chất
+contrive | v:sắp đặt, tìm cách
+austerity | n:chính sách thắt lưng buộc bụng
+austere | a:khắc khổ, nghiêm khắc
+precocious | a:phát triển sớm, già trước tuổi
+bereft | a:mất hết, thiếu vắng (of)
+redundancy | n:sự dư thừa; sự cho nghỉ việc
+interlude | n:khúc dạo, quãng nghỉ giữa
+fabled | a:huyền thoại, lừng danh
+posturing | n:sự làm bộ làm tịch
+hapless | a:xui xẻo
+ferocity | n:sự dữ dội
+abhor | v:ghê tởm
+rickety | a:ọp ẹp
+romp | v:nô đùa || n:trận thắng dễ
+vindicate | v:minh oan, chứng minh là đúng
+vindication | n:sự minh oan
+indignant | a:phẫn nộ
+deficient | a:thiếu hụt
+virtuoso | n:nghệ sĩ bậc thầy
+delicatessen | n:cửa hàng đồ ăn nguội
+vocational | a:(thuộc) dạy nghề
+hitherto | r:cho đến nay
+fluctuate | v:dao động, lên xuống
+arcane | a:khó hiểu, bí ẩn
+gauche | a:vụng về trong giao tiếp
+tantalize | v:trêu ngươi, làm thèm muốn
+fruition | n:sự thành hiện thực
+painstaking | a:công phu, tỉ mỉ
+painstakingly | r:một cách công phu, tỉ mỉ
+retrospective | a:hồi cố, nhìn lại
+substantiate | v:chứng minh (bằng bằng chứng)
+lurid | a:giật gân, ghê rợn; loè loẹt
+nonchalant | a:thản nhiên, thờ ơ
+prostrate | a:nằm sấp, phủ phục
+curate | v:tuyển chọn, phụ trách (triển lãm)
+opaque | a:mờ đục; khó hiểu
+irrevocable | a:không thể thay đổi
+irrevocably | r:không thể thay đổi
+constrained | a:bị hạn chế, gò bó
+averse | a:không thích, ác cảm (to)
+liaise | v:phối hợp, giữ liên lạc
+ephemeral | a:chóng tàn, phù du
+condensation | n:sự ngưng tụ
+rebuke | v:khiển trách || n:lời khiển trách
+inscrutable | a:khó dò, khó hiểu
+glitz | n:sự hào nhoáng
+scholarly | a:(thuộc) học thuật, uyên bác
+allegory | n:truyện ngụ ngôn, phúng dụ
+avian | a:(thuộc) loài chim
+palatable | a:ngon miệng; dễ chấp nhận
+topography | n:địa hình
+remit | v:chuyển tiền || n:phạm vi trách nhiệm
+ornate | a:trang trí công phu
+materialism | n:chủ nghĩa vật chất, thực dụng; chủ nghĩa duy vật
+malleable | a:dễ uốn nắn
+monastic | a:(thuộc) tu viện
+ostensibly | r:bề ngoài là, làm ra vẻ
+relegate | v:hạ bậc, đẩy xuống
+milieu | n:môi trường, bối cảnh xã hội
+mercantile | a:(thuộc) buôn bán
+pervasive | a:lan tràn khắp nơi
+preoccupation | n:mối bận tâm
+acrobatics | n:xiếc nhào lộn
+intrinsic | a:nội tại, vốn có
+oblique | a:gián tiếp; xiên, chéo
+wistful | a:bâng khuâng, tiếc nuối
+drudgery | n:công việc nhàm chán vất vả
+skew | v:làm sai lệch
+archetype | n:nguyên mẫu, hình mẫu điển hình
+torrential | a:(mưa) như trút nước
+revulsion | n:sự ghê tởm
+fallacy | n:nguỵ biện, quan niệm sai lầm
+haphazard | a:tuỳ tiện, lộn xộn
+consign | v:giao, phó mặc
+ethos | n:tinh thần, đặc trưng (cộng đồng)
+acrobatic | a:(thuộc) nhào lộn
+maelstrom | n:vòng xoáy hỗn loạn
+stringent | a:nghiêm ngặt
+facsimile | n:bản sao y
+dissension | n:sự bất đồng
+brandish | v:vung, khua (vũ khí)
+attrition | n:sự tiêu hao, hao mòn
+stipulation | n:điều khoản, điều kiện quy định
+subsidize | v:trợ cấp
+jarring | a:chói tai, gây khó chịu
+unadulterated | a:nguyên chất, thuần tuý
+disparaging | a:chê bai, coi thường
+contractual | a:(thuộc) hợp đồng
+wrack | v:hành hạ, giày vò
+spurious | a:giả mạo, không có căn cứ
+opulent | a:xa hoa, sang trọng
+proliferation | n:sự gia tăng nhanh
+parochial | a:hẹp hòi, cục bộ
+recitation | n:sự đọc thuộc lòng, ngâm thơ
+exude | v:toát ra, rỉ ra
+resound | v:vang dội
+preconception | n:định kiến có trước
+sterility | n:sự vô sinh; sự vô trùng
+etching | n:tranh khắc a-xít
+inexorably | r:không thể ngăn cản
+inexorable | a:không thể ngăn cản
+forfeiture | n:sự bị tước, tịch thu
+tactically | r:về mặt chiến thuật
+ardor | n:nhiệt huyết
+unequivocal | a:rõ ràng, dứt khoát
+impeccably | r:một cách hoàn hảo
+outmoded | a:lỗi thời
+patchy | a:loang lổ; chắp vá, không đều
+conscience | n:lương tâm
+
+# Khẩu ngữ, thán từ và tên riêng
+rose | n:hoa hồng || m:tên người
+bill | n:hoá đơn; dự luật; tờ tiền (Mỹ) || m:tên người
+mark | n:dấu, vết; điểm số || v:đánh dấu; chấm điểm || m:tên người
+jay | m:tên người || n:chim giẻ cùi
+oh | i:ồ, ôi, à
+ah | i:à, a, ôi
+ha | i:ha, à ha
+huh | i:hả, hử
+eh | i:hả, nhỉ
+wow | i:ồ, chà (ngạc nhiên, thích thú) || v:làm trầm trồ
+whoa | i:khoan đã, ôi chà
+whoo | i:hú, tuyệt (vui mừng)
+ooh | i:ồ, ôi (thích thú)
+aw | i:ôi (thương, tiếc)
+ugh | i:eo ôi, chán thật
+ho | i:ồ, ha
+er | i:ờ, à (ngập ngừng)
+yo | i:ê, chào (thân mật)
+yay | i:hoan hô, yeah
+boo | i:ú oà (doạ); ù (la ó chê)
+blah | i:vân vân, này nọ
+jeez | i:trời ạ
+gosh | i:ôi trời
+heck | i:quái quỷ, trời ạ (nói giảm)
+ouch | i:ái, đau quá
+oops | i:ối, lỡ tay rồi
+ahem | i:e hèm
+argh | i:á, trời ơi (bực, đau)
+aha | i:à ha, ra rồi
+hah | i:ha, à ha
+yah | i:ừ, ờ
+whew | i:phù (nhẹ nhõm)
+hooray | i:hoan hô
+alas | i:than ôi, tiếc thay
+psst | i:suỵt, này (gọi khẽ)
+shush | i:suỵt || v:bảo im lặng
+amen | i:a-men
+ciao | i:chào (tạm biệt)
+hiya | i:chào (thân mật)
+bravo | i:hoan hô, giỏi lắm
+wo | i:khoan đã
+dammit | i:chết tiệt
+goddamn | a:chết tiệt
+darn | i:chán thật, chết tiệt (nói giảm) || v:mạng (vá quần áo)
+dang | i:chán thật, trời ạ (nói giảm)
+hallelujah | i:ha-lê-lu-gia, tạ ơn Chúa
+nope | i:không (thân mật)
+nah | i:không (thân mật)
+aye | i:vâng, đồng ý (phương ngữ, đi biển)
+ay | i:vâng, đồng ý (từ cổ)
+yea | i:vâng, đồng ý (từ cổ)
+fuck | v:(tục) chửi thề; quan hệ tình dục
+fucker | n:(tục) đồ khốn
+shit | n:(tục) cứt; đồ tồi, chuyện vớ vẩn || i:(tục) chết tiệt
+shitty | a:(tục) tồi tệ
+crap | n:(tục) đồ bỏ đi, chuyện vớ vẩn
+crappy | a:(lóng) tồi, dở tệ
+bitch | n:(tục, xúc phạm) con khốn || v:(lóng) cằn nhằn
+ass | n:(tục) mông; đồ ngốc || n:con lừa
+arse | n:(tục, Anh) mông
+asshole | n:(tục) đồ khốn
+bastard | n:(tục) đồ khốn || n:con hoang
+bullshit | n:(tục) chuyện nhảm nhí
+piss | v:(tục) đi tiểu; (piss off) làm bực mình
+jerk | n:kẻ đáng ghét || v:giật mạnh
+dickhead | n:(tục) đồ ngu
+slut | n:(tục, xúc phạm) đĩ thoã
+whore | n:(tục, xúc phạm) gái điếm
+hooker | n:(lóng) gái mại dâm
+pussy | n:(tục) âm hộ; kẻ nhát gan || n:mèo con
+cunt | n:(rất tục, xúc phạm)
+fag | n:(xúc phạm, Mỹ) người đồng tính || n:(lóng, Anh) điếu thuốc lá
+faggot | n:(xúc phạm) người đồng tính nam
+nigger | n:(từ miệt thị người da đen, không nên dùng)
+negro | n:(từ cũ, xúc phạm) người da đen
+butt | n:mông; đầu mẩu (thuốc lá) || v:húc
+fart | v:đánh rắm || n:cái rắm
+boob | n:(lóng) ngực phụ nữ
+tit | n:(tục) ngực phụ nữ
+porn | n:phim ảnh khiêu dâm
+horny | a:(lóng) hứng tình
+orgasm | n:cực khoái
+puke | v:nôn mửa
+poop | n:(lóng) phân, cứt || v:ị
+em | o:họ, chúng nó (them, văn nói)
+ma | n:mẹ, má
+papa | n:bố, ba
+pa | n:bố, ba
+momma | n:mẹ
+ya | o:bạn, mày (you, văn nói)
+longer | r:lâu hơn; (no longer) không còn nữa
+sooner | r:sớm hơn
+higher | a:cao hơn
+greater | a:lớn hơn
+louder | a:to hơn (âm thanh)
+grunt | v:càu nhàu, ủn ỉn || n:tiếng càu nhàu
+groan | v:rên rỉ || n:tiếng rên
+goodbye | i:tạm biệt || n:lời tạm biệt
+christmas | n:lễ Giáng sinh
+halloween | n:lễ Halloween (31/10)
+thanksgiving | n:lễ Tạ ơn
+easter | n:lễ Phục sinh
+beep | n:tiếng bíp || v:kêu bíp
+bleep | n:tiếng bíp (điện tử)
+congratulation | n:lời chúc mừng
+lieutenant | n:trung uý
+colonel | n:đại tá
+sarge | n:trung sĩ (cách gọi tắt)
+buck | n:(lóng) đô la; con hươu đực
+chatter | v:nói huyên thuyên || n:tiếng trò chuyện rôm rả
+majesty | n:(Your Majesty) bệ hạ; vẻ uy nghi
+highness | n:(Your Highness) điện hạ
+excellency | n:(Your Excellency) ngài
+ought | v:nên, phải (ought to)
+sweetie | n:cưng, em yêu
+babe | n:cưng, em yêu; em bé
+hon | n:cưng (honey)
+british | a:(thuộc) nước Anh || n:người Anh
+mister | n:ông, ngài
+kidnap | v:bắt cóc
+kidnapper | n:kẻ bắt cóc
+indistinct | a:không rõ, lờ mờ
+growl | v:gầm gừ || n:tiếng gầm gừ
+alien | n:người ngoài hành tinh; người nước ngoài || a:xa lạ
+witch | n:mụ phù thuỷ
+attorney | n:luật sư
+europe | m:châu Âu
+asia | m:châu Á
+italian | a:(thuộc) nước Ý || n:người Ý, tiếng Ý
+mexican | a:(thuộc) Mexico || n:người Mexico
+canadian | a:(thuộc) Canada || n:người Canada
+cuban | a:(thuộc) Cuba || n:người Cuba
+swedish | a:(thuộc) Thuỵ Điển || n:tiếng Thuỵ Điển
+scottish | a:(thuộc) Scotland
+irish | a:(thuộc) Ireland || n:người Ireland
+scotch | n:rượu whisky Scotland || a:(thuộc) Scotland
+arab | n:người Ả Rập || a:(thuộc) Ả Rập
+arabic | n:tiếng Ả Rập || a:(thuộc) Ả Rập
+latin | n:tiếng La-tinh || a:(thuộc) La-tinh
+jewish | a:(thuộc) Do Thái
+muslim | n:người theo đạo Hồi || a:(thuộc) đạo Hồi
+yankee | n:người Mỹ (thân mật)
+india | m:Ấn Độ
+israel | m:nước Israel
+rome | m:thành Rome
+virginia | m:bang Virginia (Mỹ)
+orleans | m:Orleans (tên thành phố)
+chelsea | m:Chelsea (khu ở London; câu lạc bộ bóng đá)
+oxford | m:Oxford (thành phố, đại học ở Anh)
+holland | m:Hà Lan
+shanghai | m:Thượng Hải
+amazon | m:sông Amazon; công ty Amazon
+yale | m:đại học Yale (Mỹ)
+batman | m:Người Dơi
+superman | m:Siêu nhân
+facebook | m:mạng xã hội Facebook
+twitter | m:mạng xã hội Twitter (nay là X) || v:hót líu lo
+cia | b:Cục Tình báo Trung ương Mỹ
+ceo | b:giám đốc điều hành
+chick | n:gà con; (lóng) cô gái
+demon | n:quỷ, ác quỷ
+pant | v:thở hổn hển || n:(pants) quần dài
+siren | n:còi báo động
+zero | n:số không
+jean | n:(jeans) quần bò
+tied | a:bị buộc; hoà (điểm)
+screech | v:rít lên || n:tiếng rít
+exhale | v:thở ra
+moan | v:rên rỉ, than vãn || n:tiếng rên
+announcer | n:phát thanh viên
+monsieur | n:ông (tiếng Pháp)
+mademoiselle | n:cô (tiếng Pháp)
+herr | n:ông (tiếng Đức)
+thy | d:của ngươi (từ cổ)
+thou | o:ngươi (từ cổ)
+thee | o:ngươi (từ cổ)
+maid | n:người giúp việc (nữ)
+cock | n:con gà trống; (tục) dương vật
+virgin | n:trinh nữ || a:nguyên sơ, trinh nguyên
+custody | n:quyền nuôi con; sự giam giữ
+closet | n:tủ quần áo
+hum | v:ngân nga; kêu o o
+pathetic | a:thảm hại, đáng thương hại
+ding | n:tiếng đinh đoong || v:kêu đinh đoong
+whimper | v:rên rỉ, thút thít
+punk | n:nhạc punk; kẻ du côn
+wail | v:khóc than, gào
+sec | n:giây lát (second)
+commissioner | n:uỷ viên; cảnh sát trưởng
+kitty | n:mèo con; quỹ chung
+elder | a:lớn tuổi hơn || n:người lớn tuổi, bậc cao niên
+escort | v:hộ tống || n:người hộ tống
+creep | v:rón rén, bò || n:kẻ đáng sợ, quái dị
+footstep | n:bước chân, tiếng bước chân
+moron | n:đồ đần
+fin | n:vây cá
+pat | v:vỗ nhẹ || n:cái vỗ nhẹ
+scout | n:hướng đạo sinh; người trinh sát || v:do thám
+doorbell | n:chuông cửa
+foster | v:nuôi dưỡng, thúc đẩy || a:(cha mẹ, con) nuôi tạm
+filthy | a:bẩn thỉu
+squeal | v:kêu ré lên
+mar | v:làm hỏng, làm xấu
+homicide | n:tội giết người
+fingerprint | n:dấu vân tay
+thud | n:tiếng thịch
+randy | m:tên người || a:(lóng, Anh) hứng tình
+earl | n:bá tước
+ex | n:người yêu cũ, vợ/chồng cũ
+meantime | n:(in the meantime) trong lúc đó
+shove | v:xô, đẩy mạnh
+zombie | n:xác sống
+auntie | n:cô, dì, bác gái (thân mật)
+aunty | n:cô, dì, bác gái (thân mật)
+sync | v:đồng bộ || n:sự đồng bộ
+dine | v:dùng bữa tối
+blackmail | v:tống tiền || n:sự tống tiền
+alley | n:ngõ, hẻm
+locker | n:tủ có khoá
+pierce | v:xuyên, đâm thủng, xỏ lỗ
+reverend | n:mục sư (danh xưng)
+alpha | n:chữ alpha; bản thử đầu tiên
+whoop | v:reo hò
+creak | v:kêu cọt kẹt
+crane | n:cần cẩu; con sếu
+chap | n:gã, anh chàng
+bloke | n:gã, anh chàng (Anh)
+ace | n:quân át; người xuất sắc || v:làm xuất sắc (bài thi)
+rot | v:mục nát, thối rữa || n:sự mục nát
+liquor | n:rượu mạnh
+guardian | n:người giám hộ, người bảo vệ
+alibi | n:bằng chứng ngoại phạm
+clatter | v:kêu lách cách
+prosecutor | n:công tố viên
+prosecution | n:sự truy tố; bên công tố
+spike | n:sự tăng vọt; gai nhọn || v:tăng vọt
+dope | n:(lóng) ma tuý || a:(lóng) tuyệt
+crook | n:kẻ lừa đảo
+motel | n:nhà nghỉ ven đường
+sucker | n:kẻ khờ, dễ bị lừa; giác hút
+chime | v:(chuông) reo || n:tiếng chuông
+fist | n:nắm đấm
+blare | v:kêu inh ỏi
+ditch | n:mương, rãnh || v:(lóng) bỏ, đá
+cart | n:xe đẩy, giỏ hàng; xe kéo
+flush | v:xả nước (bồn cầu); đỏ mặt
+cooky | n:bánh quy
+awfully | r:vô cùng, cực kỳ
+kidney | n:quả thận
+prostitute | n:gái mại dâm
+booze | n:(lóng) rượu
+flirt | v:tán tỉnh
+halfway | r:nửa chừng, ở giữa
+sober | a:tỉnh táo, không say
+indistinctly | r:một cách không rõ
+howl | v:tru, hú; gào
+pervert | n:kẻ biến thái
+ranch | n:trang trại chăn nuôi
+bandit | n:tên cướp
+halt | v:dừng lại || n:sự dừng lại
+wade | v:lội
+nanny | n:người trông trẻ
+undercover | a:nằm vùng, bí mật
+poker | n:bài poker
+mi | n:nốt mi
+counselor | n:cố vấn, tư vấn viên
+sis | n:chị, em gái (thân mật)
+sniffle | v:sụt sịt
+sting | v:đốt, chích; làm đau nhói || n:vết đốt
+drift | v:trôi dạt || n:sự trôi dạt
+forgiveness | n:sự tha thứ
+sub | n:tàu ngầm; bánh mì kẹp dài; người thay thế
+smack | v:tát, đập || n:cái tát
+villain | n:nhân vật phản diện, kẻ ác
+rod | n:thanh, que; cần câu
+squeak | v:kêu cót két, chít chít
+sire | n:bệ hạ (cách xưng hô cổ)
+autopsy | n:khám nghiệm tử thi
+vault | n:hầm, kho tiền || v:nhảy qua
+whine | v:than vãn, rên rỉ
+riot | n:cuộc bạo loạn || v:nổi loạn
+rascal | n:đứa tinh nghịch, kẻ ranh mãnh
+en | b:(en route) trên đường đi
+savage | a:dã man, hoang dã || v:tấn công dữ dội
+vulnerable | a:dễ bị tổn thương
+hawk | n:diều hâu
+muffle | v:làm nghẹt (âm thanh)
+dummy | n:hình nộm; vật giả; đồ ngốc
+skinny | a:gầy nhom; bó sát (quần)
+dough | n:bột nhào; (lóng) tiền
+assassin | n:sát thủ, kẻ ám sát
+brat | n:đứa trẻ hư
+psycho | n:kẻ tâm thần (xúc phạm)
+psychopath | n:kẻ thái nhân cách
+armor | n:áo giáp; lớp giáp
+poke | v:chọc, thọc
+hiss | v:rít lên, kêu xì
+bingo | n:trò lô tô || i:trúng rồi
+harsh | a:khắc nghiệt, gay gắt
+cam | n:máy quay (camera)
+psychic | n:nhà ngoại cảm || a:có khả năng ngoại cảm
+condom | n:bao cao su
+nun | n:nữ tu, ni cô
+noodle | n:mì, bún, phở
+haul | v:kéo, chở || n:mẻ (hàng, lưới)
+si | n:nốt si
+scum | n:cặn bã; váng bẩn
+hercules | m:thần Héc-quyn
+grocery | n:hàng tạp hoá, thực phẩm
+gag | n:trò đùa; vật bịt miệng || v:buồn nôn, bịt miệng
+tuck | v:nhét, gấp vào; (tuck in) đắp chăn
+gal | n:cô gái (thân mật)
+rev | v:rồ ga
+wretch | n:kẻ khốn khổ
+prep | n:sự chuẩn bị || v:chuẩn bị
+sonic | a:(thuộc) âm thanh
+parole | n:sự tạm tha (tù nhân)
+forge | v:rèn; xây dựng (quan hệ); làm giả
+warden | n:người quản lý, cai ngục
+lure | v:dụ dỗ, nhử || n:sức hút; mồi nhử
+stalk | v:theo dõi, rình rập || n:thân cây, cuống
+stalker | n:kẻ bám đuôi, theo dõi
+constable | n:cảnh sát viên (Anh)
+instrumental | a:đóng vai trò quan trọng; (nhạc) không lời
+pimp | n:ma cô
+glue | n:keo dán || v:dán
+martial | a:(thuộc) võ, quân sự
+upside | n:mặt tích cực, lợi thế
+paranoid | a:hoang tưởng, đa nghi quá mức
+rehearse | v:diễn tập, tập dượt
+congress | n:Quốc hội (Mỹ); đại hội
+congressman | n:nghị sĩ Quốc hội (Mỹ)
+senate | n:Thượng viện
+pinch | v:véo, kẹp || n:một nhúm
+robber | n:tên cướp
+gamble | v:đánh bạc; liều || n:sự đánh cược
+stunt | n:pha nguy hiểm, màn trình diễn mạo hiểm || v:làm còi cọc
+whack | v:đập mạnh || n:cú đập mạnh
+champ | n:nhà vô địch (thân mật)
+notify | v:thông báo
+bluff | v:lừa, tháu cáy || n:lời doạ suông
+lunatic | n:kẻ điên
+hallway | n:hành lang
+scrub | v:cọ rửa || n:bụi rậm
+den | n:hang ổ; phòng sinh hoạt
+shotgun | n:súng săn
+distress | n:sự đau khổ, lo lắng; tình trạng nguy cấp
+bass | n:giọng trầm, đàn bass
+archer | n:cung thủ
+handcuff | n:còng tay || v:còng tay
+jolly | a:vui vẻ
+scoundrel | n:kẻ vô lại
+gotcha | i:hiểu rồi; bắt được rồi
+scrape | v:cạo, làm trầy || n:vết trầy
+jingle | n:nhạc quảng cáo ngắn; tiếng leng keng
+snatch | v:giật lấy, chộp
+crackle | v:kêu lách tách
+sensor | n:cảm biến
+patty | n:miếng thịt xay (trong burger)
+vest | n:áo ghi-lê (Mỹ); áo lót (Anh)
+seduce | v:quyến rũ, cám dỗ
+prank | n:trò chơi khăm
+shutter | n:cửa chớp; màn trập (máy ảnh)
+autograph | n:chữ ký (người nổi tiếng)
+bodyguard | n:vệ sĩ
+dispatch | v:cử đi, gửi đi || n:sự điều động
+drip | v:nhỏ giọt || n:giọt nước nhỏ
+drone | n:máy bay không người lái
+predator | n:thú săn mồi; kẻ săn mồi
+wig | n:tóc giả
+shriek | v:thét lên || n:tiếng thét
+cape | n:áo choàng không tay; mũi đất
+pregnancy | n:sự mang thai, thai kỳ
+scam | n:trò lừa đảo || v:lừa đảo
+mutant | n:sinh vật đột biến
+chopper | n:(lóng) trực thăng
+stash | v:giấu, cất giấu || n:kho giấu
+decease | n:sự qua đời
+static | a:tĩnh || n:nhiễu (sóng)
+bugger | n:(lóng, Anh) gã, đồ quỷ
+almighty | a:toàn năng
+snarl | v:gầm gừ
+rupee | n:đồng rupi
+ransom | n:tiền chuộc
+triple | a:gấp ba || v:tăng gấp ba
+maniac | n:kẻ điên cuồng
+casualty | n:thương vong
+stark | a:rõ rệt; khắc nghiệt, trơ trụi
+dame | n:quý bà (tước hiệu); (cổ) người đàn bà
+buffalo | n:con trâu, bò rừng
+thug | n:tên côn đồ
+donor | n:người hiến, nhà tài trợ
+boundary | n:ranh giới
+dodge | v:né, tránh
+beggar | n:người ăn xin
+diner | n:quán ăn nhỏ (Mỹ); thực khách
+grind | v:xay, nghiền; mài || n:công việc nhàm chán vất vả
+piper | n:người thổi sáo, kèn túi
+scrap | n:mẩu, mảnh vụn; phế liệu || v:bỏ, huỷ
+whatsoever | r:chút nào, bất cứ gì
+homeland | n:quê hương, tổ quốc
+bash | v:đập mạnh; chỉ trích
+ivy | n:dây thường xuân
+sip | v:nhấp || n:một ngụm nhỏ
+panties | n:quần lót nữ
+rogue | n:kẻ lừa đảo || a:hành động đơn lẻ, khó kiểm soát
+snort | v:khịt mũi
+dice | n:con xúc xắc || v:thái hạt lựu
+intern | n:thực tập sinh || v:thực tập
+errand | n:việc vặt
+font | n:phông chữ
+abduct | v:bắt cóc
+pod | n:vỏ (đậu); khoang nhỏ; viên nén (cà phê)
+auto | n:ô tô || a:tự động
+upbeat | a:lạc quan, vui tươi
+grid | n:lưới, ô lưới; mạng lưới (điện)
+brace | v:chuẩn bị tinh thần (yourself); chống đỡ || n:niềng răng (braces)
+expel | v:trục xuất, đuổi học
+whereabouts | n:nơi ở, tung tích || r:ở đâu
+morgue | n:nhà xác
+sexually | r:về mặt tình dục
+belle | n:người đẹp
+shipment | n:lô hàng; sự vận chuyển
+quid | n:(lóng, Anh) bảng Anh
+fragile | a:mong manh, dễ vỡ
+republican | n:đảng viên Cộng hoà || a:(thuộc) cộng hoà
+cub | n:con non (gấu, sư tử)
+tab | n:thẻ (trình duyệt); hoá đơn ghi nợ
+blond | a:(tóc) vàng hoe
+inaudible | a:không nghe thấy được
+puff | v:thở hổn hển, phả khói || n:làn (khói, hơi)
+intimidate | v:hăm doạ, làm khiếp sợ
+cardinal | n:hồng y || a:chủ yếu
+briefcase | n:cặp đựng tài liệu
+slay | v:giết; (lóng) làm quá xuất sắc
+jealousy | n:sự ghen tị, ghen tuông
+disgust | n:sự ghê tởm || v:làm ghê tởm
+marina | n:bến du thuyền
+psych | v:(psych out) làm mất tinh thần; (psyched) phấn khích
+rehab | n:sự cai nghiện, phục hồi chức năng
+precinct | n:khu vực, phân khu cảnh sát
+fugitive | n:kẻ chạy trốn
+behold | v:ngắm nhìn
+confidential | a:bí mật, bảo mật
+hunch | n:linh cảm || v:khom lưng
+integrity | n:sự chính trực; tính toàn vẹn
+canyon | n:hẻm núi lớn
+brook | n:con suối nhỏ
+mattress | n:nệm
+warp | v:làm cong vênh, bóp méo
+coroner | n:nhân viên điều tra tử thi
+taco | n:bánh taco (Mexico)
+attic | n:gác mái
+orphanage | n:trại trẻ mồ côi
+vengeance | n:sự báo thù
+clang | n:tiếng loảng xoảng
+junkie | n:con nghiện
+cracker | n:bánh quy giòn mặn
+chapel | n:nhà nguyện
+hose | n:ống nước mềm
+scoop | n:muỗng múc; tin độc quyền || v:múc
+peek | v:hé nhìn || n:cái nhìn trộm
+trump | v:lấn át, hơn hẳn || m:Trump (tên người)
+joker | n:người hay đùa; quân phăng teo
+pinky | n:ngón út
+lounge | n:phòng chờ, phòng khách || v:nằm ườn, thư giãn
+crunch | v:nhai rau ráu; (số liệu) xử lý || n:lúc gay go
+barb | n:ngạnh, gai; lời châm chọc
+shred | n:mảnh vụn || v:xé vụn
+sewer | n:cống nước thải
+raven | n:con quạ
+clink | v:kêu leng keng, chạm cốc
+stroll | v:đi dạo || n:cuộc đi dạo
+lump | n:cục, khối u || v:gộp chung
+squawk | v:kêu quang quác
+starter | n:món khai vị; người mới bắt đầu
+cupcake | n:bánh nướng cốc nhỏ
+grease | n:dầu mỡ || v:bôi mỡ
+trespass | v:xâm nhập trái phép
+veil | n:mạng che mặt; tấm màn || v:che phủ
+reckless | a:liều lĩnh, bất cẩn
+hulk | n:khối to lớn, xác tàu
+footprint | n:dấu chân; mức tác động (carbon footprint)
+cramp | n:chuột rút || v:làm gò bó
+treason | n:tội phản quốc
+nag | v:cằn nhằn, mè nheo
+nipple | n:núm vú
+missy | n:cô bé (cách gọi)
+fang | n:răng nanh
+portal | n:cổng, cổng thông tin
+loosen | v:nới lỏng
+enforcement | n:sự thực thi (luật)
+phony | a:giả, giả mạo || n:kẻ giả tạo
+gracious | a:lịch thiệp, tử tế
+marijuana | n:cần sa
+sway | v:đu đưa; tác động || n:ảnh hưởng
+protein | n:chất đạm, protein
+hustle | v:làm việc hối hả; chen lấn || n:sự hối hả
+chorus | n:điệp khúc; dàn đồng ca
+info | n:thông tin
+detention | n:sự giam giữ; phạt ở lại trường
+ping | n:tiếng ping; độ trễ mạng || v:nhắn, gửi tín hiệu
+poll | n:cuộc thăm dò ý kiến; sự bỏ phiếu || v:thăm dò
+lethal | a:gây chết người
+slug | n:con sên; viên đạn || v:đấm mạnh
+epic | a:hoành tráng || n:sử thi, thiên anh hùng ca
+gladly | r:sẵn lòng, vui vẻ
+fury | n:cơn thịnh nộ
+felony | n:trọng tội
+crate | n:thùng thưa (gỗ, nhựa)
+asylum | n:sự tị nạn; (cũ) bệnh viện tâm thần
+blunt | a:cùn; thẳng thừng
+nude | a:khoả thân
+slipper | n:dép đi trong nhà
+disrespect | n:sự thiếu tôn trọng || v:thiếu tôn trọng
+bunker | n:hầm trú ẩn
+waltz | n:điệu van
+bunk | n:giường tầng
+kin | n:họ hàng
+culprit | n:thủ phạm
+suffocate | v:làm ngạt thở, chết ngạt
+contestant | n:thí sinh, người dự thi
+yank | v:giật mạnh || n:(lóng) người Mỹ
+twilight | n:hoàng hôn, lúc chạng vạng
+tyre | n:lốp xe
+marker | n:bút lông; dấu mốc
+clearance | n:sự cho phép; hàng xả kho; khoảng trống
+seizure | n:sự tịch thu; cơn co giật
+ominous | a:đáng ngại, báo điềm xấu
+til | p:cho đến khi (until)
+urine | n:nước tiểu
+probation | n:thời gian thử việc; án treo
+mini | a:nhỏ, thu nhỏ
+destine | v:(destined) được định sẵn
+dispose | v:vứt bỏ, xử lý (of)
+skipper | n:thuyền trưởng, đội trưởng
+bollock | n:(tục, Anh) tinh hoàn; (bollocks) vớ vẩn
+brew | v:pha (trà, cà phê); ủ (bia) || n:đồ uống pha
+weirdo | n:kẻ lập dị
+dart | v:lao vút || n:phi tiêu
+hereby | r:bằng văn bản này, theo đây
+restless | a:bồn chồn, không yên
+exposure | n:sự tiếp xúc, phơi nhiễm; sự được biết đến
+medic | n:nhân viên y tế, quân y
+hog | n:con lợn || v:chiếm hết cho mình
+troll | n:kẻ quấy phá trên mạng; quỷ lùn || v:chọc phá trên mạng
+implant | v:cấy ghép || n:vật cấy ghép
+lace | n:ren; dây giày
+token | n:vật tượng trưng; mã thông báo; đồng xu (trò chơi)
+hump | n:cái bướu, gờ
+goon | n:tên côn đồ tay sai
+hormone | n:nội tiết tố, hoóc-môn
+setup | n:sự thiết lập, cách bố trí; cái bẫy
+greed | n:lòng tham
+booty | n:chiến lợi phẩm; (lóng) mông
+chow | n:(lóng) đồ ăn
+savior | n:vị cứu tinh
+lordship | n:(Your Lordship) ngài
+flyer | n:tờ rơi; hành khách đi máy bay
+magistrate | n:thẩm phán toà sơ thẩm
+coop | n:chuồng gà
+oyster | n:con hàu
+snoop | v:rình mò, dò xét
+morale | n:tinh thần, nhuệ khí
+stud | n:đinh tán; bông tai nhỏ; ngựa giống
+geek | n:người mê công nghệ, mọt
+jock | n:dân thể thao (Mỹ)
+overreact | v:phản ứng thái quá
+flare | v:bùng lên || n:pháo sáng
+defensive | a:phòng thủ, thủ thế
+pickup | n:xe bán tải; sự đón, lấy hàng
+timer | n:đồng hồ hẹn giờ
+bacterium | n:vi khuẩn
+janitor | n:lao công, người quét dọn
+homosexual | a:đồng tính || n:người đồng tính
+perish | v:chết, bỏ mạng; tiêu tan
+jackass | n:đồ ngu
+banner | n:biểu ngữ, băng rôn; ảnh bìa trang web
+shag | v:(lóng, Anh) quan hệ tình dục || n:thảm lông xù
+viking | n:người Viking
+scanner | n:máy quét
+platoon | n:trung đội
+cant | v:(viết sai của can't) không thể || n:lời sáo rỗng
+brothel | n:nhà chứa
+crank | n:tay quay; người lập dị || v:quay, tăng
+snitch | v:mách lẻo || n:kẻ chỉ điểm
+tweet | n:bài đăng trên Twitter || v:đăng Twitter; kêu chíp chíp
+graveyard | n:nghĩa địa
+buckle | n:khoá thắt lưng || v:cài khoá; oằn xuống
+sincerely | r:một cách chân thành; trân trọng (cuối thư)
+sibling | n:anh chị em ruột
+titan | n:người khổng lồ, nhân vật kiệt xuất
+rapist | n:kẻ hiếp dâm
+slit | n:khe hở, đường rạch || v:rạch
+mop | n:cây lau nhà || v:lau
+tribute | n:sự tri ân, tưởng nhớ; cống vật
+discreet | a:kín đáo, thận trọng
+rookie | n:lính mới, tân binh
+clank | n:tiếng loảng xoảng
+zap | v:tiêu diệt, bắn; (lò vi sóng) hâm nóng
+lone | a:đơn độc
+gambler | n:con bạc
+void | n:khoảng trống || a:vô hiệu (hợp đồng) || v:huỷ
+dictate | v:đọc cho viết; ra lệnh, quyết định
+believer | n:người tin, tín đồ
+memo | n:bản ghi nhớ
+irrelevant | a:không liên quan
+poppy | n:hoa anh túc
+thorn | n:gai
+perfection | n:sự hoàn hảo
+abort | v:huỷ bỏ giữa chừng; phá thai
+narcotic | n:chất gây nghiện
+bundle | n:bó, gói || v:gói lại, bán kèm
+vocal | a:(thuộc) giọng hát; thẳng thắn lên tiếng || n:giọng hát
+sanctuary | n:nơi trú ẩn; khu bảo tồn
+surgical | a:(thuộc) phẫu thuật
+hoot | v:(cú) kêu; la ó || n:tiếng cú
+fling | v:ném mạnh || n:mối tình chóng vánh
+hideous | a:gớm ghiếc
+accelerate | v:tăng tốc, đẩy nhanh
+norm | n:chuẩn mực, điều bình thường
+reel | n:cuộn (phim, dây); video ngắn || v:choáng váng
+righteous | a:chính trực, chính nghĩa
+squadron | n:phi đội, hải đội
+rendezvous | n:cuộc hẹn, điểm hẹn
+mute | v:tắt tiếng || a:câm, lặng thinh
+streak | n:chuỗi (thắng, ngày liên tiếp); vệt || v:lao nhanh
+cunning | a:xảo quyệt, tinh ranh
+entrust | v:giao phó
+chore | n:việc nhà, việc vặt
+wont | v:(viết sai của won't) sẽ không || a:quen, có thói quen
+filth | n:đồ dơ bẩn
+womb | n:tử cung
+insanity | n:sự điên rồ
+etc | b:vân vân
+condo | n:căn hộ chung cư
+rave | v:khen nức nở; nói huyên thuyên || n:tiệc nhạc điện tử
+thrash | v:đánh đập; đánh bại đậm; quẫy
+yelp | v:kêu ăng ẳng, kêu thét
+wrinkle | n:nếp nhăn || v:nhăn lại
+authentic | a:đích thực, chính gốc
+disobey | v:không vâng lời
+sander | n:máy chà nhám
+spank | v:phát vào mông
+cutter | n:dao cắt, máy cắt
+insert | v:chèn, nhét vào
+broom | n:cái chổi
+stutter | v:nói lắp
+ai | b:trí tuệ nhân tạo
+unleash | v:giải phóng, tung ra
+courier | n:người giao hàng, dịch vụ chuyển phát
+enlighten | v:khai sáng, làm sáng tỏ
+compass | n:la bàn; com-pa
+stereo | n:dàn âm thanh nổi
+enchant | v:làm say mê; yểm bùa
+bender | n:(lóng) cuộc nhậu dài
+ungrateful | a:vô ơn
+paddy | n:ruộng lúa
+pastry | n:bánh ngọt, bột làm bánh
+frustrate | v:làm nản lòng, bực bội
+cockroach | n:con gián
+convent | n:tu viện nữ
+youngster | n:thanh thiếu niên
+metro | n:tàu điện ngầm
+blackout | n:sự mất điện; sự ngất đi
+gutter | n:máng nước, rãnh
+costa | m:Costa (trong tên địa danh)
+pry | v:tò mò, xoi mói; cạy ra
+warmer | a:ấm hơn || n:đồ giữ ấm
+holler | v:hét to
+ammo | n:đạn dược
+hamlet | n:thôn, xóm nhỏ || m:Hamlet (vở kịch)
+intervention | n:sự can thiệp
+eyewitness | n:nhân chứng
+quack | v:kêu cạc cạc || n:lang băm
+missus | n:bà nhà, vợ (thân mật)
+inventory | n:hàng tồn kho, bản kiểm kê
+hassle | n:điều phiền phức || v:quấy rầy
+hacker | n:tin tặc
+parlor | n:phòng khách; tiệm (làm đẹp, kem)
+cadet | n:học viên (quân sự, cảnh sát)
+pr | b:quan hệ công chúng
+shameless | a:trơ trẽn, không biết xấu hổ
+turf | n:lớp cỏ; địa bàn
+ballistic | a:(thuộc) đạn đạo
+tang | n:vị chua gắt, mùi nồng
+attendant | n:nhân viên phục vụ, tiếp viên
+underworld | n:thế giới ngầm; âm phủ
+cackle | v:cười khanh khách; cục tác
+temp | n:nhân viên thời vụ
+spook | v:làm hoảng sợ || n:(lóng) ma; điệp viên
+slippery | a:trơn trượt
+invincible | a:bất khả chiến bại
+sane | a:tỉnh táo, minh mẫn
+madonna | m:Đức Mẹ; ca sĩ Madonna
+caress | v:vuốt ve
+civilize | v:khai hoá, làm cho văn minh
+ark | n:con thuyền lớn (Noah's Ark)
+eerie | a:kỳ quái, rợn người
+brute | n:kẻ vũ phu, thú vật
+rep | n:đại diện (bán hàng); lần lặp (tập gym)
+devour | v:ngấu nghiến
+pe | b:môn thể dục (Physical Education)
+driveway | n:đường lái xe vào nhà
+butch | a:nam tính (phụ nữ)
+martian | n:người Sao Hoả
+peck | v:mổ; hôn phớt || n:nụ hôn phớt
+lash | v:quất; chỉ trích || n:lông mi; roi
+homo | n:(xúc phạm) người đồng tính
+lynch | v:hành hình kiểu lin-sơ
+ashore | r:lên bờ
+discretion | n:sự tuỳ ý quyết định; sự kín đáo
+shortcut | n:lối tắt; phím tắt
+knuckle | n:khớp ngón tay
+coo | v:(bồ câu) gù; nói thủ thỉ
+cuddle | v:ôm ấp, âu yếm
+toot | v:bấm còi, thổi kèn
+expertise | n:chuyên môn, sự tinh thông
+hiccup | n:nấc cụt; trục trặc nhỏ
+vanilla | n:va-ni || a:cơ bản, đơn giản
+colt | n:ngựa non (đực)
+clamp | n:cái kẹp || v:kẹp chặt
+defect | n:lỗi, khuyết tật || v:đào ngũ
+accomplice | n:kẻ đồng loã
+
+# Tên người: nghĩa cổ của chúng ("john" là nhà vệ sinh) không được đứng đầu
+abigail, adam, alan, albert, alexander, alice, amy, andrea, andrew, angela, anna, anthony, archie, arthur | m:tên người
+ashley, bailey, barbara, barney, ben, benjamin, betty, billy, bob, bobby, brad, brandon, brenda, brent | m:tên người
+brian, burke, carol, caroline, carter, catherine, chandler, charles, charlie, chloe, christopher, chuck, claire, clarence | m:tên người
+cooper, cynthia, dan, daniel, daphne, david, davy, dean, dennis, dexter, diana, diane, dick, donna | m:tên người
+dorothy, douglas, drake, edward, elizabeth, emily, emma, eric, erica, erin, ernie, ethan, eve, evelyn | m:tên người
+felicity, fisher, ford, franklin, freeman, fritz, gary, gemma, george, gerald, gilbert, gloria, gregory, griffin | m:tên người
+hank, hannah, harper, harry, hector, helen, henry, hogan, holly, homer, ian, ike, ira, ivan | m:tên người
+jack, jacob, jacqueline, jake, james, jane, janet, janice, jason, jasper, jeffrey, jenny, jerry, jess | m:tên người
+jessica, jill, jimmy, jo, joan, joanna, joe, joey, john, johnny, jonathan, jones, joseph, josh | m:tên người
+joshua, judith, judy, julia, julian, julie, justin, karen, kate, kathleen, keith, ken, kevin, kimberly | m:tên người
+kirk, kyle, larry, laura, lee, leo, lewis, liam, linda, lisa, lizzie, logan, lucas, lucy | m:tên người
+luke, marc, marcel, margaret, maria, martha, martin, mary, mason, matthew, maxwell, meg, megan, melissa | m:tên người
+merlin, michael, mick, mike, miller, molly, morris, murphy, nancy, neal, neil, nelson, nick, noah | m:tên người
+nora, norman, oliver, olivia, oscar, otto, palmer, pam, patrick, paul, penelope, perry, peter, phoebe | m:tên người
+potter, rachel, ray, raymond, rebecca, regina, rex, richard, rick, robert, robin, roger, ronald, ruby | m:tên người
+russ, ruth, ryan, sally, sam, samuel, sandra, sara, sarah, scott, sean, sharon, shaw, sheila | m:tên người
+shelly, simon, sophie, spencer, stephen, steven, susan, tammy, tanner, ted, teresa, terry, thomas, tiffany | m:tên người
+tim, tom, tommy, tony, troy, tucker, turner, veronica, vic, victor, victoria, walter, warner, warren | m:tên người
+william, zoe | m:tên người

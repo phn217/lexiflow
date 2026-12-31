@@ -1,0 +1,131 @@
+import { hostOf, normalizeTerm } from '@lexiflow/core';
+import { Dictionary, fetchSource } from '@lexiflow/dictionary';
+import { h, LookupPopup } from '@lexiflow/popup';
+import { addDoc, countFading, getDevice, Library, LocalPopupApi, MucDatabase, setDevice } from '@lexiflow/store';
+import type { Article, FoundWord, Reply } from '../messages.ts';
+import { ALL_SITES, askPage, ensureInPage, openApp } from '../tabs.ts';
+
+const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+const db = new MucDatabase();
+const library = new Library(db);
+const dictionary = new Dictionary(fetchSource(new URL('/dict/', location.href).href));
+const changed = () => void chrome.runtime.sendMessage({ type: 'changed' });
+const go = async (path: string) => {
+  await openApp(path);
+  close();
+};
+const api = new LocalPopupApi(library, dictionary, { open: go, changed });
+const popup = new LookupPopup({ api, page: () => ({ title: '', url: '' }), inline: $('result') });
+
+const { theme, disabledHosts } = await getDevice(db);
+if (theme !== 'system') document.documentElement.style.colorScheme = theme;
+
+// ── Tra từ ──────────────────────────────────────────────────────────────
+
+const query = $<HTMLInputElement>('query');
+
+function lookup(): void {
+  const text = normalizeTerm(query.value);
+  if (!text) return;
+  document.documentElement.classList.add('looking');
+  popup.open({ text, sentence: '', offset: 0, anchor: { left: 0, top: 0, bottom: 0 } });
+}
+$('search').addEventListener('submit', (e) => (e.preventDefault(), lookup()));
+new MutationObserver(() => popup.isOpen || document.documentElement.classList.remove('looking')).observe($('result'), { childList: true });
+
+$('home').addEventListener('click', (e) => (e.preventDefault(), void go('/')));
+$('settings').addEventListener('click', () => void go('/cai-dat'));
+
+const wanted = new URLSearchParams(location.search).get('tra');
+if (wanted !== null) {
+  document.documentElement.classList.add('window');
+  query.value = wanted;
+  lookup();
+} else {
+  query.focus();
+  await Promise.all([showDue(), showHere()]);
+}
+
+// ── Từ cần ôn ───────────────────────────────────────────────────────────
+
+async function showDue(): Promise<void> {
+  const [due, total] = await Promise.all([countFading(db), library.allWords().then((words) => words.length)]);
+  const start = h('button', { type: 'button', className: due ? 'btn btn-ink' : 'btn', onclick: () => void go('/on') }, 'Ôn ngay');
+  $('due').replaceChildren(
+    ...(due
+      ? [h('span', { className: 'count stroke stroke-fading' }, `${due} từ đang phai`), start]
+      : total ? [h('p', { className: 'soft' }, 'Chưa từ nào phai. Mực sẽ nhắc bằng con số trên biểu tượng.')] : []),
+  );
+}
+
+// ── Trang đang mở ───────────────────────────────────────────────────────
+
+async function showHere(): Promise<void> {
+  const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+  const host = hostOf(tab?.url ?? '');
+  const everywhere = await chrome.permissions.contains(ALL_SITES);
+  if (tab?.id === undefined || !/^https?:/.test(tab.url ?? '')) return blocked(everywhere);
+  if (disabledHosts.includes(host)) return turnedOff(host);
+  try {
+    await ensureInPage(tab.id);
+    present(tab.id, host, await askPage<FoundWord[]>(tab.id, { type: 'words' }), everywhere);
+  } catch {
+    blocked(everywhere);
+  }
+}
+
+function askEverywhere(): HTMLElement {
+  return h('p', { className: 'soft' },
+    h('button', { type: 'button', className: 'link', onclick: () => void chrome.permissions.request(ALL_SITES).then((ok) => void (ok && close())) }, 'Luôn bật trên mọi trang'),
+    ' để khỏi phải bấm biểu tượng mỗi lần.');
+}
+
+function blocked(everywhere: boolean): void {
+  $('here').replaceChildren(
+    h('p', { className: 'soft' }, 'Chrome không cho tiện ích chạy ở trang này. Với tệp PDF: bôi đen chữ, bấm chuột phải rồi chọn “Tra bằng Mực”.'),
+    ...(everywhere ? [] : [askEverywhere()]),
+  );
+}
+
+function turnedOff(host: string): void {
+  const on = async () => {
+    await setDevice(db, { disabledHosts: (await getDevice(db)).disabledHosts.filter((other) => other !== host) });
+    changed();
+    close();
+  };
+  $('here').replaceChildren(h('h2', {}, `Mực đang tắt ở ${host}`), h('button', { type: 'button', className: 'btn', onclick: () => void on() }, 'Bật lại'));
+}
+
+function present(tabId: number, host: string, found: FoundWord[], everywhere: boolean): void {
+  const show = async (id: string) => {
+    await askPage(tabId, { type: 'show', id });
+    close();
+  };
+  const off = async () => {
+    await setDevice(db, { disabledHosts: [...(await getDevice(db)).disabledHosts, host] });
+    changed();
+    close();
+  };
+  const problem = h('p', { className: 'error', role: 'alert' });
+  const read = async () => {
+    const reply = await askPage<Reply<Article>>(tabId, { type: 'article' });
+    if (!reply.ok) return void (problem.textContent = reply.message);
+    const { title, text, url } = reply.value;
+    await go(`/doc/${await addDoc(db, { title, text, source: url, kind: 'page' })}`);
+  };
+  // Từ sắp quên lên trước: đó là từ đáng xem lại nhất trên trang này.
+  const order = ['fading', 'learning', 'new', 'mastered'];
+  const words = [...found].sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || b.count - a.count).slice(0, 40);
+  $('here').replaceChildren(
+    ...(words.length
+      ? [
+          h('h2', {}, `Từ của bạn ở ${host}`),
+          h('ul', { className: 'found' }, ...words.map((w) => h('li', {}, h('button', { type: 'button', lang: 'en', className: `stroke stroke-${w.status}`, title: 'Tới chỗ có từ này', onclick: () => void show(w.id) }, w.term)))),
+        ]
+      : [h('p', { className: 'soft' }, `Chưa có từ nào của bạn ở ${host}. Bấm đúp vào từ lạ để tra và lưu.`)]),
+    h('div', { className: 'row' }, h('button', { type: 'button', className: 'btn', onclick: () => void read() }, 'Đọc trang này trong Mực'), everywhere && h('button', { type: 'button', className: 'link', onclick: () => void off() }, 'Tắt ở đây')),
+    h('p', { className: 'soft' }, 'Xem bài có vừa sức không và học trước vài từ khó.'),
+    problem,
+    ...(everywhere ? [] : [askEverywhere()]),
+  );
+}

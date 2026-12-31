@@ -1,0 +1,37 @@
+.page-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 24px; margin-bottom: 26px; }
+.page-head p { margin-top: 8px; }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: -6px -10px 14px 0; }
+.stack { display: grid; gap: 16px; }
+.section { margin-top: 56px; }
+.section > h2 { margin-bottom: 14px; }
+.origin { color: var(--ink-soft); font-size: 13.5px; }
+
+mark { background: linear-gradient(transparent 74%, light-dark(#ffd65c, #a07c1a) 74%); color: inherit; }
+
+.explanation { display: grid; gap: 8px; }
+.explanation h3 { margin-top: 8px; font-size: 15px; }
+.explanation li { padding: 3px 0; }
+.structure > div { display: grid; grid-template-columns: minmax(110px, 38%) 1fr; gap: 4px 14px; padding: 4px 0; }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 4px 22px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.tabs a, .tabs button { padding: 10px 0; margin-bottom: -1px; color: var(--ink-soft); font-weight: 600; text-decoration: none; border-bottom: 3px solid transparent; }
+.tabs a:hover, .tabs button:hover { color: var(--ink); }
+.tabs [aria-current], .tabs [aria-selected='true'] { color: var(--ink); border-color: var(--violet); }
+
+/* Bảng số liệu đi kèm biểu đồ, cho người dùng trình đọc màn hình và ai thích đọc số. */
+.data-table { width: 100%; border-collapse: collapse; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.data-table th, .data-table td { padding: 6px 10px 6px 0; text-align: left; border-bottom: 1px solid var(--line); }
+.data-table th { font-weight: 600; }
+details > summary { cursor: pointer; color: var(--ink-soft); font-size: 14.5px; width: fit-content; }
+details > summary:hover { color: var(--ink); }
+
+.tip { position: fixed; z-index: 25; padding: 7px 11px; background: var(--ink); color: var(--paper); font-size: 14px; line-height: 1.35; border-radius: 0 8px 8px 8px; pointer-events: none; white-space: nowrap; }
+.tip b { font-weight: 650; }
+
+/* Biểu đồ đường: nét 2px, nền loang 10%, đường mốc đứt đoạn. */
+.curve-area { fill: var(--violet); opacity: 0.1; }
+.curve-line { fill: none; stroke: var(--violet); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.curve-target { stroke: var(--ink-soft); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.curve-cursor { stroke: var(--ink-faded); stroke-width: 1; }
+.curve-dot { fill: var(--violet); stroke: var(--paper); stroke-width: 2; }
+figure > svg text { fill: var(--ink-soft); font: 500 11px var(--font-ui); }

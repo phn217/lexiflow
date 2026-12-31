@@ -1,0 +1,42 @@
+/*
+ * Bản sắc: mực tím học trò trên giấy trắng, giấy thấm hồng, ánh đèn vàng.
+ * "Gần mực" là giao diện tối, "gần đèn" là giao diện sáng.
+ * Đổi giao diện bằng cách đặt color-scheme ở phần tử gốc; mỗi màu tự chọn bản sáng hoặc tối.
+ */
+:root,
+:host {
+  color-scheme: light dark;
+
+  --paper: light-dark(#fcfbff, #180f2b);
+  --paper-sunk: light-dark(#f2eefa, #22163c);
+  --ink: light-dark(#25104f, #efeafe);
+  --ink-soft: light-dark(#5b4b84, #b9addc);
+  /* Mực đã phai: chỉ dùng cho chữ lớn và nét vẽ, vì tương phản thấp có chủ ý. */
+  --ink-faded: light-dark(#a195c4, #6d5f96);
+  --line: light-dark(#ddd5ee, #3a2b5c);
+  --violet: light-dark(#4d21b3, #b49aff);
+  --violet-deep: light-dark(#381588, #cdbcff);
+  --on-violet: light-dark(#ffffff, #1b0c3f);
+  --blot: light-dark(#fbe6e9, #38203a);
+  --blot-deep: light-dark(#efb3bf, #7a3f5c);
+  --lamp: #ffc833;
+  --lamp-soft: light-dark(#ffefbf, #4b3a14);
+  --alert: light-dark(#ad1f47, #ff9db2);
+
+  --font-ui: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+  /* Literata sinh ra để đọc sách điện tử: dùng cho mọi chữ tiếng Anh người học đọc. */
+  --font-read: 'Literata Variable', Georgia, 'Times New Roman', serif;
+  /* Hai phông trên thiếu ký hiệu phiên âm, nên phiên âm dùng phông có đủ bảng IPA. */
+  --font-ipa: 'Segoe UI', 'Noto Sans', 'Helvetica Neue', 'DejaVu Sans', sans-serif;
+
+  --radius: 8px;
+  --shadow: 0 1px 1px light-dark(#25104f14, #0006), 0 12px 32px -8px light-dark(#25104f40, #000c);
+}
+
+/* Nét mực nói lên trạng thái nhớ, giống nhau ở mọi nơi: kho từ, bài đọc và trang web. */
+.stroke { text-decoration-line: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; text-decoration-skip-ink: none; }
+.stroke-new { text-decoration-style: dotted; text-decoration-color: var(--violet); }
+.stroke-learning { text-decoration-style: dashed; text-decoration-color: var(--violet); }
+.stroke-fading { text-decoration-style: wavy; text-decoration-color: light-dark(#d98a00, #ffc833); }
+.stroke-mastered { text-decoration-style: solid; text-decoration-color: var(--ink-faded); }
+.stroke-known { text-decoration-line: none; }

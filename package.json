@@ -1,0 +1,40 @@
+{
+  "name": "lexiflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mực (LexiFlow): tra từ khi đang đọc, giữ từ bằng chính câu bạn gặp. Tiện ích Chrome và ứng dụng web, chạy được khi mất mạng; đồng bộ và AI là tuỳ chọn.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @lexiflow/web",
+    "dev:server": "npm run dev -w @lexiflow/server",
+    "build": "npm run build:web && npm run build:extension",
+    "build:web": "npm run build -w @lexiflow/web",
+    "build:extension": "npm run build -w @lexiflow/extension",
+    "zip:extension": "npm run zip -w @lexiflow/extension",
+    "build:dictionary": "node packages/dictionary/build/build.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "playwright test -c e2e",
+    "screenshots": "node e2e/screenshots/take.ts",
+    "ai:try": "npm run ai:try -w @lexiflow/server",
+    "db:create": "npm run db:create -w @lexiflow/server",
+    "deploy": "npm run build:web && npm run deploy -w @lexiflow/server"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

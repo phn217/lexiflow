@@ -1,0 +1,76 @@
+.review { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
+.review-top { display: flex; align-items: center; gap: 12px; max-width: 980px; width: 100%; margin: 0 auto; padding: 14px clamp(10px, 3vw, 28px); }
+.ink-line { flex: 1; height: 6px; border-radius: 3px; background: color-mix(in oklab, var(--violet) 16%, var(--paper)); }
+.ink-line i { display: block; height: 100%; border-radius: 3px; background: var(--violet); }
+.review-left { min-width: 52px; font-size: 15px; }
+.review-mode { field-sizing: content; width: auto; min-height: 38px; border-color: transparent; color: var(--ink-soft); }
+.review-mode:hover { border-color: var(--ink-faded); }
+/* Neo từ trên xuống, để lúc hiện kết quả thì từ vẫn đứng yên một chỗ. */
+.review-stage { display: grid; justify-items: center; align-content: start; padding: clamp(28px, 13vh, 132px) clamp(18px, 5vw, 48px) 60px; }
+
+.card-face { width: min(760px, 100%); display: grid; gap: 12px; }
+.ink-term { position: relative; font-size: clamp(46px, 9vw, 96px); font-weight: 500; line-height: 1.06; letter-spacing: -0.035em; overflow-wrap: anywhere; }
+.ink-term.is-long { font-size: clamp(27px, 4.6vw, 44px); letter-spacing: -0.02em; line-height: 1.22; }
+/* Lớp mực mới đè lên chữ cũ rồi lan dần sang phải. */
+.ink-term::after { content: attr(data-term); position: absolute; inset: 0; color: var(--ink); clip-path: inset(-10% 100% -20% -2%); }
+.ink-term.is-inked::after { clip-path: inset(-10% -2% -20% -2%); }
+@media (prefers-reduced-motion: no-preference) {
+  .ink-term.is-inked::after { transition: clip-path 0.38s cubic-bezier(0.3, 0.1, 0.3, 1); }
+  .ink-line i { transition: width 0.3s ease-out; }
+}
+.face-sound { display: flex; align-items: center; gap: 6px; min-height: 40px; font-size: 18px; margin-left: 2px; }
+.face-sentence { font-size: clamp(19px, 2.4vw, 23px); line-height: 1.6; }
+.face-meaning { display: grid; gap: 8px; margin-top: 14px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 17px; }
+.face-meaning > p:first-child { font-size: clamp(23px, 3vw, 29px); font-weight: 600; line-height: 1.3; }
+.face-meaning > p:first-child .soft { font-size: 16px; font-weight: 400; }
+.face-action { margin-top: 24px; }
+.face-action > p { margin-top: 12px; }
+
+.grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 18px; }
+.grade { display: grid; justify-items: center; gap: 1px; padding: 12px 6px 11px; border: 1px solid var(--ink-faded); border-radius: var(--radius); }
+.grade b { font-size: 17px; font-weight: 650; }
+.grade small { color: var(--ink-soft); }
+.grade:hover:not(:disabled) { border-color: var(--violet); }
+.grade-3 { background: var(--violet); border-color: transparent; color: var(--on-violet); }
+.grade-3 small { color: inherit; opacity: 0.85; }
+.grade-3:hover:not(:disabled) { background: var(--violet-deep); border-color: transparent; }
+
+.options { display: grid; gap: 8px; margin-top: 16px; }
+.options button { display: flex; align-items: baseline; gap: 14px; width: 100%; padding: 13px 16px; border: 1px solid var(--ink-faded); border-radius: var(--radius); font-size: 18px; line-height: 1.4; }
+.options button:hover:not(:disabled) { border-color: var(--violet); }
+.options button:disabled { opacity: 0.55; }
+.options .is-right:disabled { opacity: 1; border-color: var(--violet); box-shadow: inset 0 0 0 1px var(--violet); font-weight: 620; }
+.options .is-wrong:disabled { opacity: 1; border-color: var(--alert); }
+.options .is-wrong span { text-decoration: line-through; text-decoration-color: var(--alert); }
+.options kbd { flex: 0 0 1ch; font: 500 14px/1 var(--font-ui); font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+
+.cloze-sentence { font-size: clamp(23px, 3.6vw, 34px); line-height: 1.6; letter-spacing: -0.01em; }
+.cloze-hint, .type-meaning { font-size: 21px; font-weight: 600; }
+.cloze-hint .soft { font-size: 16px; font-weight: 400; }
+.type-meaning { font-size: clamp(28px, 4.6vw, 44px); line-height: 1.2; letter-spacing: -0.02em; }
+.type-field { font-size: clamp(27px, 4vw, 38px); margin-top: 10px; }
+.blank { max-width: 100%; padding: 0 4px; background: none; border: 0; border-bottom: 3px solid var(--violet); border-radius: 0; font: inherit; color: var(--violet); }
+.blank:focus { outline: 0; background: var(--paper-sunk); }
+.blank::placeholder { color: var(--ink-faded); opacity: 1; }
+.blank.is-wrong { color: var(--alert); border-color: var(--alert); }
+
+.result { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-top: 14px; padding: 16px 18px; background: var(--paper-sunk); border-radius: 0 14px 14px 14px; font-size: 17px; }
+.result p { flex: 1 1 300px; }
+.result.is-miss { background: var(--blot); }
+
+.review-nothing, .summary { width: min(860px, 100%); display: grid; gap: 18px; }
+.summary h1 { font-size: clamp(22px, 2.6vw, 28px); letter-spacing: -0.015em; }
+.summary .ink-words { margin: 0 0 8px; font-size: clamp(30px, 5vw, 56px); }
+.summary-confused { justify-self: start; }
+
+@media (max-width: 600px) {
+  .review-stage { padding-top: 5vh; padding-bottom: max(20px, env(safe-area-inset-bottom)); }
+  /* Nút mở nghĩa và hàng nút chấm cùng nằm sát đáy: vừa tầm ngón cái, bấm liền hai bước không phải dời tay. */
+  .review-stage:has(> .card-face) { align-content: stretch; }
+  .card-face { display: flex; flex-direction: column; }
+  .face-action { display: flex; flex-direction: column-reverse; gap: 12px; margin-top: auto; padding-top: 20px; text-align: center; }
+  .face-action > p { margin: 0; }
+  .grades { position: sticky; bottom: 12px; margin-top: auto; }
+  .grade { background: var(--paper); }
+  .grade-3 { background: var(--violet); }
+}

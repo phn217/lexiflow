@@ -1,0 +1,21 @@
+{
+  "name": "@lexiflow/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.ts",
+    "zip": "node build.ts --zip"
+  },
+  "dependencies": {
+    "@lexiflow/core": "*",
+    "@lexiflow/design": "*",
+    "@lexiflow/dictionary": "*",
+    "@lexiflow/popup": "*",
+    "@lexiflow/store": "*",
+    "@lexiflow/web": "*"
+  },
+  "devDependencies": {
+    "fflate": "^0.8.2"
+  }
+}

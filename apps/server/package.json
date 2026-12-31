@@ -1,0 +1,21 @@
+{
+  "name": "@lexiflow/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ai:try": "node scripts/try-ai.ts",
+    "dev": "wrangler d1 migrations apply lexiflow --local && wrangler dev",
+    "db:create": "wrangler d1 create lexiflow --location apac --update-config=false",
+    "deploy": "wrangler d1 migrations apply lexiflow --remote && wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@lexiflow/core": "*",
+    "hono": "^5.0.7",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

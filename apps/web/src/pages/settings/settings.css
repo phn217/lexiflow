@@ -1,0 +1,17 @@
+.settings > h1 { margin-bottom: 20px; }
+.setting { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 560px); gap: 14px clamp(28px, 7vw, 100px); padding: 34px 0; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
+.setting h2 + p { margin-top: 6px; font-size: 15.5px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px 26px; }
+.choices legend { margin-bottom: 8px; padding: 0; font-size: 14.5px; font-weight: 600; }
+.block { display: block; }
+.code-input { max-width: 340px; font-size: 19px; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.recovery-key { padding: 16px 18px; background: var(--lamp-soft); border-radius: 0 12px 12px 12px; font: 560 19px/1.7 var(--font-ui); font-variant-numeric: tabular-nums slashed-zero; letter-spacing: 0.03em; overflow-wrap: anywhere; user-select: all; }
+.pair { justify-items: center; text-align: center; }
+/* QR luôn đen trên trắng thì máy ảnh mới bắt được. */
+.pair-qr { width: min(230px, 62vw); background: #fff; border-radius: 0 12px 12px 12px; overflow: hidden; }
+.pair-code { font-size: 34px; font-weight: 680; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.devices li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.steps { display: grid; gap: 10px; padding-left: 22px; list-style: decimal; }
+.steps li::marker { font-weight: 650; }
+.extension-access { justify-items: start; }
+@media (max-width: 800px) { .setting { grid-template-columns: minmax(0, 1fr); padding: 26px 0; } }

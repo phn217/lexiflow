@@ -1,0 +1,16 @@
+{
+  "name": "@lexiflow/popup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./translate.ts": "./src/translate.ts",
+    "./highlight.css": "./src/highlight.css"
+  },
+  "dependencies": {
+    "@lexiflow/core": "*",
+    "@lexiflow/store": "*",
+    "@lexiflow/design": "*"
+  }
+}
