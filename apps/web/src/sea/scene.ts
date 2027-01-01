@@ -6,6 +6,7 @@ import { Catch, type CatchView } from './catch.ts';
 import { type Day, dayAt } from './day.ts';
 import { drawFish, swimWhale } from './fish.ts';
 import { Ink } from './ink.ts';
+import { Pace } from './pace.ts';
 import { type Shot, SHOTS, type ShotName } from './shots.ts';
 import { Shoal } from './shoal.ts';
 import { type Backdrop, PlainWater, type View, Water } from './water.ts';
@@ -52,6 +53,8 @@ export const newActor = (actor: Pick<Actor, 'skin' | 'size' | 'seed' | 'delay'>)
 });
 
 const FULL_SPEED = 0;
+/** Nền biển mờ tới mức này là thôi, mờ hơn thì nhìn ra từng ô vuông. */
+const SOFTEST = 0.65;
 const ease = (t: number) => 1 - (1 - t) ** 3;
 const newCanvas = (name: string) => Object.assign(document.createElement('canvas'), { className: `sea sea-${name}`, ariaHidden: 'true' });
 const calmer = matchMedia('(prefers-reduced-motion: reduce)');
@@ -75,8 +78,13 @@ export class Scene {
   #from: number | null = null;
   #allowed = true;
   #request = 0;
+  /** Có gì mới cần vẽ. Biển đứng yên thì chỉ vẽ khi có. */
+  #due = false;
   #last = 0;
+  /** Vừa vẽ xong một khung, nhịp kế tới sẽ biết nó mất bao lâu. */
+  #timing = false;
   #touched = 0;
+  readonly #pace = new Pace();
   #quality = 1;
   #speed = { sum: 0, count: 0, before: 0, done: false };
   #pageHeight = 0;
@@ -123,7 +131,10 @@ export class Scene {
       this.wake();
     });
     document.addEventListener('visibilitychange', () => this.wake());
-    calmer.addEventListener('change', () => this.#tellPage());
+    calmer.addEventListener('change', () => {
+      this.#tellPage();
+      this.wake();
+    });
   }
 
   /** Nền biển vẽ bằng card đồ hoạ. Máy không có, hoặc card vừa bị ngắt, thì vẽ bằng canvas thường rồi lát sau thử lại. */
@@ -154,9 +165,9 @@ export class Scene {
     return SHOTS[this.#shot](this);
   }
 
-  /** Cảnh có được chuyển động không: theo cài đặt của máy và công tắc trong app. */
+  /** Cảnh có được chuyển động không: theo cài đặt của máy, công tắc trong app, và máy có vẽ kịp không. */
   get moving(): boolean {
-    return this.#allowed && !calmer.matches;
+    return this.#allowed && !calmer.matches && !this.#pace.slow;
   }
 
   allowMotion(on: boolean): void {
@@ -181,6 +192,8 @@ export class Scene {
     root.style.setProperty('--sea', `${Math.round(this.shot.sea)}px`);
     root.dataset.shot = this.#shot;
     root.toggleAttribute('data-still', !this.moving);
+    // Biển đứng yên thì mực không tan được nữa, để lại sẽ che mất chữ.
+    if (!this.moving) this.#ink?.wipe();
   }
 
   setHour(hour: number): void {
@@ -234,6 +247,11 @@ export class Scene {
 
   /** Có gì vừa đổi. Cảnh đang chuyển động thì tự vẽ tiếp, đang đứng yên thì vẽ lại đúng một khung. */
   wake(): void {
+    this.#due = true;
+    this.#ask();
+  }
+
+  #ask(): void {
     if (!this.#request && !document.hidden) this.#request = requestAnimationFrame(this.#tick);
   }
 
@@ -242,27 +260,44 @@ export class Scene {
     this.wake();
   }
 
-  /** Mấy mili giây vẽ một khung. Lâu không ai đụng vào thì vẽ thưa đi cho đỡ tốn pin. */
+  /** Mấy mili giây vẽ một khung. Lâu không ai đụng vào thì vẽ thưa đi cho đỡ tốn pin, phải vẽ bằng CPU thì chừa sức cho trang. */
   #gap(now: number): number {
+    if (this.#pace.slow) return 250;
+    if (!this.moving) return FULL_SPEED;
     const idle = now - this.#touched;
     if (this.shot.calm) return idle > 4000 ? 66 : 33;
-    return idle > 30_000 ? 33 : FULL_SPEED;
+    return idle > 30_000 || this.#water instanceof PlainWater ? 33 : FULL_SPEED;
   }
 
   readonly #tick = (now: number): void => {
     this.#request = 0;
-    if (document.hidden) return;
-    const moving = this.moving;
+    const since = now - this.#last;
+    if (this.#timing) this.#judge(since);
+    this.#timing = false;
+    const { moving } = this;
+    if (document.hidden || !(moving || this.#due)) return;
+    this.#ask();
     const gap = this.#gap(now);
-    if (moving) {
-      this.#request = requestAnimationFrame(this.#tick);
-      if (now - this.#last < gap - 4) return;
-    }
-    const dt = moving ? Math.min(gap ? 0.07 : 0.05, Math.max(0.001, (now - this.#last) / 1000)) : 0;
+    if (since < gap - 4) return;
+    const dt = moving ? Math.min(gap ? 0.07 : 0.05, Math.max(0.001, since / 1000)) : 0;
     this.#last = now;
+    this.#due = false;
+    this.#timing = true;
     if (moving && gap === FULL_SPEED) this.#watchSpeed(dt);
     this.#draw(dt);
   };
+
+  /** Khung vừa rồi mất `cost` mili giây. Vẽ không kịp thì giảm độ nét của nước, vẫn không kịp thì cho biển đứng yên để trang còn bấm được. */
+  #judge(cost: number): void {
+    if (!this.#pace.add(cost)) return;
+    if (this.#pace.slow && this.#quality > SOFTEST && this.#water instanceof Water) {
+      this.#pace.reset();
+      this.#speed.done = true;
+      return this.#sharpen(SOFTEST);
+    }
+    this.#tellPage();
+    this.wake();
+  }
 
   /** Máy yếu thì giảm độ nét của nền biển, chữ vẫn nét nguyên. Giảm mà không nhanh hơn thì trả lại như cũ và thôi. */
   #watchSpeed(dt: number): void {
@@ -275,9 +310,9 @@ export class Scene {
     if (speed.before && average > speed.before * 0.88) {
       this.#sharpen(1);
       speed.done = true;
-    } else if (average > 0.021 && this.#quality > 0.65) {
+    } else if (average > 0.021 && this.#quality > SOFTEST) {
       speed.before = average;
-      this.#sharpen(this.#quality - 0.18);
+      this.#sharpen(Math.max(SOFTEST, this.#quality - 0.18));
     } else speed.before = 0;
   }
 

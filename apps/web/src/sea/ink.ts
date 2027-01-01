@@ -195,6 +195,13 @@ export class Ink {
     this.#run('show', null, { uBase: dye.read, uTexel: [1 / dye.read.width, 1 / dye.read.height], ...COLORS });
   }
 
+  /** Dọn sạch ngay, không đợi tan. */
+  wipe(): void {
+    this.cover = null;
+    this.#jets = [];
+    this.#rest();
+  }
+
   /** Mực tan hết thì xoá sạch rồi nghỉ hẳn, không tốn máy nữa. */
   #rest(): void {
     if (this.#calm >= 1e6) return;

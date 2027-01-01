@@ -14,7 +14,7 @@ export function LookSection() {
         <input type="checkbox" checked={device.motion} onChange={(e) => change({ motion: e.target.checked })} />
         <span>
           Biển chuyển động
-          <small className="soft block">Tắt thì sóng, thuyền và đàn mực đứng yên, đỡ tốn pin. Máy nào đặt giảm chuyển động thì biển luôn đứng yên.</small>
+          <small className="soft block">Tắt thì sóng, thuyền và đàn mực đứng yên, đỡ tốn pin. Máy nào đặt giảm chuyển động, hoặc vẽ không kịp, thì biển tự đứng yên.</small>
         </span>
       </label>
       {IN_EXTENSION && (

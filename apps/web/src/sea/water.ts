@@ -111,8 +111,9 @@ export class Water implements Backdrop {
 /** Máy không có WebGL2: trời, đảo và nước là những mảng màu phẳng, mọi thứ khác vẫn chạy. */
 export class PlainWater implements Backdrop {
   readonly #c: CanvasRenderingContext2D;
-  #land: HTMLCanvasElement | null = null;
+  readonly #land = Object.assign(document.createElement('canvas'), LAND);
   #landHour = -1;
+  #shades: Uint16Array | null = null;
 
   constructor(canvas: HTMLCanvasElement) {
     this.#c = canvas.getContext('2d')!;
@@ -126,13 +127,14 @@ export class PlainWater implements Backdrop {
     const c = this.#c;
     const { width, height } = c.canvas;
     const horizon = view.sea - view.band;
-    const band = (from: number, to: number, colors: Rgb[], end: number) => {
+    /** Màu chuyển dần từ `from` tới `to`, tô từ `top` cho tới quá mặt nước một chút. */
+    const band = (top: number, from: number, to: number, colors: Rgb[]) => {
       const fill = c.createLinearGradient(0, from, 0, to);
       colors.forEach((color, i) => fill.addColorStop(i / (colors.length - 1), css(color)));
       c.fillStyle = fill;
-      c.fillRect(0, Math.min(0, from), width, end - Math.min(0, from));
+      c.fillRect(0, top, width, view.sea + 12 - top);
     };
-    band(horizon - view.skyHeight, horizon, day.sky, view.sea + 12);
+    band(0, horizon - view.skyHeight, horizon, day.sky);
     const [x, y, r] = day.sun < 1.03 ? view.sun : view.moon;
     c.fillStyle = css(day.glow);
     c.beginPath();
@@ -140,7 +142,7 @@ export class PlainWater implements Backdrop {
     c.fill();
     const [wide, tall] = view.land;
     for (let left = 0; left < width; left += wide) c.drawImage(this.#islands(day), left, horizon - tall, wide, tall);
-    band(horizon, view.sea + 12, [day.sky[3]!, day.water[0]!], view.sea + 12);
+    band(horizon, horizon, view.sea + 12, [day.sky[3]!, day.water[0]!]);
 
     const top = (px: number) => view.sea + waveAt(px, view.time);
     const water = c.createLinearGradient(0, view.sea, 0, view.sea + view.deep);
@@ -156,22 +158,34 @@ export class PlainWater implements Backdrop {
     c.fill();
   }
 
-  /** Ba lớp đảo đã nhuộm màu giờ này. */
+  /** Dãy đảo đã nhuộm màu giờ này. Hình chỉ dựng một lần, đổi giờ thì tra lại bảng màu: lúc mặt trời đang chạy, khung nào cũng phải nhuộm. */
   #islands(day: Day): HTMLCanvasElement {
-    if (this.#land && Math.abs(this.#landHour - day.hour) < 0.05) return this.#land;
+    if (Math.abs(this.#landHour - day.hour) < 0.05) return this.#land;
     this.#landHour = day.hour;
-    this.#land ??= Object.assign(document.createElement('canvas'), LAND);
-    const c = this.#land.getContext('2d')!;
-    const image = drawLand();
-    const { data } = image;
-    for (let i = 0; i < data.length; i += 4) {
-      const layer = [2, 1, 0].find((n) => data[i + n]! > 60);
-      const shade = layer === undefined ? 0 : data[i + layer]! / 255;
-      const color = day.land[layer ?? 0]!;
-      for (const n of [0, 1, 2]) data[i + n] = color[n]! * 255 * (0.62 + shade * 0.4);
-      data[i + 3] = layer === undefined ? 0 : 255;
-    }
-    c.putImageData(image, 0, 0);
+    const shades = (this.#shades ??= shadesOf(drawLand()));
+    const colors = new Uint32Array(3 * 256);
+    day.land.forEach((color, layer) => {
+      for (let shade = 1; shade < 256; shade++) {
+        const [r, g, b] = color.map((part) => Math.min(255, part * (158 + shade * 0.4))) as Rgb;
+        colors[layer * 256 + shade] = (255 << 24) | (b << 16) | (g << 8) | r;
+      }
+    });
+    const image = new ImageData(LAND.width, LAND.height);
+    const pixels = new Uint32Array(image.data.buffer);
+    for (let i = 0; i < pixels.length; i++) pixels[i] = colors[shades[i]!]!;
+    this.#land.getContext('2d')!.putImageData(image, 0, 0);
     return this.#land;
   }
+}
+
+/** Mỗi điểm ảnh thuộc lớp đảo nào (lớp gần che lớp xa) và sáng tới đâu, gộp thành một số để tra bảng màu. 0 là chỗ trống. */
+function shadesOf({ data }: ImageData): Uint16Array {
+  const shades = new Uint16Array(data.length / 4);
+  for (let i = 0; i < shades.length; i++) {
+    for (let layer = 2; layer >= 0 && !shades[i]; layer--) {
+      const light = data[i * 4 + layer]!;
+      if (light > 60) shades[i] = layer * 256 + light;
+    }
+  }
+  return shades;
 }
