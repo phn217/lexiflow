@@ -111,6 +111,23 @@ test('biển chuyển động: đi hết các trang không lỗi; kéo mặt tr�
   expect(broken).toEqual([]);
 });
 
+test('máy vẽ không kịp thì biển tự đứng yên, trang vẫn bấm được', async ({ web }) => {
+  const page = await web.open('/', { reducedMotion: 'no-preference' });
+  await importList(page, web, ['resilient, kiên cường']);
+  // Giả làm máy yếu: khung hình nào trang cũng bận thêm 120 mili giây.
+  await page.evaluate(() => {
+    const work = () => {
+      const end = performance.now() + 120;
+      while (performance.now() < end);
+      requestAnimationFrame(work);
+    };
+    requestAnimationFrame(work);
+  });
+  await expect(page.locator('html')).toHaveAttribute('data-still', { timeout: PATIENCE * 2 });
+  await page.getByRole('link', { name: 'Bản đồ' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bản đồ từ');
+});
+
 test('sao lưu, xoá sạch máy rồi khôi phục lại đủ cả lịch sử ôn', async ({ web }) => {
   const page = await web.open('/');
   await importList(page, web, ['resilient, kiên cường', 'drought, hạn hán', 'thrive, phát triển mạnh']);

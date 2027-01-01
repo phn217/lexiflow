@@ -83,6 +83,9 @@ export class Scene {
   #last = 0;
   /** Vừa vẽ xong một khung, nhịp kế tới sẽ biết nó mất bao lâu. */
   #timing = false;
+  /** Vẽ xong thì trang tự nhắn cho mình một tin, tin tới lúc nào là trang rảnh tay lúc ấy. */
+  readonly #bell = new MessageChannel();
+  #free = 0;
   #touched = 0;
   readonly #pace = new Pace();
   #quality = 1;
@@ -131,6 +134,9 @@ export class Scene {
       this.wake();
     });
     document.addEventListener('visibilitychange', () => this.wake());
+    this.#bell.port1.onmessage = ({ data }) => {
+      if (data === this.#last) this.#free = performance.now();
+    };
     calmer.addEventListener('change', () => {
       this.#tellPage();
       this.wake();
@@ -283,13 +289,15 @@ export class Scene {
     this.#last = now;
     this.#due = false;
     this.#timing = true;
+    this.#free = Infinity;
     if (moving && gap === FULL_SPEED) this.#watchSpeed(dt);
     this.#draw(dt);
+    this.#bell.port2.postMessage(now);
   };
 
-  /** Khung vừa rồi mất `cost` mili giây. Vẽ không kịp thì giảm độ nét của nước, vẫn không kịp thì cho biển đứng yên để trang còn bấm được. */
-  #judge(cost: number): void {
-    if (!this.#pace.add(cost)) return;
+  /** Khung vừa rồi mất `gap` mili giây. Vẽ không kịp thì giảm độ nét của nước, vẫn không kịp thì cho biển đứng yên để trang còn bấm được. */
+  #judge(gap: number): void {
+    if (!this.#pace.add(gap, Math.min(gap, this.#free - this.#last))) return;
     if (this.#pace.slow && this.#quality > SOFTEST && this.#water instanceof Water) {
       this.#pace.reset();
       this.#speed.done = true;

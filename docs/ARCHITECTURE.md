@@ -81,7 +81,7 @@ apps/server/src/
 
 Sau mọi màn hình là cùng một cảnh, dựng một lần trong `apps/web/src/sea/scene.ts`. Có ba lớp canvas: trời, nước và đáy biển vẽ bằng một shader WebGL2; thuyền, mực, cá vẽ bằng canvas 2D; mực loang lúc ôn từ là một mô phỏng chất lỏng nhỏ, chỉ chạy khi cần. Mỗi trang chọn một chỗ đặt máy quay trong `shots.ts`, chuyển trang thì máy quay lướt sang.
 
-Cảnh ngừng vẽ khi thẻ bị ẩn. Khi người dùng tắt chuyển động, hoặc hệ điều hành đặt giảm chuyển động, nó chỉ vẽ lại lúc có gì đổi. `pace.ts` bấm giờ từng khung: máy vẽ không kịp thì nước giảm độ nét, vẫn không kịp thì biển tự đứng yên để trang còn bấm được, máy khoẻ lại thì chạy tiếp. Không có WebGL2, hoặc trình duyệt phải giả lập card đồ hoạ, thì `PlainWater` vẽ nền nước đơn giản thay vào, và chỉ vẽ 30 khung mỗi giây.
+Cảnh ngừng vẽ khi thẻ bị ẩn. Khi người dùng tắt chuyển động, hoặc hệ điều hành đặt giảm chuyển động, nó chỉ vẽ lại lúc có gì đổi. `pace.ts` bấm giờ từng khung: máy vẽ không kịp thì nước giảm độ nét, vẫn không kịp thì biển tự đứng yên để trang còn bấm được, máy khoẻ lại thì chạy tiếp. Cửa sổ bị che nên trình duyệt chỉ cho vẽ mỗi giây một khung thì không tính là chậm. Không có WebGL2, hoặc trình duyệt phải giả lập card đồ hoạ, thì `PlainWater` vẽ nền nước đơn giản thay vào, và chỉ vẽ 30 khung mỗi giây.
 
 Con mực vẽ bằng canvas 2D ở `packages/design/src/squid.ts` nên khung tra trên trang web lạ cũng dùng được mà không phải tải ảnh nào.
 

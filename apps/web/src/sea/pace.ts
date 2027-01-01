@@ -6,13 +6,16 @@ const LATE = 50;
 const QUICK = 25;
 /** Giật dồn lại tới chừng này thì là ì. */
 const ENOUGH = 2000;
+/** Lâu tới chừng này mà trang vẫn rảnh tay thì không phải tại biển: cửa sổ đang bị che, trình duyệt chỉ cho vẽ mỗi giây một khung. */
+const COVERED = 500;
 
 export class Pace {
   slow = false;
   #lag = 0;
 
-  /** Ghi lại một khung vừa mất `cost`. Trả về true nếu tới khung này thì máy thành ra ì, hoặc hết ì. */
-  add(cost: number): boolean {
+  /** Ghi lại một khung: `gap` là từ nó tới khung kế, `busy` là trong đó trang bận tay bao lâu. Trả về true nếu tới khung này thì máy thành ra ì, hoặc hết ì. */
+  add(gap: number, busy = gap): boolean {
+    const cost = gap > COVERED ? busy : gap;
     // Trang đang mở có khi chững cả giây, không phải tại biển, nên mỗi khung chỉ tính có chừng.
     if (cost > LATE) this.#lag += Math.min(cost, 200);
     else if (!this.slow) this.#lag -= cost * 2;

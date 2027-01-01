@@ -27,6 +27,16 @@ describe('máy có vẽ kịp biển không', () => {
     expect(run(pace, 80, 100) * 80).toBeCloseTo(2000, -2);
     expect(pace.slow).toBe(true);
   });
+  it('cửa sổ bị che thì mỗi giây chỉ được vẽ một khung, máy rảnh tay nên không phải là ì', () => {
+    const pace = new Pace();
+    for (let i = 0; i < 200; i++) expect(pace.add(i % 2 ? 16.7 : 980, 2)).toBe(false);
+    expect(pace.slow).toBe(false);
+  });
+  it('mỗi khung mất cả giây vì trang bận thật thì vẫn là ì', () => {
+    const pace = new Pace();
+    for (let i = 0; i < 20; i++) pace.add(980, 900);
+    expect(pace.slow).toBe(true);
+  });
   it('đang ì thì phải nhanh hẳn một lúc mới tính là khoẻ lại, lưng chừng thì giữ nguyên', () => {
     const pace = new Pace();
     run(pace, 80, 100);
