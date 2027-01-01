@@ -94,11 +94,13 @@ Chép dự án sang kho khác thì sửa địa chỉ `repo` trong `packages/cor
 Phát hành bản mới:
 
 ```sh
-npm version 0.2.0 --workspaces --include-workspace-root --no-git-tag-version
-git commit -am "Bản 0.2.0"
-git tag v0.2.0
-git push origin main v0.2.0
+npm version 0.3.0 --workspaces --include-workspace-root --no-git-tag-version
+git commit -a   # dòng đầu ghi "Mực 0.3.0", cách một dòng rồi ghi có gì mới
+git tag v0.3.0
+git push origin main v0.3.0
 ```
+
+Phần có gì mới trong lời commit ấy sẽ hiện nguyên trên trang phát hành.
 
 ## Chrome Web Store
 

@@ -21,10 +21,19 @@ jobs:
       - run: npm run zip:extension
         env:
           VITE_SERVER_URL: ${{ vars.SERVER_URL }}
+      # Phần có gì mới lấy từ lời của commit được gắn thẻ.
       - run: |
+          news=$(git log -1 --format=%b)
+          cat > notes.md <<EOF
+          ![Màn Hôm nay](https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_REF_NAME/docs/images/today.jpg)
+
+          Tải muc-extension.zip bên dưới rồi làm theo [cách cài](https://github.com/$GITHUB_REPOSITORY#cài-tiện-ích). Đang dùng bản cũ thì giải nén đè lên thư mục cũ rồi bấm nút tải lại ở \`chrome://extensions\`, kho từ vẫn còn nguyên.
+
+          ${news:+## Có gì mới}
+
+          $news
+          EOF
           gh release create "$GITHUB_REF_NAME" apps/extension/muc-extension.zip \
-            --title "Mực ${GITHUB_REF_NAME#v}" \
-            --notes "Tải muc-extension.zip bên dưới rồi làm theo [cách cài](https://github.com/$GITHUB_REPOSITORY#cài-tiện-ích)." \
-            --generate-notes --verify-tag
+            --title "Mực ${GITHUB_REF_NAME#v}" --notes-file notes.md --generate-notes --verify-tag
         env:
           GH_TOKEN: ${{ github.token }}

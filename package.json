@@ -1,6 +1,6 @@
 {
   "name": "lexiflow",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Mực (LexiFlow): tra từ khi đang đọc, giữ từ bằng chính câu bạn gặp. Tiện ích Chrome và ứng dụng web, chạy được khi mất mạng; đồng bộ và AI là tuỳ chọn.",
