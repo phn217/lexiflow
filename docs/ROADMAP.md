@@ -1,14 +1,15 @@
 # Lộ trình
 
-## Đã xong, bản 0.1
+## Đã xong
 
 | Giai đoạn | Có gì |
 | --- | --- |
 | 1. Vòng lặp cốt lõi | Tra từ và cụm trên trang bất kỳ, lưu kèm câu, kho từ, ôn bằng FSRS, tiến độ, nhập xuất, chạy khi mất mạng |
-| 2. Gặp lại từ khi đọc | Mực phai, ôn ngay trên trang, đếm lần gặp lại, dịch câu và chọn nghĩa hợp câu ngay trên máy |
+| 2. Gặp lại từ khi đọc | Nét gạch đổi theo độ nhớ, ôn ngay trên trang, đếm lần gặp lại, dịch câu và chọn nghĩa hợp câu ngay trên máy |
 | 3. Đọc sâu | Gỡ bài, đo vốn từ, PDF và phụ đề, câu điền từ, bản đồ từ, cặp dễ nhầm, tổng kết tháng |
 | 4. Nhiều máy | Đồng bộ không cần email, ghép máy bằng mã QR, bản web cài được trên điện thoại |
 | 5. AI | Giải thích trong câu, viết dễ hơn, câu hỏi về bài, truyện, chấm câu, so sánh hai từ, gia sư |
+| 6. Vùng biển | Giao diện mới: mỗi từ là một con mực chìm dần theo độ nhớ, kéo mặt trời là đổi giờ trên biển |
 
 ## Giới hạn đang có
 

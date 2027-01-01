@@ -63,7 +63,7 @@ function Check({ sentence, answer, terms }: { sentence: string; answer: 'a' | 'b
       <p className="en" lang="en">{sentence}</p>
       <div className="row">
         {(['a', 'b'] as const).map((key) => (
-          <button key={key} type="button" className="btn btn-small" disabled={picked !== null} onClick={() => setPicked(key)}>
+          <button key={key} type="button" className={`btn btn-small ${picked && key === answer ? 'is-right' : ''}`} disabled={picked !== null} onClick={() => setPicked(key)}>
             {terms[key]}
           </button>
         ))}

@@ -6,6 +6,8 @@ export interface Anchor {
   left: number;
   top: number;
   bottom: number;
+  /** Mép phải của từ, để đuôi khung chỉ đúng vào giữa từ. */
+  right?: number;
 }
 
 export interface FloatingOptions {
@@ -13,11 +15,18 @@ export interface FloatingOptions {
   shadow?: ShadowRootMode;
   /** Đặt thẳng vào phần tử này thay vì nổi cạnh chữ. */
   inline?: HTMLElement;
+  /** Sáng tối theo trang chứa nó thay vì theo cài đặt của khung tra. */
+  matchPage?: boolean;
 }
 
-const GAP = 8;
+/** Cách mép màn hình, và cách từ đang tra (vừa đủ cho cái đuôi của khung). */
+const [GAP, REACH] = [8, 14];
 /** Thấp hơn mức này thì thà che lên từ còn hơn không đọc được gì. */
-const LOWEST = 260;
+const LOWEST = 290;
+/** Đuôi nằm cách mép trái của khung chừng này, và không được chạm vào góc bo. */
+const [TAIL, CORNER] = [64, 38];
+/** Con mực thò lên khỏi mép trên của khung tra. */
+const PEEK = 30;
 
 /** Khung nổi neo vào một đoạn chữ, cô lập khỏi CSS của trang bằng shadow DOM. */
 export class Floating {
@@ -25,9 +34,11 @@ export class Floating {
   protected readonly root: ShadowRoot;
   protected card: HTMLElement | null = null;
   readonly #inline: HTMLElement | undefined;
+  readonly #matchPage: boolean;
 
-  constructor({ shadow = 'open', inline }: FloatingOptions = {}) {
+  constructor({ shadow = 'open', inline, matchPage = false }: FloatingOptions = {}) {
     this.#inline = inline;
+    this.#matchPage = matchPage;
     if (inline) this.host.dataset.inline = '';
     this.root = this.host.attachShadow({ mode: shadow });
     const sheet = new CSSStyleSheet();
@@ -42,8 +53,11 @@ export class Floating {
   }
 
   protected setTheme(theme: DeviceSettings['theme']): void {
-    // Kiểu nội tuyến vì `all: initial` ở :host sẽ xoá mọi giá trị kế thừa từ trang.
-    this.host.style.setProperty('color-scheme', theme === 'system' ? 'light dark' : theme, 'important');
+    const panel = this.#matchPage ? document.documentElement.dataset.panel : theme === 'system' ? undefined : theme;
+    if (panel) this.host.dataset.panel = panel;
+    else delete this.host.dataset.panel;
+    // Đặt thêm ở style vì CSS của trang lạ có thể đè lên :host.
+    this.host.style.setProperty('color-scheme', panel ?? 'light dark', 'important');
   }
 
   protected mount(card: HTMLElement, anchor: Anchor, range?: Range): void {
@@ -71,15 +85,19 @@ export class Floating {
   #place(card: HTMLElement, anchor: Anchor): void {
     const origin = this.host.getBoundingClientRect();
     const width = document.documentElement.clientWidth;
-    const below = innerHeight - anchor.bottom - GAP * 2;
-    const above = anchor.top - GAP * 2;
+    const below = innerHeight - anchor.bottom - REACH - GAP;
+    const above = anchor.top - REACH - GAP - PEEK;
     const down = below >= Math.max(card.offsetHeight, Number(card.dataset.reserve ?? 0)) || below >= above;
     const lowest = card.dataset.reserve ? LOWEST : card.offsetHeight;
     card.dataset.side = down ? 'below' : 'above';
     card.style.setProperty('--room', `${Math.max(lowest, down ? below : above)}px`);
-    card.style.setProperty('--x', `${Math.max(GAP, Math.min(anchor.left, width - card.offsetWidth - GAP)) - origin.left}px`);
+    // Có mép phải thì khung lệch sang trái một chút, cho đuôi chỉ vào giữa từ.
+    const middle = (anchor.left + (anchor.right ?? anchor.left + TAIL * 2)) / 2;
+    const x = Math.max(GAP, Math.min(middle - TAIL, width - card.offsetWidth - GAP));
+    card.style.setProperty('--x', `${x - origin.left}px`);
+    card.style.setProperty('--tail', `${Math.max(CORNER, Math.min(middle - x, card.offsetWidth - CORNER))}px`);
     // Nằm trên từ thì neo cạnh dưới, để nội dung tải thêm làm khung cao lên phía trên.
-    const y = down ? Math.min(anchor.bottom + GAP, innerHeight - GAP - lowest) : Math.max(anchor.top - GAP, lowest + GAP);
+    const y = down ? Math.min(anchor.bottom + REACH, innerHeight - GAP - lowest) : Math.max(anchor.top - REACH, lowest + PEEK + GAP);
     card.style.setProperty('--y', `${y - origin.top}px`);
   }
 

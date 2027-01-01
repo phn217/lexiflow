@@ -12,16 +12,20 @@ const dictionary = new Dictionary({
   lemmas: async () => readFileSync(data('lemmas.txt'), 'utf8'),
 });
 
-/** Một kho từ trông như đã học gần ba tháng, ở dạng tệp sao lưu để khôi phục vào bản web hay tiện ích đều được. */
+/**
+ * Một kho từ trông như đã học gần ba tháng, ở dạng tệp sao lưu để khôi phục vào bản web hay tiện ích đều được.
+ * Mọi mốc đều cách lúc này tròn ngày: FSRS đếm theo ngày lịch, để lẻ giờ thì sáng chụp ra số này, tối chụp ra số khác.
+ */
 export async function sampleBackup(now = Date.now()): Promise<Backup> {
   const db = new MucDatabase();
   const library = new Library(db);
-  let state = 11;
+  let state = 9486;
   const random = () => ((state = (state * 16807) % 2147483647) - 1) / 2147483646;
   const reviews: Review[] = [];
   for (const [i, sample] of SAMPLES.entries()) {
     const surface = sample.surface || sample.term;
-    const createdAt = now - Math.round(((SAMPLES.length - i) / SAMPLES.length) ** 1.15 * 78 * DAY + random() * DAY);
+    const age = Math.round(((SAMPLES.length - i) / SAMPLES.length) ** 1.15 * 78 + random());
+    const createdAt = now - age * DAY;
     const { matches } = await dictionary.lookup({ text: surface, sentence: sample.sentence, offset: sample.sentence.toLowerCase().indexOf(surface.toLowerCase()) });
     const match = matches.find((m) => m.entry.term === sample.term) ?? matches[0];
     const { word } = await library.save({
@@ -34,11 +38,12 @@ export async function sampleBackup(now = Date.now()): Promise<Backup> {
     await db.contexts.where('wordId').equals(word.id).modify({ createdAt });
     // Vài từ cuối để nguyên là từ mới lưu, chưa ôn lần nào.
     if (i > SAMPLES.length - 7) continue;
-    const last = now - random() * 9 * DAY;
+    const last = Math.floor(random() * 9);
     let gap = 1;
-    for (let at = createdAt + 0.4 * DAY; at < last; at += gap * DAY + (random() - 0.5) * 0.3 * DAY) {
+    for (let ago = age; ago > last; ago -= Math.round(gap)) {
+      const at = now - ago * DAY;
       const grade: Grade = random() < 0.17 ? 1 : random() < 0.2 ? 2 : 3;
-      reviews.push({ id: crypto.randomUUID(), wordId: word.id, grade, mode: 'flashcard', at: Math.round(at), confusedWith: grade === 1 && sample.term === 'adapt' ? 'en:adopt' : '', updatedAt: Math.round(at), deleted: 0, dirty: 1 });
+      reviews.push({ id: crypto.randomUUID(), wordId: word.id, grade, mode: 'flashcard', at, confusedWith: grade === 1 && sample.term === 'adapt' ? 'en:adopt' : '', updatedAt: at, deleted: 0, dirty: 1 });
       if (random() < 0.12) break;
       gap = grade === 1 ? 1 : gap * (1.9 + random());
     }

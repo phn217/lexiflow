@@ -14,7 +14,7 @@ export class Web {
   }
 
   async open(path = '/', options: BrowserContextOptions = {}): Promise<Page> {
-    const context = await this.#browser.newContext({ locale: 'vi-VN', viewport: { width: 1200, height: 860 }, ...options });
+    const context = await this.#browser.newContext({ locale: 'vi-VN', viewport: { width: 1200, height: 860 }, reducedMotion: 'reduce', ...options });
     context.setDefaultTimeout(PATIENCE);
     this.#contexts.push(context);
     const page = await context.newPage();

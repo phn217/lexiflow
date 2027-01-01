@@ -60,13 +60,14 @@ packages/dictionary/
   src/         tra cứu
 packages/store/src/     IndexedDB, lưu, ôn, sao lưu, đồng bộ, gọi AI
 packages/popup/src/     khung tra, nét gạch chân, đọc vùng bôi đen, dịch, đọc to
-packages/design/        màu, chữ, logo
+packages/design/        màu, chữ, logo, con mực
 apps/extension/src/
   background/  phần nền: nơi duy nhất trong tiện ích chạm vào kho dữ liệu khi duyệt web
   content/     phần chạy trong trang
   pages/       khung mở ra khi bấm biểu tượng
 apps/web/src/
   app/         khung ứng dụng, định tuyến, dữ liệu dùng chung
+  sea/         vùng biển nằm sau mọi màn hình: nước, trời theo giờ, thuyền, đàn mực
   pages/       mỗi màn hình một thư mục
   ui/          thành phần dùng ở nhiều màn
 apps/server/src/
@@ -75,6 +76,14 @@ apps/server/src/
 ```
 
 `packages/core` không biết gì về trình duyệt, cơ sở dữ liệu hay mạng, nên kiểm thử được bằng dữ liệu thuần và dùng lại được cho ứng dụng di động sau này.
+
+## Vùng biển
+
+Sau mọi màn hình là cùng một cảnh, dựng một lần trong `apps/web/src/sea/scene.ts`. Có ba lớp canvas: trời, nước và đáy biển vẽ bằng một shader WebGL2; thuyền, mực, cá vẽ bằng canvas 2D; mực loang lúc ôn từ là một mô phỏng chất lỏng nhỏ, chỉ chạy khi cần. Mỗi trang chọn một chỗ đặt máy quay trong `shots.ts`, chuyển trang thì máy quay lướt sang.
+
+Cảnh ngừng vẽ khi thẻ bị ẩn. Khi người dùng tắt chuyển động, hoặc hệ điều hành đặt giảm chuyển động, nó chỉ vẽ lại lúc có gì đổi. Không có WebGL2, hoặc trình duyệt phải giả lập card đồ hoạ, thì `PlainWater` vẽ nền nước đơn giản thay vào.
+
+Con mực vẽ bằng canvas 2D ở `packages/design/src/squid.ts` nên khung tra trên trang web lạ cũng dùng được mà không phải tải ảnh nào.
 
 ## Một lần tra từ
 

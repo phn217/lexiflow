@@ -16,13 +16,14 @@ test('trên điện thoại: chạm vào một từ ở màn mở đầu, lưu, 
 
   await page.getByRole('link', { name: 'Ôn thử luôn' }).click();
   await reviewAll(page);
-  await expect(page.getByRole('heading', { name: 'Đã tô lại 1 từ' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Kéo xong 1 từ' })).toBeVisible();
   await page.getByRole('link', { name: 'Xong' }).click();
   await expect(page.locator('main')).toContainText(/Hôm nay đã ôn \d+ lượt/);
 
   await web.go(page, '/kho');
   await expect(rowsOf(page)).toHaveCount(1);
-  await expect(rowsOf(page)).toContainText('Most people give up on a difficult article');
+  await rowsOf(page).getByRole('link').click();
+  await expect(page.getByRole('complementary', { name: 'Chi tiết từ' })).toContainText('Most people give up on a difficult article');
   // Trang không bao giờ được trượt ngang trên điện thoại.
   for (const path of ['/', '/kho', '/kho/en%3Agive%20up', '/doc', '/ban-do', '/gia-su', '/gia-su/dat-cau', '/gia-su/tro-chuyen', '/cai-dat', '/do-von-tu', '/on']) {
     await web.go(page, path);
@@ -38,7 +39,7 @@ test('nhập danh sách, lọc, sửa hàng loạt, sửa một từ, xoá rồi
   await expect(rowsOf(page).filter({ hasText: 'scrutinize' })).not.toContainText('chưa ghi nghĩa');
 
   await page.getByRole('button', { name: 'Lọc' }).click();
-  await page.getByLabel('Từ loại').selectOption('noun');
+  await page.locator('.filters-more').getByLabel('Từ loại').selectOption('noun');
   await expect(rowsOf(page)).toHaveCount(2);
   await page.getByRole('button', { name: 'Chọn cả' }).click();
   await page.getByRole('button', { name: 'Gắn thẻ' }).click();
@@ -61,6 +62,53 @@ test('nhập danh sách, lọc, sửa hàng loạt, sửa một từ, xoá rồi
   await expect(rowsOf(page)).toHaveCount(4);
   await page.locator('.toast').getByRole('button', { name: 'Hoàn tác' }).click();
   await expect(rowsOf(page)).toHaveCount(5);
+});
+
+test('địa chỉ đổi rồi mà trình duyệt báo chậm: app có vẽ lại giữa chừng thì hộp nhập từ vẫn mở', async ({ web }) => {
+  const page = await web.open('/');
+  await page.addInitScript(() => {
+    window.addEventListener('hashchange', (e) => {
+      if (!e.isTrusted) return;
+      e.stopImmediatePropagation();
+      setTimeout(() => window.dispatchEvent(new HashChangeEvent('hashchange')), 150);
+    });
+  });
+  await page.reload();
+  await expect(page.locator('main h1')).toBeVisible();
+  await page.evaluate(() => {
+    location.hash = '#/kho?nhap=1';
+    // Quay lại thẻ là lúc app tính lại độ nhớ, nên mọi màn đều vẽ lại.
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await expect(page.getByLabel('Hoặc dán danh sách')).toBeVisible();
+});
+
+test('biển chuyển động: đi hết các trang không lỗi; kéo mặt trời qua chân trời thì trời tối và lần sau mở lại vẫn tối', async ({ web }) => {
+  const page = await web.open('/', { reducedMotion: 'no-preference' });
+  const broken: string[] = [];
+  page.on('pageerror', (e) => broken.push(e.message));
+  await importList(page, web, ['resilient, kiên cường', 'drought, hạn hán', 'thrive, phát triển mạnh']);
+  for (const path of ['/on', '/kho', '/kho/en%3Adrought', '/doc', '/ban-do', '/gia-su', '/cai-dat', '/do-von-tu', '/thang/2026-12', '/']) {
+    await web.go(page, path);
+    await expect(page.locator('main .waiting'), path).toHaveCount(0);
+    await page.waitForTimeout(250);
+    expect(broken, path).toEqual([]);
+  }
+
+  const panel = page.locator('html');
+  await expect(panel).toHaveAttribute('data-panel', 'light');
+  const sun = (await page.locator('.sun').boundingBox())!;
+  const [x, y] = [sun.x + sun.width / 2, sun.y + sun.height / 2];
+  await page.mouse.move(x, y);
+  await page.mouse.down();
+  await page.mouse.move(x + 260, y + 40, { steps: 8 });
+  await page.mouse.up();
+  await expect(panel).toHaveAttribute('data-panel', 'dark');
+  await page.waitForTimeout(700);
+  await page.reload();
+  await expect(page.locator('main h1')).toBeVisible();
+  await expect(panel).toHaveAttribute('data-panel', 'dark');
+  expect(broken).toEqual([]);
 });
 
 test('sao lưu, xoá sạch máy rồi khôi phục lại đủ cả lịch sử ôn', async ({ web }) => {

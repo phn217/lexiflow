@@ -1,12 +1,12 @@
 import css from '@lexiflow/design/fonts.css?raw';
-import uiLatin from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2?url';
-import uiVietnamese from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-vietnamese-wght-normal.woff2?url';
 import readLatin from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
+import uiLatin from '@fontsource-variable/signika/files/signika-latin-wght-normal.woff2?url';
+import uiVietnamese from '@fontsource-variable/signika/files/signika-vietnamese-wght-normal.woff2?url';
 import type { FontFile } from '../messages.ts';
 
 const FILES: [name: string, family: string, url: string][] = [
-  ['bricolage-grotesque-latin-wght', 'Bricolage Grotesque Variable', uiLatin],
-  ['bricolage-grotesque-vietnamese-wght', 'Bricolage Grotesque Variable', uiVietnamese],
+  ['signika-latin-wght', 'Signika Variable', uiLatin],
+  ['signika-vietnamese-wght', 'Signika Variable', uiVietnamese],
   ['literata-latin-wght', 'Literata Variable', readLatin],
 ];
 

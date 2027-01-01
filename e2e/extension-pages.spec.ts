@@ -133,7 +133,7 @@ test('thẻ mở từ trước khi Mực được phép chạy: quay lại thẻ
   await expect(card(old).locator('h2')).toHaveText('fragile');
 });
 
-test('trang mở sẵn: từ phai dần theo thời gian thì nét gạch tự đổi, không cần tải lại', async ({ extension, article }) => {
+test('trang mở sẵn: từ chìm dần theo thời gian thì nét gạch tự đổi, không cần tải lại', async ({ extension, article }) => {
   await save(article, 'resilient');
   await expect.poll(() => marks(article)).toEqual({ 'muc-new': 1 });
   await extension.worker.evaluate(async () => {

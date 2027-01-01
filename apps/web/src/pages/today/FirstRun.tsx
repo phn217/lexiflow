@@ -1,11 +1,16 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useMemo } from 'react';
 import { useData } from '../../app/data.tsx';
 import { setPage } from '../../app/popup.ts';
 import { Link } from '../../app/router.tsx';
 import { IN_EXTENSION } from '../../app/services.ts';
+import { type Role, useActors, useSeaSize, useShot } from '../../sea/index.ts';
+import { SHOTS } from '../../sea/shots.ts';
 import { Readable } from '../../ui/Readable.tsx';
+import { squidOf } from '../../ui/Squid.tsx';
 import { TranslatorStep } from '../settings/DeviceTranslator.tsx';
 import { ExtensionAccess } from '../settings/ExtensionAccess.tsx';
+import { aroundLure, lureOf } from './layout.ts';
+import './today.css';
 
 const SAMPLE =
   'Most people give up on a difficult article long before they run out of interest. The trick is not to look up every unfamiliar word, but to notice the few that keep coming back, and let them sink in.';
@@ -13,23 +18,28 @@ const SAMPLE =
 /** Lần đầu mở: không giới thiệu bằng lời, cho bấm thử ngay vào một đoạn văn thật. */
 export function FirstRun() {
   const { words } = useData();
-  const heading = useRef<HTMLHeadingElement>(null);
+  useShot('first');
+  useActors(useCaught());
   useEffect(() => setPage({ title: 'Đoạn đọc thử', url: '' }), []);
   return (
     <div className="page first-run">
-      <h1 ref={heading}>Bấm vào một từ bạn chưa chắc nghĩa</h1>
-      <Readable className="first-text">
-        <p>{SAMPLE}</p>
-      </Readable>
-      <p className="first-hint" role="status">
-        {words.length === 0 ? (
-          'Mực đọc cả câu để chọn nghĩa. Thử bấm vào “up” hoặc “sink” xem nó có nhận ra cả cụm không.'
-        ) : (
-          <>
-            Đã có {words.length} từ trong kho, kèm đúng câu bạn gặp. <Link to="/on">Ôn thử luôn</Link>
-          </>
-        )}
-      </p>
+      <div className="headline">
+        <h1>Bấm vào một từ bạn chưa chắc nghĩa</h1>
+      </div>
+      <div className="panel first-paper">
+        <Readable className="first-text">
+          <p>{SAMPLE}</p>
+        </Readable>
+        <p className="first-hint" role="status">
+          {words.length === 0 ? (
+            'Mực đọc cả câu để chọn nghĩa. Thử bấm vào “up” hoặc “sink” xem nó có nhận ra cả cụm không.'
+          ) : (
+            <>
+              Đã có {words.length} từ trong kho, kèm đúng câu bạn gặp. <Link to="/on">Ôn thử luôn</Link>
+            </>
+          )}
+        </p>
+      </div>
 
       <h2>Để Mực hiểu bạn hơn</h2>
       <ul className="first-steps">
@@ -59,4 +69,15 @@ export function FirstRun() {
       </ul>
     </div>
   );
+}
+
+/** Từ vừa lưu hoá thành con mực, bơi tới que sáng ở cuối dây câu. */
+function useCaught(): Role[] {
+  const { words } = useData();
+  const { w, h } = useSeaSize();
+  return useMemo(() => {
+    const lure = lureOf(SHOTS.first({ w, h }));
+    const caught = words.toSorted((a, b) => a.createdAt - b.createdAt).slice(0, 8);
+    return caught.map((word, i) => ({ ...squidOf(word), key: word.id, size: w < 760 ? 38 : 46, delay: 0.2, show: true, home: aroundLure(lure, i, Math.max(3, caught.length)) }));
+  }, [words, w, h]);
 }

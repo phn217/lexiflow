@@ -7,10 +7,11 @@ import { ai, db } from '../../app/services.ts';
 import { toast } from '../../app/toast.tsx';
 import { Icon } from '../../ui/Icon.tsx';
 import { Readable } from '../../ui/Readable.tsx';
+import { Tutor } from './Tutor.tsx';
 
 type Message = ChatInput['messages'][number];
 const KEY = 'chat';
-/** Server nhận tối đa 40 tin, nên chỉ gửi phần gần nhất; bản đầy đủ vẫn nằm trên máy. */
+/** Máy chủ nhận tối đa 40 tin, nên chỉ gửi phần gần nhất; bản đầy đủ vẫn nằm trên máy. */
 const SENT = 30;
 
 export function ChatTab({ ai: hasAi }: { ai: boolean }) {
@@ -35,18 +36,20 @@ export function ChatTab({ ai: hasAi }: { ai: boolean }) {
 
   if (!hasAi) {
     return (
-      <div className="stack">
-        <p className="lede">Trò chuyện cần AI, và máy này chưa nối với máy chủ nào có AI.</p>
-        <p>Nối xong, gia sư biết bạn đang học từ nào để hỏi lại đúng những từ đó. Trong lúc chờ, bạn vẫn đặt câu và ôn tập được bình thường.</p>
-        <div className="row">
-          <Link to="/cai-dat" query={{ muc: 'ai' }} className="btn btn-ink">
-            Nối AI
-          </Link>
-          <Link to="/gia-su/dat-cau" className="btn">
-            Tập đặt câu
-          </Link>
+      <>
+        <Tutor>Trò chuyện cần AI, và máy này chưa nối với máy chủ nào có AI.</Tutor>
+        <div className="panel stack">
+          <p>Nối xong, gia sư biết bạn đang học từ nào để hỏi lại đúng những từ đó. Trong lúc chờ, bạn vẫn đặt câu và ôn tập được bình thường.</p>
+          <div className="row">
+            <Link to="/cai-dat" query={{ muc: 'ai' }} className="btn btn-main">
+              Nối AI
+            </Link>
+            <Link to="/gia-su/dat-cau" className="btn">
+              Tập đặt câu
+            </Link>
+          </div>
         </div>
-      </div>
+      </>
     );
   }
   if (!messages) return null;
@@ -93,57 +96,64 @@ export function ChatTab({ ai: hasAi }: { ai: boolean }) {
     ...(first.length === 2 ? [`Khi nào dùng ${first[0]}, khi nào dùng ${first[1]}?`] : []),
     'Nói chuyện với mình bằng tiếng Anh về một ngày bình thường và sửa lỗi cho mình',
   ];
+  const fresh = !messages.length && reply === null;
   return (
-    <div className="chat">
-      {!messages.length && reply === null && (
-        <div className="stack">
-          <p className="lede">Hỏi bằng tiếng Việt hay tiếng Anh đều được. Gia sư biết {learner.words.length} từ bạn đang học.</p>
+    <>
+      <Tutor mood={reply !== null ? 'busy' : error ? 'sorry' : 'ready'}>
+        {fresh
+          ? `Hỏi bằng tiếng Việt hay tiếng Anh đều được. Mình biết ${learner.words.length} từ bạn đang học.`
+          : reply === ''
+            ? 'Để mình nghĩ một chút.'
+            : 'Bôi đen một từ tiếng Anh trong câu trả lời để tra và lưu.'}
+      </Tutor>
+      <div className="panel chat">
+        {fresh && (
           <ul className="chat-openers">
             {openers.map((o) => (
               <li key={o}>
-                <button type="button" className="link" onClick={() => void send(o)}>
+                <button type="button" onClick={() => void send(o)}>
                   {o}
                 </button>
               </li>
             ))}
           </ul>
-        </div>
-      )}
-      <Readable className="chat-log" version={messages.length} tap={false}>
-        {messages.map((m, i) => (
-          <Bubble key={i} role={m.role} content={m.content} />
-        ))}
-        {reply !== null && <Bubble role="assistant" content={reply} waiting={!reply} />}
-      </Readable>
-      <div ref={end} />
-      {error && <p className="error" role="alert">{error}</p>}
-      <form
-        className="chat-form"
-        onSubmit={(e) => {
-          e.preventDefault();
-          void send(text);
-        }}
-      >
-        <textarea className="input" rows={1} maxLength={4000} value={text} placeholder="Nhắn cho gia sư" aria-label="Nhắn cho gia sư" onChange={(e) => setText(e.target.value)} onKeyDown={onKey} />
-        {reply === null ? (
-          <button type="submit" className="btn btn-ink" aria-label="Gửi" disabled={!text.trim()}>
-            <Icon name="send" />
-          </button>
-        ) : (
-          <button type="button" className="btn" aria-label="Dừng trả lời" onClick={() => abort.current?.abort()}>
-            <Icon name="stop" />
-          </button>
         )}
-      </form>
-      <p className="origin row">
-        AI có thể sai. Bôi đen một từ tiếng Anh trong câu trả lời để tra và lưu.
+        <Readable className="chat-log" version={messages.length} tap={false}>
+          {messages.map((m, i) => (
+            <Bubble key={i} role={m.role} content={m.content} />
+          ))}
+          {reply !== null && <Bubble role="assistant" content={reply} waiting={!reply} />}
+        </Readable>
+        <div ref={end} />
+        {error && <p className="error" role="alert">{error}</p>}
+        <form
+          className="chat-form"
+          onSubmit={(e) => {
+            e.preventDefault();
+            void send(text);
+          }}
+        >
+          <textarea className="input" rows={1} maxLength={4000} value={text} placeholder="Nhắn cho gia sư" aria-label="Nhắn cho gia sư" onChange={(e) => setText(e.target.value)} onKeyDown={onKey} />
+          {reply === null ? (
+            <button type="submit" className="btn btn-main" aria-label="Gửi" disabled={!text.trim()}>
+              <Icon name="send" />
+            </button>
+          ) : (
+            <button type="button" className="btn" aria-label="Dừng trả lời" onClick={() => abort.current?.abort()}>
+              <Icon name="stop" />
+            </button>
+          )}
+        </form>
+      </div>
+      <p className="origin row chat-note">
+        AI có thể sai, nên từ nào quan trọng thì tra lại.
         {messages.length > 0 && reply === null && (
           <button type="button" className="link" onClick={clear}>
             Xoá cuộc trò chuyện
           </button>
         )}
       </p>
-    </div>
+    </>
   );
 }
 

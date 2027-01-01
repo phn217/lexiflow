@@ -7,7 +7,7 @@ import { db } from './services.ts';
 export interface WordView extends Word {
   card: MemoryCard | undefined;
   status: LearningStatus;
-  /** 0..1; từ chưa ôn hoặc đã biết sẵn được coi là mực đậm. */
+  /** Còn nhớ mấy phần, 0..1. Từ chưa ôn hoặc đã biết sẵn thì coi như nhớ trọn. */
   strength: number;
   contexts: WordContext[];
 }
@@ -68,7 +68,7 @@ export function useData(): AppData {
   return data;
 }
 
-/** Giờ hiện tại, nhích mỗi phút và khi quay lại thẻ, để trạng thái phai luôn đúng. */
+/** Giờ hiện tại, nhích mỗi phút và khi quay lại thẻ, để từ nào đang chìm luôn đúng. */
 function useMinute(): number {
   const [now, setNow] = useState(Date.now);
   useEffect(() => {

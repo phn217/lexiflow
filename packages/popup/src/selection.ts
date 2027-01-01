@@ -21,7 +21,7 @@ function anchorOf(range: Range): Anchor {
   const rects = [...range.getClientRects()].filter((r) => r.width > 0);
   const first = rects[0] ?? range.getBoundingClientRect();
   const last = rects.at(-1) ?? first;
-  return { left: first.left, top: first.top, bottom: last.bottom };
+  return { left: first.left, right: first.right, top: first.top, bottom: last.bottom };
 }
 
 export function isEditable(node: Node | null): boolean {

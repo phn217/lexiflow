@@ -16,7 +16,7 @@ export class Guard extends Component<{ children: ReactNode }, { message: string 
         <h1>Trang này gặp lỗi</h1>
         <p className="lede">Từ của bạn vẫn còn nguyên trên máy. Tải lại trang thường là xong.</p>
         <div className="row">
-          <button type="button" className="btn btn-ink" onClick={() => location.reload()}>
+          <button type="button" className="btn btn-main" onClick={() => location.reload()}>
             Tải lại
           </button>
           <Link to="/" className="btn">

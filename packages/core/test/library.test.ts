@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildGraph, familyStem } from '../src/library/graph.ts';
-import { addDays, buildQueue, dayKey, monthRecap, streak, topicStrengths } from '../src/library/stats.ts';
+import { addDays, buildQueue, dayKey, dueByDay, monthRecap, streak, topicStrengths } from '../src/library/stats.ts';
 import { guessTopic } from '../src/library/topics.ts';
 import { parseCsv, readWordList, toAnki, toCsv } from '../src/library/transfer.ts';
 import { rate, newCard } from '../src/learn/memory.ts';
@@ -51,6 +51,12 @@ describe('hàng đợi ôn và thống kê', () => {
     const words = [word('old'), word('older'), word('n1'), word('n2'), word('k', { known: true })];
     const cards = new Map([['en:old', learned('en:old', T0 - 40 * DAY)], ['en:older', learned('en:older', T0 - 200 * DAY)]]);
     expect(buildQueue(words, cards, T0, 1)).toEqual(['en:older', 'en:old', 'en:n1']);
+  });
+  it('đếm từ tới lượt theo từng ngày, từ quá hẹn dồn vào hôm nay', () => {
+    const due = (id: string, at: number) => ({ ...learned(id, T0 - 9 * DAY), due: at });
+    const words = [word('late'), word('today'), word('soon'), word('far'), word('fresh'), word('k', { known: true })];
+    const cards = new Map([['en:late', due('en:late', T0 - 3 * DAY)], ['en:today', due('en:today', T0 + 3_600_000)], ['en:soon', due('en:soon', T0 + 2 * DAY)], ['en:far', due('en:far', T0 + 30 * DAY)], ['en:fresh', newCard('en:fresh', T0)], ['en:k', due('en:k', T0)]]);
+    expect(dueByDay(words, cards, T0, 4)).toEqual([2, 0, 1, 0]);
   });
   it('chuỗi ngày học không gãy khi hôm nay chưa ôn', () => {
     const today = '2026-03-01';

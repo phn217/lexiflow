@@ -1,18 +1,20 @@
 import { comparativeOf, findPhrase, type LearningStatus, lemmaCandidates, tokenize } from '@lexiflow/core';
 
-export interface MarkedWord {
+export interface MarkedWord<Status = LearningStatus> {
   id: string;
   term: string;
-  status: LearningStatus;
+  status: Status;
   /** Tính từ thì gạch chân cả dạng so sánh hơn (subtle, subtler). */
   adjective?: boolean;
 }
+/** `gap` là từ chưa lưu mà bài đọc khuyên học trước. */
+export type AnyMarked = MarkedWord<LearningStatus | 'gap'>;
 
 interface Mark {
   id: string;
   start: number;
   end: number;
-  status: LearningStatus;
+  status: AnyMarked['status'];
   range: StaticRange;
 }
 
@@ -47,12 +49,12 @@ export class Highlighter {
     return registry() !== null;
   }
 
-  #singles = new Map<string, MarkedWord>();
-  #phrases = new Map<string, MarkedWord[]>();
-  #known = new Map<string, MarkedWord | null>();
+  #singles = new Map<string, AnyMarked>();
+  #phrases = new Map<string, AnyMarked[]>();
+  #known = new Map<string, AnyMarked | null>();
   #marks = new Map<Text, Mark[]>();
 
-  setWords(words: readonly MarkedWord[]): void {
+  setWords(words: readonly AnyMarked[]): void {
     this.#singles.clear();
     this.#phrases.clear();
     this.#known.clear();
@@ -90,7 +92,7 @@ export class Highlighter {
     const tokens = tokenize(text);
     const marks: Mark[] = [];
     let until = -1;
-    const add = (word: MarkedWord, start: number, end: number) => {
+    const add = (word: AnyMarked, start: number, end: number) => {
       const range = new StaticRange({ startContainer: node, startOffset: start, endContainer: node, endOffset: end });
       marks.push({ id: word.id, start, end, status: word.status, range });
       group(word.status).add(range);
@@ -110,7 +112,7 @@ export class Highlighter {
     if (marks.length) this.#marks.set(node, marks);
   }
 
-  #match(lower: string): MarkedWord | null {
+  #match(lower: string): AnyMarked | null {
     let word = this.#known.get(lower);
     if (word === undefined) {
       word = this.#singles.get(lower) ?? lemmaCandidates(lower).map((c) => this.#singles.get(c)).find(Boolean) ?? null;

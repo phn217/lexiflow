@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { facets, type Filterable, filterWords, type LibraryFilter, readFilter, writeFilter } from '../src/pages/library/filter.ts';
+import { facets, type Filterable, filterWords, type LibraryFilter, matchedContext, readFilter, writeFilter } from '../src/pages/library/filter.ts';
 
 const T0 = new Date(2026, 11, 10, 9).getTime();
 const DAY = 86_400_000;
@@ -22,6 +22,13 @@ describe('bộ lọc kho từ', () => {
     expect(terms({ search: 'give' })).toEqual(['give up', 'resilient']);
     expect(terms({ search: 'không có' })).toEqual([]);
   });
+  it('từ chỉ khớp trong câu thì chỉ ra đúng câu ấy', () => {
+    const [giveUp, resilient] = words as [Filterable, Filterable];
+    expect(matchedContext(resilient, 'give bridge')?.sentence).toBe('Give me a resilient bridge.');
+    expect(matchedContext(giveUp, 'give')).toBeUndefined();
+    expect(matchedContext(giveUp, 'từ bỏ')).toBeUndefined();
+    expect(matchedContext(giveUp, '')).toBeUndefined();
+  });
   it('lọc theo từng tiêu chí và theo nhiều tiêu chí cùng lúc', () => {
     expect(terms({ status: 'fading' })).toEqual(['give up']);
     expect(terms({ topic: 'health' })).toEqual(['resilient']);
@@ -32,17 +39,18 @@ describe('bộ lọc kho từ', () => {
     expect(terms({ from: '2026-12-09', to: '2026-12-09' })).toEqual(['đường']);
   });
   it('sắp xếp', () => {
-    expect(terms({})).toEqual(['give up', 'đường', 'resilient']);
+    expect(terms({})).toEqual(['resilient', 'give up', 'đường']);
+    expect(terms({ sort: 'moi' })).toEqual(['give up', 'đường', 'resilient']);
     expect(terms({ sort: 'az' })).toEqual(['đường', 'give up', 'resilient']);
-    expect(terms({ sort: 'phai' })[0]).toBe('đường');
+    expect(terms({ sort: 'chim' })[0]).toBe('đường');
     expect(terms({ sort: 'kho' })[0]).toBe('resilient');
     expect(terms({ sort: 'gap' })[0]).toBe('resilient');
   });
   it('bộ lọc ghi vào địa chỉ rồi đọc lại không đổi', () => {
-    const f: LibraryFilter = { ...all, search: 'từ & bỏ', status: 'fading', source: 'bbc.com', sort: 'phai' };
+    const f: LibraryFilter = { ...all, search: 'từ & bỏ', status: 'fading', source: 'bbc.com', sort: 'chim' };
     expect(readFilter(new URLSearchParams(writeFilter(f)))).toEqual(f);
     expect(writeFilter(all)).toEqual({});
-    expect(readFilter(new URLSearchParams('xep=bậy')).sort).toBe('moi');
+    expect(readFilter(new URLSearchParams('xep=bậy')).sort).toBe('sau');
   });
   it('ô lọc chỉ liệt kê giá trị có thật kèm số từ', () => {
     const f = facets(words);

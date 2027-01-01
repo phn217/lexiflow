@@ -57,10 +57,7 @@ export async function completeWord(row: ImportedWord, dictionary: Pick<Dictionar
 }
 
 export async function importWords(library: Library, rows: readonly SaveInput[]): Promise<{ created: number; existing: number }> {
-  let created = 0;
-  for (const row of rows) {
-    const result = await library.save({ ...row, surface: row.term });
-    if (result.created) created++;
-  }
+  const saved = await library.saveAll(rows.map((row) => ({ ...row, surface: row.term })));
+  const created = saved.filter((result) => result.created).length;
   return { created, existing: rows.length - created };
 }

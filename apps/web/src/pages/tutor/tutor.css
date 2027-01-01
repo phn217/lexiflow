@@ -1,24 +1,62 @@
-.tutor > h1 { margin-bottom: 8px; }
-.story-words { display: flex; flex-wrap: wrap; gap: 6px 22px; }
-.story-words legend { width: 100%; margin-bottom: 8px; padding: 0; font-weight: 600; }
-.story-words label { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; font-size: 19px; cursor: pointer; }
-.story-words input:not(:checked) + span { color: var(--ink-soft); }
-.story .field { max-width: 460px; }
-.practice-word + p { margin-top: 10px; }
-.story-past li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+/* Bên trái là bài luyện, bên phải là con mực gia sư đội nón lá, cuộn tới đâu nó đứng cạnh tới đó. */
+.tutor { display: grid; grid-template-columns: minmax(0, 1fr) 290px; align-items: start; gap: 0 56px; max-width: 1180px; }
+.tutor > * { grid-column: 1; }
+.tutor > .section { margin-top: 44px; }
+.tutor-head h1 { margin-bottom: 18px; text-shadow: 0 3px 26px rgb(3 44 56 / 0.5); }
+.tutor .tabs { margin-bottom: 20px; }
 
-.practice-word { display: flex; align-items: center; gap: 6px; font-size: clamp(38px, 6vw, 58px); font-weight: 560; line-height: 1.1; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.tutor > .tutor-says { position: sticky; top: 112px; grid-area: 1 / 2 / span 5; display: grid; justify-items: center; gap: 22px; }
+.tutor-says p { position: relative; padding: 16px 20px 18px; border-radius: 22px; background: light-dark(#fffdf6, #0f3d49); color: light-dark(#07303a, #eefaf4); font-size: 18.5px; line-height: 1.42; text-wrap: pretty; }
+.tutor-says p::after { content: ''; position: absolute; left: 50%; top: 100%; width: 34px; height: 17px; translate: -50% -1px; background: inherit; clip-path: polygon(0 0, 100% 0, 38% 100%); }
+
+.story { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.story-words { display: flex; flex-wrap: wrap; gap: 9px; }
+.story-words legend { margin-bottom: 12px; padding: 0; font-weight: 600; }
+.story-words label { position: relative; display: inline-flex; align-items: center; gap: 7px; min-height: 46px; padding: 3px 16px 3px 10px; border-radius: 14px; background: var(--tint); font-size: 18px; cursor: pointer; transition: background 0.15s; }
+.story-words label:hover { box-shadow: inset 0 0 0 2px var(--ink-faded); }
+.story-words label:has(:checked) { background: var(--lamp); box-shadow: inset 0 -4px 0 var(--lamp-dark); color: var(--on-lamp); }
+.story-words label:has(:focus-visible) { outline: 3px solid var(--lamp-dark); outline-offset: 3px; }
+.story-words label:has(:disabled) { opacity: 0.5; cursor: default; }
+.story-words .squid { transition: translate 0.25s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.story-words label:has(:checked) .squid { translate: 0 -3px; }
+.story .field { max-width: 460px; }
+
+.practice { display: grid; gap: 22px; }
+.practice-head { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 18px; }
+.practice-head canvas { grid-row: span 3; }
+.practice .practice-word { font-family: var(--font-read); font-size: clamp(22px, calc(min(760px, 74vw) / var(--letters)), 48px); font-weight: 600; line-height: 1.12; letter-spacing: -0.015em; overflow-wrap: anywhere; }
+.practice-say { display: flex; align-items: center; margin-block: -4px; color: var(--ink-soft); }
+.practice-head p { font-size: 19px; line-height: 1.35; }
 .practice textarea { font-size: 19px; }
-.practice-result { gap: 10px; padding: 18px 20px; background: var(--paper-sunk); border-radius: 0 16px 16px 16px; }
+.practice-result { gap: 10px; padding: 20px 22px; border-radius: 20px; background: var(--tint); --btn: var(--panel); }
+.practice-result h3 { font: 800 25px/1.1 var(--font-poster); }
 .practice-result .en { font-size: 19px; line-height: 1.5; }
 
 .chat { display: grid; gap: 18px; }
-.chat-openers { display: grid; gap: 8px; }
-.chat-openers button { text-align: left; }
-.chat-log { display: grid; gap: 18px; font-family: var(--font-ui); font-size: inherit; line-height: 1.6; }
-.bubble { display: grid; gap: 8px; max-width: 62ch; overflow-wrap: anywhere; }
-.bubble-user { justify-self: end; padding: 10px 16px; background: var(--paper-sunk); border-radius: 14px 14px 0 14px; }
-.chat-form { position: sticky; bottom: 0; display: flex; align-items: end; gap: 10px; padding: 10px 0; background: var(--paper); }
-.chat-form textarea { resize: none; min-height: 46px; max-height: 40dvh; padding-block: 11px; }
-.chat-form .btn { min-height: 46px; padding: 0 15px; }
-@media (max-width: 800px) { .chat-form { bottom: 66px; } }
+.chat-openers { display: grid; justify-items: start; gap: 9px; }
+.chat-openers button { min-height: 46px; padding: 10px 18px 12px; border-radius: 15px; background: var(--tint); font-weight: 500; line-height: 1.35; }
+.chat-openers button:hover { background: var(--lamp); color: var(--on-lamp); }
+.chat-log { display: grid; gap: 14px; font-family: var(--font-ui); font-size: inherit; line-height: 1.55; }
+.chat-log:empty { display: none; }
+.bubble { display: grid; justify-self: start; gap: 8px; max-width: min(62ch, 92%); padding: 12px 18px 14px; border-radius: 6px 20px 20px; background: var(--tint); overflow-wrap: anywhere; }
+.bubble-user { justify-self: end; border-radius: 20px 20px 6px; background: var(--lamp); color: var(--on-lamp); }
+.chat-form { position: sticky; bottom: 0; display: flex; align-items: end; gap: 10px; margin: 0 -30px -28px; padding: 12px 24px 22px; border-radius: 0 0 var(--radius-panel) var(--radius-panel); background: var(--panel); }
+.chat-form textarea { resize: none; min-height: 52px; max-height: 40dvh; padding-block: 12px; }
+.chat-form .btn { flex: none; min-height: 52px; padding: 0 16px 3px; }
+.chat-note { margin-top: 14px; }
+
+/* Hết chỗ cho hai cột thì gia sư lên trên, bong bóng nằm bên trái nó. */
+@media (max-width: 999px) {
+  .tutor { display: block; max-width: 800px; }
+  .tutor .tabs { margin-bottom: 10px; }
+  .tutor > .tutor-says { position: static; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .tutor-says p { font-size: 17px; }
+  .tutor-says p::after { left: 100%; top: 50%; width: 15px; height: 30px; translate: -1px -50%; clip-path: polygon(0 0, 100% 38%, 0 100%); }
+}
+@media (max-width: 759px) {
+  .tutor .tabs { flex-wrap: nowrap; gap: 6px; }
+  .tutor .tabs a { flex: 1; justify-content: center; padding: 0 8px; white-space: nowrap; }
+  .practice-head canvas { width: 78px !important; height: auto !important; }
+  /* Chui thêm một đoạn xuống dưới thanh điều hướng, vì thanh ấy bo góc. */
+  .chat-form { bottom: calc(46px + env(safe-area-inset-bottom)); margin: 0 -20px -24px; padding: 10px 14px 36px; }
+}

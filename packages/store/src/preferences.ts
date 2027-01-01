@@ -13,7 +13,12 @@ export const DEFAULT_PREFERENCES: Preferences = { dailyNew: 10, vocabularySize: 
 
 /** Thiết lập riêng từng máy, không gửi đi đâu. */
 export interface DeviceSettings {
+  /** Khung tra và khung công cụ trên trang web khác. Trong app thì sáng tối theo giờ trên biển. */
   theme: 'system' | 'light' | 'dark';
+  /** Giờ trên biển sau lưng app; null là theo đồng hồ thật. */
+  hour: number | null;
+  /** Cho biển, thuyền và mực chuyển động. */
+  motion: boolean;
   /** Bấm đúp thì luôn mở ngay; bôi đen thì hiện nút nhỏ hoặc mở luôn. */
   selection: 'button' | 'instant' | 'off';
   highlight: boolean;
@@ -21,11 +26,11 @@ export interface DeviceSettings {
   /** Cho phép gửi câu tới MyMemory khi trình duyệt không có bộ dịch riêng. */
   onlineTranslate: boolean;
   accent: 'en-US' | 'en-GB';
-  /** Hiện số từ đang phai trên biểu tượng của extension. */
+  /** Hiện số từ đang chìm trên biểu tượng của extension. */
   badge: boolean;
 }
 export const DEFAULT_DEVICE: DeviceSettings = {
-  theme: 'system', selection: 'button', highlight: true, disabledHosts: [], onlineTranslate: false, accent: 'en-US', badge: true,
+  theme: 'system', hour: 17.75, motion: true, selection: 'button', highlight: true, disabledHosts: [], onlineTranslate: false, accent: 'en-US', badge: true,
 };
 
 export async function getPreferences(db: MucDatabase): Promise<Preferences> {
@@ -55,7 +60,10 @@ export async function setLocal(db: MucDatabase, key: string, value: unknown): Pr
 }
 
 export async function getDevice(db: MucDatabase): Promise<DeviceSettings> {
-  return { ...DEFAULT_DEVICE, ...(await getLocal<Partial<DeviceSettings>>(db, 'device', {})) };
+  const saved = await getLocal<Partial<DeviceSettings>>(db, 'device', {});
+  // Bản cũ chưa có giờ trên biển: ai từng chọn giao diện tối thì mở app vào ban đêm.
+  if (saved.theme === 'dark' && saved.hour === undefined) saved.hour = 21.5;
+  return { ...DEFAULT_DEVICE, ...saved };
 }
 export async function setDevice(db: MucDatabase, patch: Partial<DeviceSettings>): Promise<void> {
   await db.transaction('rw', db.local, async () => setLocal(db, 'device', { ...(await getDevice(db)), ...patch }));

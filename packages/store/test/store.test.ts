@@ -158,6 +158,17 @@ describe('sao lưu và nhập', () => {
     expect((await lib.getWord('en:give up'))!.meaning).toBe('từ bỏ');
   });
 
+  it('nhập cả danh sách là một lần ghi: hỏng giữa chừng thì không từ nào lọt vào kho', async () => {
+    const lib = device();
+    const rows = readWordList('drought,hạn hán\nthrive,phát triển mạnh\nharvest,thu hoạch');
+    const put = lib.db.words.put.bind(lib.db.words);
+    const broken = vi.spyOn(lib.db.words, 'put').mockImplementation((word) => (word.term === 'harvest' ? put({} as never) : put(word)));
+    await expect(importWords(lib, rows)).rejects.toThrow();
+    expect(await lib.db.words.count()).toBe(0);
+    broken.mockRestore();
+    expect(await importWords(lib, rows)).toEqual({ created: 3, existing: 0 });
+  });
+
   it('danh sách chỉ có từ và nghĩa thì từ điển điền nốt phần còn lại, theo đúng nghĩa người dùng ghi', async () => {
     const entry = { term: 'desert', ipa: '/ˈdɛzɚt/', cefr: 'A2' as const, cefrEstimated: false, rank: 900, phrases: [], senses: [{ pos: 'noun' as const, gloss: 'sa mạc' }, { pos: 'verb' as const, gloss: 'bỏ rơi, rời bỏ' }] };
     const dictionary = { lookup: async ({ text }: { text: string }) => ({ query: text, matches: text === 'zzz' ? [] : [{ entry, surface: text, senses: entry.senses }] }) };

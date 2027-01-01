@@ -1,4 +1,4 @@
-import { type AnchorHTMLAttributes, useMemo, useSyncExternalStore } from 'react';
+import { type ComponentProps, useMemo, useSyncExternalStore } from 'react';
 
 export interface Route {
   /** Các phần của đường dẫn, đã giải mã: "#/kho/en%3Acat" → ["kho", "en:cat"]. */
@@ -6,7 +6,7 @@ export interface Route {
   query: URLSearchParams;
 }
 
-type Query = Record<string, string | number | null | undefined>;
+export type Query = Record<string, string | number | null | undefined>;
 
 export function parseHash(hash: string): Route {
   const [path = '', search = ''] = hash.replace(/^#/, '').split('?', 2);
@@ -21,7 +21,7 @@ export function parseHash(hash: string): Route {
 }
 
 /** Địa chỉ nằm sau dấu # nên chạy được cả trong extension lẫn trên máy chủ tĩnh như GitHub Pages. */
-export function href(path: string, query: Query = {}): string {
+function href(path: string, query: Query = {}): string {
   const search = new URLSearchParams(Object.entries(query).flatMap(([k, v]) => (v === null || v === undefined || v === '' ? [] : [[k, String(v)]])));
   return `#${path}${search.size ? `?${search}` : ''}`;
 }
@@ -29,22 +29,30 @@ export function href(path: string, query: Query = {}): string {
 export function navigate(path: string, query?: Query, { replace = false } = {}): void {
   const target = href(path, query);
   if (replace) {
-    history.replaceState(null, '', target);
+    history.replaceState(null, '', location.pathname + target);
     window.dispatchEvent(new HashChangeEvent('hashchange'));
   } else location.hash = target;
 }
 
+// Cả app chỉ nghe địa chỉ ở một chỗ, và nghe báo rồi mới đổi theo. Mỗi nơi tự đọc location.hash thì có lúc địa chỉ đã
+// mới mà chưa ai được báo: trang mới dựng trong khung cũ, rồi khung đổi và trang bị dựng lại từ đầu.
+let current = location.hash;
+const watchers = new Set<() => void>();
+window.addEventListener('hashchange', () => {
+  current = location.hash;
+  watchers.forEach((notify) => notify());
+});
 const subscribe = (notify: () => void) => {
-  window.addEventListener('hashchange', notify);
-  return () => window.removeEventListener('hashchange', notify);
+  watchers.add(notify);
+  return () => void watchers.delete(notify);
 };
 
 export function useRoute(): Route {
-  const hash = useSyncExternalStore(subscribe, () => location.hash);
+  const hash = useSyncExternalStore(subscribe, () => current);
   return useMemo(() => parseHash(hash), [hash]);
 }
 
-export function Link({ to, query, ...rest }: { to: string; query?: Query } & Omit<AnchorHTMLAttributes<HTMLAnchorElement>, 'href'>) {
+export function Link({ to, query, ...rest }: { to: string; query?: Query } & Omit<ComponentProps<'a'>, 'href'>) {
   return <a href={href(to, query)} {...rest} />;
 }
 

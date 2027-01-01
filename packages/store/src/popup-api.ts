@@ -76,12 +76,20 @@ export async function savedInfo(library: Library, id: string): Promise<SavedInfo
   };
 }
 
-/** Số từ đang phai, dùng cho huy hiệu trên biểu tượng. */
-export async function countFading(db: MucDatabase, now = Date.now()): Promise<number> {
+/** Những từ đang chìm, từ sắp quên nhất đứng đầu. */
+export async function fadingWords(db: MucDatabase, now = Date.now()): Promise<{ term: string; strength: number }[]> {
   const cards = await db.cards.where('due').belowOrEqual(now).toArray();
   const words = await db.words.bulkGet(cards.map((c) => c.id));
-  return words.filter((w, i) => w && !w.deleted && statusOf(cards[i], w.known, now) === 'fading').length;
+  return cards
+    .flatMap((card, i) => {
+      const word = words[i];
+      return word && !word.deleted && statusOf(card, word.known, now) === 'fading' ? [{ term: word.term, strength: recall(card, now) }] : [];
+    })
+    .sort((a, b) => a.strength - b.strength);
 }
+
+/** Con số trên biểu tượng của tiện ích. */
+export const countFading = async (db: MucDatabase): Promise<number> => (await fadingWords(db)).length;
 
 export interface LocalApiHooks {
   open(path: string): void | Promise<void>;

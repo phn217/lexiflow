@@ -1,4 +1,5 @@
 import { buildExercise, buildQueue, type Exercise, type Grade, recall, statusOf } from '@lexiflow/core';
+import { seedOf, type Skin, skinOf } from '@lexiflow/design/squid.ts';
 import { getLocal, setLocal } from '@lexiflow/store';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useData } from '../../app/data.tsx';
@@ -17,13 +18,16 @@ export interface Answer {
 interface Step {
   id: string;
   exercise: Exercise;
-  /** Độ đậm của mực trước khi trả lời. */
-  strength: number;
+  /** Con mực mang từ này, với màu lúc chưa trả lời. */
+  skin: Skin;
+  seed: number;
 }
 
 interface Done {
   id: string;
   grade: Grade;
+  /** Hẹn gặp lại lúc nào. */
+  due: number;
   reviewId: string;
   confusedWith: string;
   /** Hàng đợi trước khi chấm, để hoàn tác quay lại đúng chỗ. */
@@ -56,8 +60,9 @@ export function useSession(ids: readonly string[] | null) {
     if (!word) return setStep(null);
     const card = await db.cards.get(word.id);
     const now = Date.now();
-    const exercise = buildExercise(word, word.contexts, statusOf(card, word.known, now), data.current.words, { only: choice === 'mix' ? undefined : choice });
-    setStep({ id: word.id, exercise, strength: card ? recall(card, now) : 1 });
+    const status = statusOf(card, word.known, now);
+    const exercise = buildExercise(word, word.contexts, status, data.current.words, { only: choice === 'mix' ? undefined : choice });
+    setStep({ id: word.id, exercise, skin: skinOf({ status, strength: card ? recall(card, now) : 1 }), seed: seedOf(word.term) });
   }, []);
 
   useEffect(() => {
@@ -72,7 +77,6 @@ export function useSession(ids: readonly string[] | null) {
       current = false;
     };
     // Hàng đợi chốt một lần lúc mở; dữ liệu đổi trong lúc ôn không được xáo lại lượt đang làm.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const advance = async (rest: string[], id: string, comeBack: boolean, entry: Done) => {
@@ -86,12 +90,12 @@ export function useSession(ids: readonly string[] | null) {
     if (!step || !queue || answer || busy.current) return;
     busy.current = true;
     const { review, card } = await library.review(step.id, given.grade, step.exercise.mode, confusedWith);
-    const entry: Done = { id: step.id, grade: given.grade, reviewId: review.id, confusedWith, before: queue };
+    const entry: Done = { id: step.id, grade: given.grade, due: card.due, reviewId: review.id, confusedWith, before: queue };
     setDone((old) => [...old, entry]);
     setAnswer(given);
     pending.current = { entry, comeBack: card.due - Date.now() < SOON };
     busy.current = false;
-    if (next) setTimeout(() => void proceed(), 420);
+    if (next) setTimeout(() => void proceed(), 430);
   };
   const pending = useRef<{ entry: Done; comeBack: boolean } | null>(null);
 
@@ -109,7 +113,7 @@ export function useSession(ids: readonly string[] | null) {
     if (!last || !answer) return;
     await library.undoReview(last.reviewId);
     const { review, card } = await library.review(last.id, grade, step!.exercise.mode);
-    const entry = { ...last, grade, reviewId: review.id, confusedWith: '' };
+    const entry = { ...last, grade, due: card.due, reviewId: review.id, confusedWith: '' };
     setDone((old) => [...old.slice(0, -1), entry]);
     setAnswer({ ...answer, grade });
     pending.current = { entry, comeBack: card.due - Date.now() < SOON };
@@ -130,7 +134,9 @@ export function useSession(ids: readonly string[] | null) {
     if (queue && !answer) await show(queue, choice);
   };
 
-  return { ready: queue !== null, queue: queue ?? [], step, answer, done, mode, startedAt, submit, proceed, regrade, undo, changeMode };
+  /** Đổi mỗi khi sang từ khác, kể cả khi vẫn là từ ấy quay lại lần nữa. */
+  const turn = step ? `${step.id} ${done.length - (answer ? 1 : 0)}` : null;
+  return { ready: queue !== null, queue: queue ?? [], step, turn, answer, done, mode, startedAt, submit, proceed, regrade, undo, changeMode };
 }
 
 export type Session = ReturnType<typeof useSession>;

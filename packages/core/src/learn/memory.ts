@@ -5,7 +5,7 @@ import type { Grade, LearningStatus, MemoryCard, Review } from '../types.ts';
 export const TARGET_RETENTION = 0.9;
 /** Độ bền từ 21 ngày trở lên thì coi là đã nhớ chắc. */
 export const MASTERED_STABILITY = 21;
-/** Quá hẹn chừng này thì từ mới học dở cũng tính là đang phai, không còn là "lát nữa hỏi lại". */
+/** Quá hẹn chừng này thì từ mới học dở cũng tính là đang chìm, không còn là "lát nữa hỏi lại". */
 const SAME_SITTING = 6 * 3_600_000;
 
 // Tắt fuzz để hai thiết bị có cùng lịch sử ôn luôn tính ra cùng một lịch.
@@ -63,7 +63,7 @@ export function replay(id: string, createdAt: number, reviews: readonly Pick<Rev
 /** Xác suất còn nhớ ngay lúc này, 0..1. Từ chưa ôn lần nào trả về 0. */
 export function recall(card: MemoryCard, now: number): number {
   if (!card.lastReview) return 0;
-  // Đúng công thức quên của FSRS-6, nhưng tính cả phần lẻ của ngày để mực phai đều chứ không tụt từng nấc lúc nửa đêm.
+  // Đúng công thức quên của FSRS-6, nhưng tính cả phần lẻ của ngày để từ chìm đều chứ không tụt từng nấc lúc nửa đêm.
   const days = Math.max(0, now - card.lastReview) / 86_400_000;
   return (1 + (FORGETTING * days) / card.stability) ** -DECAY;
 }

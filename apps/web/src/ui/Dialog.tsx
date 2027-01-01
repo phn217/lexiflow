@@ -11,7 +11,7 @@ export function Dialog({ title, onClose, children }: { title: string; onClose():
   }, []);
   return (
     <dialog ref={ref} aria-label={title} onCancel={(e) => (e.preventDefault(), onClose())} onPointerDown={(e) => e.target === ref.current && isBackdrop(e, ref.current) && onClose()}>
-      <div className="dialog-head">
+      <div className="dialog-head slice">
         <h2>{title}</h2>
         <button type="button" className="icon-btn" aria-label="Đóng" onClick={onClose}>
           <Icon name="close" />

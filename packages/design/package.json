@@ -4,10 +4,15 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./squid.ts": "./src/squid.ts",
     "./*": "./*"
   },
+  "scripts": {
+    "icons": "node build/icons.ts"
+  },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^6.0.3",
-    "@fontsource-variable/literata": "^6.0.3"
+    "@fontsource-variable/literata": "^6.0.3",
+    "@fontsource-variable/phudu": "^6.0.2",
+    "@fontsource-variable/signika": "^6.0.2"
   }
 }

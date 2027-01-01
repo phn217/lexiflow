@@ -11,7 +11,7 @@ import { toast } from '../../app/toast.tsx';
 import { Dialog } from '../../ui/Dialog.tsx';
 import { downloadFile } from '../../ui/download.ts';
 import { useAsync } from '../../ui/useAsync.ts';
-import { whenText } from '../../ui/words.tsx';
+import { sinceText } from '../../ui/words.tsx';
 
 /** Tên gợi nhớ để nhận ra máy trong danh sách; không gửi mã định danh nào của máy. */
 function deviceName(): string {
@@ -43,7 +43,7 @@ function Connect({ code, onCreated }: { code: string; onCreated(key: string): vo
   const [invite, setInvite] = useState('');
   const [needsInvite, setNeedsInvite] = useState(false);
 
-  // Bản web chạy chung với server thì tự nhận ra địa chỉ, người dùng khỏi phải điền.
+  // Bản web chạy chung với máy chủ thì tự nhận ra địa chỉ, người dùng khỏi phải điền.
   useEffect(() => {
     if (IN_EXTENSION) return;
     void serverInfo(location.origin).then(() => (setServer(location.origin), setKnown(true)), () => undefined).finally(() => setProbing(false));
@@ -100,7 +100,7 @@ function Connect({ code, onCreated }: { code: string; onCreated(key: string): vo
       {way === 'new' && <p className="soft">Không cần email hay mật khẩu. Bạn nhận một khoá khôi phục, giữ nó như chìa khoá nhà.</p>}
       {state.step === 'failed' && <p className="error" role="alert">{state.message}</p>}
       <div>
-        <button type="submit" className="btn btn-ink" disabled={probing || state.step === 'loading'}>
+        <button type="submit" className="btn btn-main" disabled={probing || state.step === 'loading'}>
           {state.step === 'loading' ? 'Đang nối…' : way === 'new' ? 'Bật đồng bộ' : 'Nối máy này'}
         </button>
       </div>
@@ -116,7 +116,7 @@ function RecoveryKey({ value, onClose }: { value: string; onClose(): void }) {
         <p>Mất hết máy mà còn khoá này thì vẫn lấy lại được kho từ. Mực không lưu khoá và không gửi lại được, nên chỉ hiện một lần.</p>
         <output className="recovery-key">{value}</output>
         <div className="row">
-          <button type="button" className="btn btn-ink" onClick={() => void navigator.clipboard.writeText(value).then(() => (setKept(true), toast('Đã chép khoá.')))}>
+          <button type="button" className="btn btn-main" onClick={() => void navigator.clipboard.writeText(value).then(() => (setKept(true), toast('Đã chép khoá.')))}>
             Chép khoá
           </button>
           <button type="button" className="btn" onClick={() => (downloadFile('muc-khoa-khoi-phuc.txt', `Khoá khôi phục Mực\n${value}\n`, 'text/plain'), setKept(true))}>
@@ -145,13 +145,13 @@ function Connected({ connection }: { connection: Connection }) {
     <div className="stack">
       <p role="status">
         {state.phase === 'running' && 'Đang đồng bộ…'}
-        {state.phase === 'done' && `Đã đồng bộ, ${whenText(state.at, now)}.`}
+        {state.phase === 'done' && `Đã đồng bộ, ${sinceText(state.at, now)}.`}
         {state.phase === 'off' && 'Đã nối, chờ lượt đồng bộ đầu tiên.'}
         {state.phase === 'failed' && <span className="error">{state.message}</span>}{' '}
         <span className="soft">{new URL(connection.url).host}</span>
       </p>
       <div className="row">
-        <button type="button" className="btn btn-ink" onClick={() => setAsking('pair')}>
+        <button type="button" className="btn btn-main" onClick={() => setAsking('pair')}>
           Thêm máy khác
         </button>
         <button type="button" className="btn" disabled={state.phase === 'running'} onClick={() => void sync()}>
@@ -203,7 +203,7 @@ function Devices({ connection }: { connection: Connection }) {
       {state.value.map((d) => (
         <li key={d.id}>
           <span>
-            {d.name} <span className="soft">{d.current ? 'máy này' : `dùng ${whenText(d.lastSeen, now)}`}</span>
+            {d.name} <span className="soft">{d.current ? 'máy này' : `dùng ${sinceText(d.lastSeen, now)}`}</span>
           </span>
           {!d.current && (
             <button type="button" className="link" onClick={() => void revokeDevice(connection, d.id).then(() => (toast(`Đã ngắt ${d.name}.`), run()), (e: Error) => toast(e.message))}>

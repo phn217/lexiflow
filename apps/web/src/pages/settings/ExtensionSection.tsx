@@ -30,7 +30,7 @@ function OnWebPages() {
       </label>
       <label className="check">
         <input type="checkbox" checked={device.badge} onChange={(e) => change({ badge: e.target.checked })} />
-        <span>Hiện số từ đang phai trên biểu tượng của Mực</span>
+        <span>Hiện số từ đang chìm trên biểu tượng của Mực</span>
       </label>
       {device.disabledHosts.length > 0 && (
         <div>

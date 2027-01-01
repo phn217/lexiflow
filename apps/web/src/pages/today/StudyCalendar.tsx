@@ -2,18 +2,18 @@ import { addDays, dayKey, reviewsByDay, streak } from '@lexiflow/core';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { type KeyboardEvent, useMemo, useRef, useState } from 'react';
 import { useData } from '../../app/data.tsx';
+import { Link } from '../../app/router.tsx';
 import { db } from '../../app/services.ts';
+import { asDate, WEEKDAYS, weekdayOf } from './dates.ts';
 
-const WEEKS = 20;
-const CELL = 19;
-const MIN_R = 3;
-const MAX_R = 7.6;
-const WEEKDAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
+const WEEKS = 12;
+const CELL = 30;
+const [LEFT, TOP] = [34, 26];
+const [SMALLEST, LARGEST] = [3.5, 14];
 
 const long = new Intl.DateTimeFormat('vi', { weekday: 'long', day: 'numeric', month: 'long' });
-const asDate = (day: string) => new Date(`${day}T12:00:00`);
 
-/** Lịch sử học: mỗi ngày một giọt mực, giọt càng to thì hôm đó ôn càng nhiều. */
+/** Lịch sử học: mỗi ngày một bong bóng, hôm nào ôn nhiều thì bóng to. */
 export function StudyCalendar() {
   const { now } = useData();
   const today = dayKey(now);
@@ -32,7 +32,7 @@ export function StudyCalendar() {
     show(addDays(tip?.day ?? today, step));
   };
 
-  const weekday = (asDate(today).getDay() + 6) % 7;
+  const weekday = weekdayOf(today);
   const first = addDays(today, -weekday - (WEEKS - 1) * 7);
   const cells = Array.from({ length: (WEEKS - 1) * 7 + weekday + 1 }, (_, i) => ({ day: addDays(first, i), column: Math.floor(i / 7), row: i % 7 }));
   const busiest = Math.max(20, ...cells.map((c) => days.get(c.day) ?? 0));
@@ -41,29 +41,33 @@ export function StudyCalendar() {
   const total = cells.reduce((n, c) => n + (days.get(c.day) ?? 0), 0);
 
   return (
-    <section>
-      <h2>Lịch sử học</h2>
-      <p className="soft">
-        {chain > 1 ? `${chain} ngày liền chưa đứt quãng. ` : ''}
-        {days.get(today) ? `Hôm nay đã ôn ${days.get(today)} lượt.` : 'Hôm nay chưa ôn lượt nào.'}
-      </p>
-      <svg ref={svg} className="calendar" tabIndex={0} onFocus={() => show(today)} onBlur={() => setTip(null)} onKeyDown={move} viewBox={`0 0 ${30 + WEEKS * CELL} ${20 + 7 * CELL}`} role="img" aria-label={`Số lượt ôn mỗi ngày trong ${WEEKS} tuần gần đây, tổng cộng ${total} lượt. Dùng phím mũi tên để xem từng ngày.`}>
+    <section className="calendar">
+      <h2>Mười hai tuần đi biển</h2>
+      <svg
+        ref={svg} tabIndex={0} onFocus={() => show(today)} onBlur={() => setTip(null)} onKeyDown={move} viewBox={`0 0 ${LEFT + 6 + WEEKS * CELL} ${TOP + 8 + 7 * CELL}`} role="img"
+        aria-label={`Số lượt ôn mỗi ngày trong ${WEEKS} tuần gần đây, tổng cộng ${total} lượt. Dùng phím mũi tên để xem từng ngày.`}
+      >
         {months.map((m) => (
-          <text key={m.day} x={30 + m.column * CELL} y={11}>{`Th${Number(m.day.slice(5, 7))}`}</text>
+          <text key={m.day} x={LEFT + m.column * CELL + 5} y={15}>{`Tháng ${Number(m.day.slice(5, 7))}`}</text>
         ))}
-        {WEEKDAYS.map((label, row) => row % 2 === 0 && <text key={label} x={0} y={20 + row * CELL + CELL / 2 + 4}>{label}</text>)}
+        {WEEKDAYS.map((label, row) => row % 2 === 0 && <text key={label} x={0} y={TOP + row * CELL + 20}>{label}</text>)}
         {cells.map(({ day, column, row }) => {
           const count = days.get(day) ?? 0;
-          const cx = 30 + column * CELL + CELL / 2;
-          const cy = 20 + row * CELL + CELL / 2;
+          const [x, y] = [LEFT + column * CELL + CELL / 2, TOP + row * CELL + CELL / 2];
           return (
             <g key={day} data-day={day} className={tip?.day === day ? 'on' : undefined} onPointerEnter={() => show(day)} onPointerLeave={() => setTip(null)}>
-              <rect x={cx - CELL / 2} y={cy - CELL / 2} width={CELL} height={CELL} fill="transparent" />
-              <circle cx={cx} cy={cy} r={count ? MIN_R + (MAX_R - MIN_R) * Math.sqrt(count / busiest) : 1.4} className={count ? 'ink-dot' : 'no-dot'} />
+              <rect x={x - CELL / 2} y={y - CELL / 2} width={CELL} height={CELL} fill="transparent" />
+              {count ? <Bubble x={x} y={y} r={SMALLEST + (LARGEST - SMALLEST) * Math.sqrt(count / busiest)} /> : <circle className="no-day" cx={x} cy={y} r={1.8} />}
+              {day === today && <circle className="today-ring" cx={x} cy={y} r={14.5} />}
             </g>
           );
         })}
       </svg>
+      <p className="soft">
+        {chain > 1 ? `${chain} ngày liền chưa đứt quãng. ` : ''}
+        {days.get(today) ? `Hôm nay đã ôn ${days.get(today)} lượt.` : 'Hôm nay chưa ôn lượt nào.'}{' '}
+        <Link to="/thang">Nhìn lại tháng {Number(today.slice(5, 7))}</Link>
+      </p>
       {tip && (
         <div className="tip" role="status" style={{ left: tip.x, top: tip.y - 8, transform: 'translate(-50%, -100%)' }}>
           <b>{days.get(tip.day) ?? 0} lượt</b> {long.format(asDate(tip.day))}
@@ -91,5 +95,15 @@ export function StudyCalendar() {
         </table>
       </details>
     </section>
+  );
+}
+
+function Bubble({ x, y, r }: { x: number; y: number; r: number }) {
+  const shine = r * 0.64;
+  return (
+    <>
+      <circle className="day" cx={x} cy={y} r={r} />
+      <path className="shine" d={`M${x - r * 0.62} ${y - r * 0.12}A${shine} ${shine} 0 0 1 ${x - r * 0.05} ${y - r * 0.63}`} />
+    </>
   );
 }

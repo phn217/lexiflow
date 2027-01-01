@@ -12,7 +12,7 @@ Vòng lặp "chọn từ, lưu kèm câu, ôn lại" là đúng, và đặt nó 
 
 **Gọi AI cho mỗi lần tra thì vừa chậm vừa tốn.** Một người đọc chăm tra vài chục từ một ngày. Mực tra bằng từ điển trong máy trước, rồi bộ dịch có sẵn trong Chrome, và chỉ gọi AI khi người dùng bấm hỏi. Ba tầng này luôn được ghi tên rõ trên màn hình.
 
-**Tính năng nhiều nhưng rời.** Bản đồ, truyện, tổng kết tháng, gia sư dễ thành bốn ứng dụng dán vào nhau. Ở đây tất cả cùng quay quanh một con số: xác suất bạn còn nhớ một từ, gọi là độ đậm của mực. Nét gạch trên trang, màn Hôm nay, truyện, bài tập, bản đồ đều đọc từ con số đó.
+**Tính năng nhiều nhưng rời.** Bản đồ, truyện, tổng kết tháng, gia sư dễ thành bốn ứng dụng dán vào nhau. Ở đây tất cả cùng quay quanh một con số: xác suất bạn còn nhớ một từ. Con mực bơi nông hay sâu, nét gạch trên trang, truyện, bài tập, bản đồ đều đọc từ con số đó.
 
 **Đòi quyền đọc mọi trang ngay lúc cài.** Đó là lý do người ta gỡ tiện ích. Mực cài vào không hiện cảnh báo nào, chỉ chạm vào trang khi được bấm, và xin quyền rộng hơn sau, khi người dùng đã thấy nó có ích.
 
@@ -29,25 +29,29 @@ Bản mô tả gợi ý Next.js, Tailwind và Supabase, kèm câu "chọn cách 
 
 ## Tên và hình ảnh
 
-LexiFlow nghe chung chung và không gợi gì với người Việt, nên chỉ giữ làm tên mã. Tên đề xuất là **Mực**: mực để viết, mực phai theo trí nhớ, và con mực làm biểu tượng. Câu đi kèm là "Gần mực thì nhớ". Tên nằm ở đúng một chỗ, `packages/core/src/brand.ts`, đổi ở đó là đổi khắp nơi.
+LexiFlow nghe chung chung và không gợi gì với người Việt, nên chỉ giữ làm tên mã. Tên đề xuất là **Mực**, vừa là mực để viết, vừa là con mực. Câu đi kèm là "Gần mực thì nhớ". Tên nằm ở đúng một chỗ, `packages/core/src/brand.ts`, đổi ở đó là đổi khắp nơi.
 
-Giao diện dựa trên một ẩn dụ duy nhất nên không cần nhiều trang trí:
+Cả ứng dụng là một vùng biển, mỗi từ là một con mực. Quên dần thì nó bạc màu và chìm xuống, ôn xong thì được kéo lên gần mặt nước.
 
-| Trạng thái | Nét gạch | Nghĩa |
-| --- | --- | --- |
-| Mới lưu | chấm | chưa ôn lần nào |
-| Đang học | đứt | mới ôn vài lần, sẽ hỏi lại sớm |
-| Đang phai | lượn sóng, màu hổ phách | tới lượt ôn |
-| Nhớ chắc | liền, mảnh | độ bền từ 21 ngày trở lên |
+| Trạng thái | Con mực | Nét gạch trên trang web | Nghĩa |
+| --- | --- | --- | --- |
+| Mới lưu | xanh ngọc | chấm | chưa ôn lần nào |
+| Đang học | cam | đứt | mới ôn vài lần, sẽ hỏi lại sớm |
+| Đang chìm | cam bạc dần theo độ nhớ | lượn sóng, đỏ san hô | tới lượt ôn |
+| Nhớ chắc | đỏ | liền, mảnh | độ bền từ 21 ngày trở lên |
 
-Nét khác nhau cả về hình lẫn màu, nên người mù màu vẫn phân biệt được. Chữ tiếng Anh dùng Literata (vẽ để đọc sách), chữ giao diện dùng Bricolage Grotesque. Có giao diện tối.
+Nét gạch khác nhau cả về hình lẫn màu, nên người mù màu vẫn phân biệt được. Trong ứng dụng, trạng thái luôn có chữ đi kèm.
+
+Mỗi trang là một chỗ đứng khác nhau trong cùng vùng biển đó: Hôm nay ở mặt nước cạnh thuyền câu, Ôn từ ở dưới sâu, Bản đồ là tấm lưới, Cài đặt ở đáy. Trời để sẵn lúc hoàng hôn, kéo mặt trời là đổi giờ, hoặc cho chạy theo giờ thật; trời tối thì các khung cũng tối theo. Ai thấy rối mắt thì tắt chuyển động trong Cài đặt. Máy đã đặt giảm chuyển động thì biển đứng yên sẵn, máy không vẽ nổi nước bằng card đồ hoạ thì có nền vẽ thường thay vào.
+
+Chữ tiếng Anh dùng Literata (vẽ để đọc sách), chữ giao diện dùng Signika, tiêu đề dùng Phudu. Cả ba đều có đủ dấu tiếng Việt và nằm sẵn trong bản dựng, không tải từ đâu về.
 
 ## Những tính năng thêm vào
 
 | Tính năng | Vì sao | Cần AI? |
 | --- | --- | --- |
-| **Mực phai trên trang.** Smart Highlight không tô theo nhãn "đã lưu" mà theo xác suất còn nhớ, tính lại nửa tiếng một lần. | Nhìn trang là biết từ nào sắp mất. | Không |
-| **Ôn ngay trên trang đang đọc.** Rê vào từ đang phai thì bị hỏi trước, trả lời xong là tính một lượt ôn thật. | Có sẵn ngữ cảnh mới, không phải mở ứng dụng. | Không |
+| **Nét gạch đổi theo độ nhớ.** Smart Highlight không tô theo nhãn "đã lưu" mà theo xác suất còn nhớ, tính lại nửa tiếng một lần. | Nhìn trang là biết từ nào sắp mất. | Không |
+| **Ôn ngay trên trang đang đọc.** Rê vào từ đang chìm thì bị hỏi trước, trả lời xong là tính một lượt ôn thật. | Có sẵn ngữ cảnh mới, không phải mở ứng dụng. | Không |
 | **Gỡ bài.** Tính phần trăm số chữ đã biết, xếp từ lạ theo số chữ gỡ được, cho biết cần học trước mấy từ để đạt 95% hoặc 98%. | Trả lời câu hỏi người đọc thật sự có. | Không |
 | **Chọn nghĩa theo câu mà không cần AI.** So bản dịch cả câu (Chrome dịch tại máy) với từng nghĩa trong từ điển. | Miễn phí, tức thì, câu không rời khỏi máy. | Không |
 | **Cặp dễ nhầm.** Ghi lại lần bạn chọn nhầm khi ôn, gộp với các cặp nhìn giống nhau, rồi cho so sánh. | Lỗi thật của chính bạn đáng học hơn danh sách chung. | Chỉ phần giải thích sâu |
@@ -65,9 +69,9 @@ Nét khác nhau cả về hình lẫn màu, nên người mù màu vẫn phân b
 
 **Tra và lưu.** Bấm đúp vào từ (hoặc bôi đen rồi bấm nút nhỏ, hoặc Alt+M, hoặc chuột phải). Khung tra hiện nghĩa, chọn sẵn nghĩa hợp câu. Bấm "Lưu từ" là xong: từ, nghĩa đã chọn, câu, tên trang, địa chỉ, giờ. Từ đã có thì câu mới được thêm vào từ cũ chứ không tạo bản trùng.
 
-**Gặp lại.** Trang nào có từ đã lưu thì từ đó được gạch chân. Từ đang phai thì rê vào là bị hỏi. Con số trên biểu tượng Mực là số từ đang phai.
+**Gặp lại.** Trang nào có từ đã lưu thì từ đó được gạch chân. Từ đang chìm thì rê vào là bị hỏi. Con số trên biểu tượng Mực là số từ đang chìm.
 
-**Ôn hằng ngày.** Mở Hôm nay, bấm "Tô lại N từ". Dạng bài tự khó dần theo độ nhớ: mới thì lật thẻ, đang học thì chọn hoặc điền, nhớ chắc thì phải tự gõ ra. Trả lời nhầm có thể hoàn tác.
+**Ôn hằng ngày.** Mở Hôm nay, bấm "Kéo N từ lên". Dạng bài tự khó dần theo độ nhớ: mới thì lật thẻ, đang học thì chọn hoặc điền, nhớ chắc thì phải tự gõ ra. Trả lời nhầm có thể hoàn tác.
 
 **Gỡ một bài dài.** Bấm biểu tượng Mực, chọn "Đọc trang này trong Mực". Xem phần trăm đã biết, lưu vài từ nên học trước, đọc, làm câu hỏi về bài.
 
@@ -79,10 +83,10 @@ Nét khác nhau cả về hình lẫn màu, nên người mù màu vẫn phân b
 
 | Tình huống | Màn hình làm gì |
 | --- | --- |
-| Đang tra | Ba vạch chờ đúng chỗ nghĩa sẽ hiện, không nhảy bố cục. |
+| Đang tra | Ba vạch chờ đúng chỗ nghĩa sẽ hiện. |
 | Từ không có trong từ điển | Nói rõ từ điển không có, mở sẵn ô tự ghi nghĩa và nút dịch cả câu. |
 | Kho trống | Cho bấm thử ngay vào một đoạn văn thật. |
-| Không có gì cần ôn | Nói rõ là chưa từ nào phai, gợi ý đọc một bài. |
+| Không có gì cần ôn | Nói rõ là chưa từ nào chìm, gợi ý đọc một bài. |
 | Mất mạng | Tra, lưu, ôn, đọc vẫn chạy. Đồng bộ tự làm lại sau. |
 | Chưa có AI | Nút AI không hiện hoặc nói cần gì, kèm cách làm không cần AI. |
 | Hết lượt AI | Nói hết lượt hôm nay và phần nào vẫn dùng được. |

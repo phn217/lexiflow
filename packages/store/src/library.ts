@@ -134,6 +134,16 @@ export class Library {
     });
   }
 
+  /** Lưu cả loạt trong một lần ghi: màn hình chỉ vẽ lại một lần, và hỏng giữa chừng thì coi như chưa lưu từ nào. */
+  async saveAll(inputs: readonly SaveInput[]): Promise<SaveResult[]> {
+    const { db } = this;
+    return db.transaction('rw', db.words, db.contexts, async () => {
+      const results: SaveResult[] = [];
+      for (const input of inputs) results.push(await this.save(input));
+      return results;
+    });
+  }
+
   async update(id: string, patch: Partial<Editable>): Promise<void> {
     await this.db.transaction('rw', this.db.words, async () => {
       const old = await this.db.words.get(id);

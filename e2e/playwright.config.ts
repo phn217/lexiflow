@@ -11,5 +11,6 @@ export default defineConfig({
   timeout: PATIENCE * 5,
   expect: { timeout: PATIENCE },
   reporter: [['list']],
-  use: { channel: 'chromium', actionTimeout: PATIENCE, trace: 'retain-on-failure', locale: 'vi-VN' },
+  // Biển chuyển động thì mọi thứ trên nó cũng dập dềnh, mà Playwright chỉ chịu bấm vào phần tử đứng yên.
+  use: { channel: 'chromium', actionTimeout: PATIENCE, trace: 'retain-on-failure', locale: 'vi-VN', contextOptions: { reducedMotion: 'reduce' } },
 });

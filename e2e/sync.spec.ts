@@ -3,7 +3,7 @@ import { expect, marks, reviewAll, save, test } from './fixtures.ts';
 import { PATIENCE } from './patience.ts';
 import { importList, pairingCode, PHONE, rowsOf, turnOnSync } from './web.ts';
 
-test('từ lưu trong tiện ích hiện ra ở bản web, ôn ở bản web thì nét mực trên trang đổi theo', async ({ extension, article, web }) => {
+test('từ lưu trong tiện ích hiện ra ở bản web, ôn ở bản web thì nét gạch trên trang đổi theo', async ({ extension, article, web }) => {
   const phone = await web.open('/', PHONE);
   await turnOnSync(phone, web);
   const code = await pairingCode(phone);
@@ -20,7 +20,8 @@ test('từ lưu trong tiện ích hiện ra ở bản web, ôn ở bản web th�
   await web.go(phone, '/kho');
   await phone.reload();
   await expect(rowsOf(phone)).toHaveCount(1);
-  await expect(rowsOf(phone)).toContainText('far more resilient than anyone expected');
+  await rowsOf(phone).getByRole('link').click();
+  await expect(phone.getByRole('complementary', { name: 'Chi tiết từ' })).toContainText('far more resilient than anyone expected');
 
   await web.go(phone, '/on');
   await reviewAll(phone);

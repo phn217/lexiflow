@@ -1,19 +1,48 @@
-.placement h1 { margin-bottom: 8px; }
-.placement-words { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 22px 0 30px; }
-/* Từ chưa bấm là mực nhạt, bấm vào thì mực thấm đậm. */
-.placement-words button { padding: 5px 9px; font-size: clamp(25px, 3.4vw, 38px); line-height: 1.25; letter-spacing: -0.02em; color: color-mix(in oklab, var(--ink) 52%, var(--paper)); border-radius: 8px; }
-.placement-words button:hover { background: var(--paper-sunk); }
-.placement-words [aria-pressed='true'] { color: var(--ink); text-decoration: underline 3px var(--violet); text-underline-offset: 0.18em; }
-@media (prefers-reduced-motion: no-preference) { .placement-words button { transition: color 0.18s; } }
-.placement-done { position: sticky; bottom: 0; padding: 14px 0; background: linear-gradient(transparent, var(--paper) 26%); }
-@media (max-width: 800px) { .placement-done { bottom: 66px; } }
+.placement > h1 { max-width: 13em; }
 
-.placement-bands { display: grid; gap: 10px; margin: 14px 0 10px; }
-.placement-bands > div { display: grid; grid-template-columns: 168px 1fr; gap: 4px 18px; align-items: baseline; }
-.placement-bands dt { font-size: 14px; }
-.placement-bands dd { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 20px; }
-.placement-bands button { padding: 3px 0; color: color-mix(in oklab, var(--ink) 52%, var(--paper)); }
-.placement-bands button.is-known { color: var(--ink); }
+/* Mỗi từ một bong bóng nước. Bấm vào là bong bóng bắt đèn vàng, bấm lần nữa thì nhả ra. */
+.placement-dive { max-width: 1240px; padding-top: 112px; }
+.placement-dive > h1 { max-width: none; font-size: clamp(36px, 4.6vw, 62px); text-align: center; }
+.placement-words { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 9px; margin: 26px 0 30px; }
+.placement-words li:nth-child(3n) { translate: 0 9px; }
+.placement-words li:nth-child(4n + 1) { translate: 0 -8px; }
+.placement-words button {
+  position: relative; display: grid; place-items: center; min-width: 98px; padding: 0 17px; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle at 30% 24%, rgb(255 255 255 / 0.75) 0 4%, rgb(255 255 255 / 0.12) 9%, transparent 26%), radial-gradient(circle, rgb(3 48 58 / 0.42) 52%, rgb(190 255 240 / 0.3) 71%);
+  box-shadow: inset 0 0 0 1.5px rgb(225 255 246 / 0.5); color: var(--foam); font-size: 20px; font-weight: 500; line-height: 1; white-space: nowrap;
+}
+.placement-words button:hover { background-color: rgb(190 255 240 / 0.16); box-shadow: inset 0 0 0 2.5px rgb(225 255 246 / 0.85); }
+.placement-words [aria-pressed='true'], .placement-words [aria-pressed='true']:hover {
+  background: radial-gradient(circle at 30% 24%, #fffbe9 0 4%, rgb(255 251 233 / 0.3) 9%, transparent 28%), var(--lamp); box-shadow: inset 0 -5px 12px rgb(201 133 18 / 0.55), 0 0 34px rgb(255 198 64 / 0.42); color: var(--on-lamp); font-weight: 600;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .placement-words li { animation: bob 5.2s ease-in-out infinite alternate; }
+  .placement-words li:nth-child(3n + 1) { animation-duration: 6.6s; animation-delay: -2.4s; }
+  .placement-words li:nth-child(5n + 2) { animation-duration: 4.4s; animation-delay: -3.7s; }
+  .placement-words [aria-pressed='true'] { animation: lit 0.42s cubic-bezier(0.3, 1.7, 0.5, 1); }
+  .placement-words [aria-pressed='true']::after { content: ''; position: absolute; inset: 0; border: 3px solid var(--lamp); border-radius: 50%; opacity: 0; animation: ring 0.5s ease-out; pointer-events: none; }
+  @keyframes bob { from { transform: translateY(-5px); } to { transform: translateY(6px); } }
+  @keyframes lit { from { scale: 0.82; } }
+  @keyframes ring { from { opacity: 0.9; } to { opacity: 0; scale: 1.45; } }
+}
+/* Cảnh biển đứng yên thì bong bóng cũng thôi bập bềnh. */
+:root[data-still] .placement-words li { animation: none; }
+.placement-done { position: sticky; bottom: 18px; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 14px 22px; width: fit-content; margin-inline: auto; padding: 12px 14px 12px 26px; border-radius: 26px; box-shadow: var(--shadow); font-size: 18px; }
+.placement-done b { font: 900 26px/1 var(--font-poster); }
+
+.placement-bands { display: grid; gap: 14px; margin: 18px 0 14px; }
+.placement-bands > div { display: grid; grid-template-columns: 172px minmax(0, 1fr); align-items: baseline; gap: 6px 14px; }
+.placement-bands dt { font-size: 15.5px; }
+.placement-bands dd { display: flex; flex-wrap: wrap; gap: 7px; }
+.placement-bands button { min-height: 38px; padding: 4px 13px 5px; border-radius: 12px; background: var(--tint); font-size: 18px; line-height: 1.3; }
+.placement-bands button:hover { box-shadow: inset 0 0 0 2px var(--ink-faded); }
+.placement-bands .is-known { background: var(--lamp); color: var(--on-lamp); }
 .placement-save { margin-top: 18px; }
-.placement-bands button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
-@media (max-width: 600px) { .placement-bands > div { grid-template-columns: 1fr; } }
+
+@media (max-width: 759px) {
+  .placement-dive { padding: 88px 10px 170px; }
+  .placement-words { gap: 0 6px; margin-top: 20px; }
+  .placement-words button { min-width: 82px; padding: 0 12px; font-size: 16.5px; }
+  .placement-done { bottom: calc(78px + env(safe-area-inset-bottom)); }
+  .placement-bands > div { grid-template-columns: minmax(0, 1fr); }
+}

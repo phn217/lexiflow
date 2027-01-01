@@ -29,6 +29,20 @@ export function buildQueue(words: readonly Word[], cards: ReadonlyMap<string, Me
   return [...due, ...fresh.slice(0, Math.max(0, newLimit))].map((w) => w.id);
 }
 
+/** Số từ tới lượt ôn trong từng ngày sắp tới; ô đầu là hôm nay, gộp cả từ đã quá hẹn. */
+export function dueByDay(words: readonly Word[], cards: ReadonlyMap<string, MemoryCard>, now: number, days = 7): number[] {
+  const today = dayKey(now);
+  const keys = Array.from({ length: days }, (_, i) => addDays(today, i));
+  const out = keys.map(() => 0);
+  for (const w of words) {
+    const card = cards.get(w.id);
+    if (w.known || !card?.lastReview) continue;
+    const at = card.due <= now ? 0 : keys.indexOf(dayKey(card.due));
+    if (at >= 0) out[at]!++;
+  }
+  return out;
+}
+
 export function reviewsByDay(reviews: readonly Pick<Review, 'at'>[]): Map<string, number> {
   const out = new Map<string, number>();
   for (const r of reviews) out.set(dayKey(r.at), (out.get(dayKey(r.at)) ?? 0) + 1);

@@ -92,7 +92,7 @@ function ImportPart({ onDone }: { onDone(): void }) {
               {empty > 0 && ` ${empty} từ chưa có nghĩa, Mực sẽ tra giúp.`}
             </p>
           )}
-          <button type="button" className="btn btn-ink" disabled={progress !== null} onClick={() => void start()}>
+          <button type="button" className="btn btn-main" disabled={progress !== null} onClick={() => void start()}>
             {progress ?? (loaded.kind === 'backup' ? 'Khôi phục' : `Nhập ${loaded.rows.length} từ`)}
           </button>
         </div>

@@ -41,7 +41,7 @@ Lúc cài, Chrome không hiện cảnh báo nào.
 | `scripting` | Đưa khung tra vào trang |
 | `contextMenus` | Dòng "Tra bằng Mực" khi bấm chuột phải |
 | `storage`, `unlimitedStorage` | Báo cho các thẻ đang mở biết kho từ vừa đổi; để Chrome không tự xoá kho từ khi máy đầy |
-| `alarms` | Nửa tiếng tính lại từ nào đang phai |
+| `alarms` | Nửa tiếng tính lại từ nào đang chìm |
 | Mọi trang web (**tuỳ chọn**) | Bấm đúp là tra được ngay và gạch chân từ đã lưu, khỏi bấm biểu tượng ở từng trang |
 
 Quyền trên mọi trang chỉ được xin khi bạn bấm nút, và thu hồi được trong Cài đặt. Kể cả khi có quyền đó:

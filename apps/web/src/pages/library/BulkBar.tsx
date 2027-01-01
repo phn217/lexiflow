@@ -28,7 +28,7 @@ export function BulkBar({ words, onDone }: { words: readonly WordView[]; onDone(
     finish(ask === 'topic' ? `Đã chuyển ${ids.length} từ sang ${topicLabel(value)}.` : `Đã thêm “${value}” cho ${ids.length} từ.`, undo);
   };
   return (
-    <div className="bulk" role="region" aria-label="Việc với các từ đã chọn">
+    <div className="bulk panel" role="region" aria-label="Việc với các từ đã chọn">
       <strong>{words.length} từ đã chọn</strong>
       {ask ? (
         <form className="row" onSubmit={(e) => void apply(e)}>
@@ -43,7 +43,7 @@ export function BulkBar({ words, onDone }: { words: readonly WordView[]; onDone(
           ) : (
             <input name="value" className="input" autoFocus required aria-label={ask === 'tags' ? 'Tên thẻ' : 'Tên bộ từ'} placeholder={ask === 'tags' ? 'Tên thẻ' : 'Tên bộ từ'} />
           )}
-          <button type="submit" className="btn btn-small btn-ink">
+          <button type="submit" className="btn btn-small btn-main">
             Áp dụng
           </button>
           <button type="button" className="btn btn-small" onClick={() => setAsk(null)}>
@@ -52,7 +52,7 @@ export function BulkBar({ words, onDone }: { words: readonly WordView[]; onDone(
         </form>
       ) : (
         <div className="row">
-          <button type="button" className="btn btn-small btn-ink" onClick={() => navigate('/on', { tu: ids.slice(0, 100).join('|') })}>
+          <button type="button" className="btn btn-small btn-main" onClick={() => navigate('/on', { tu: ids.slice(0, 100).join('|') })}>
             Ôn {ids.length > 100 ? '100 từ đầu' : 'các từ này'}
           </button>
           <button type="button" className="btn btn-small" onClick={() => setAsk('collections')}>

@@ -1,42 +1,94 @@
 /*
- * Bản sắc: mực tím học trò trên giấy trắng, giấy thấm hồng, ánh đèn vàng.
- * "Gần mực" là giao diện tối, "gần đèn" là giao diện sáng.
- * Đổi giao diện bằng cách đặt color-scheme ở phần tử gốc; mỗi màu tự chọn bản sáng hoặc tối.
+ * Bản sắc: cả app là một vùng biển. Nước xanh cổ vịt, thuyền đỏ gạch, đèn câu vàng, khung màu vỏ sò. Không có tím.
+ * Khung sáng ban ngày, tối ban đêm: đổi bằng cách đặt data-panel ở phần tử gốc, mỗi màu tự chọn bản của mình.
  */
 :root,
 :host {
   color-scheme: light dark;
 
-  --paper: light-dark(#fcfbff, #180f2b);
-  --paper-sunk: light-dark(#f2eefa, #22163c);
-  --ink: light-dark(#25104f, #efeafe);
-  --ink-soft: light-dark(#5b4b84, #b9addc);
-  /* Mực đã phai: chỉ dùng cho chữ lớn và nét vẽ, vì tương phản thấp có chủ ý. */
-  --ink-faded: light-dark(#a195c4, #6d5f96);
-  --line: light-dark(#ddd5ee, #3a2b5c);
-  --violet: light-dark(#4d21b3, #b49aff);
-  --violet-deep: light-dark(#381588, #cdbcff);
-  --on-violet: light-dark(#ffffff, #1b0c3f);
-  --blot: light-dark(#fbe6e9, #38203a);
-  --blot-deep: light-dark(#efb3bf, #7a3f5c);
-  --lamp: #ffc833;
-  --lamp-soft: light-dark(#ffefbf, #4b3a14);
-  --alert: light-dark(#ad1f47, #ff9db2);
+  --coral: #f0492e;
+  --coral-dark: #c03018;
+  --lamp: #ffc640;
+  --lamp-dark: #c98512;
+  --on-lamp: #07303a;
+  --foam: #f2fffa;
+  --foam-soft: #d2f0e8;
+  --deep: #063a45;
+  --right: #bfe8cf;
+  --wrong: #ffcdbd;
+  /* Lát nước ở đầu khung tra, hộp thoại và chi tiết từ. */
+  --slice: linear-gradient(#17909a, #0a6169);
 
-  --font-ui: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+  /* Nét gạch chân theo trạng thái nhớ. */
+  --mark-new: light-dark(#14908a, #6fd6c4);
+  --mark-learning: light-dark(#b97a0c, #ffc640);
+  --mark-fading: light-dark(#f0492e, #ff7f62);
+  --mark-mastered: light-dark(#7d9f9c, #6f9a98);
+
+  /* Phudu chỉ có chữ hoa, dùng cho tiêu đề và con số. Dấu nào nó vẽ xấu thì Signika thế vào, xem fonts.css. */
+  --font-poster: 'Phudu Variable', 'Signika Variable', 'Arial Narrow', sans-serif;
+  --font-ui: 'Signika Variable', 'Segoe UI', system-ui, sans-serif;
   /* Literata sinh ra để đọc sách điện tử: dùng cho mọi chữ tiếng Anh người học đọc. */
   --font-read: 'Literata Variable', Georgia, 'Times New Roman', serif;
-  /* Hai phông trên thiếu ký hiệu phiên âm, nên phiên âm dùng phông có đủ bảng IPA. */
+  /* Ba phông trên thiếu ký hiệu phiên âm, nên phiên âm dùng phông có đủ bảng IPA. */
   --font-ipa: 'Segoe UI', 'Noto Sans', 'Helvetica Neue', 'DejaVu Sans', sans-serif;
 
-  --radius: 8px;
-  --shadow: 0 1px 1px light-dark(#25104f14, #0006), 0 12px 32px -8px light-dark(#25104f40, #000c);
+  --radius: 14px;
+  --radius-panel: 28px;
+  --shadow: 0 2px 5px light-dark(#07303a1f, #0006), 0 20px 44px -14px light-dark(#07303a80, #000c);
 }
 
-/* Nét mực nói lên trạng thái nhớ, giống nhau ở mọi nơi: kho từ, bài đọc và trang web. */
+/* Màu chữ và nét bên trong một khung. */
+:root,
+:host,
+.panel,
+dialog {
+  --panel: light-dark(#fffdf6, #0a2f39);
+  --ink: light-dark(#07303a, #eefaf4);
+  --ink-soft: light-dark(#2e5a62, #a9cbc6);
+  /* Chỉ cho viền ô nhập, nét vẽ và chữ rất lớn, vì tương phản thấp có chủ ý. */
+  --ink-faded: light-dark(#6f9290, #5f8c8c);
+  --tint: light-dark(#e9f3ea, #113f4a);
+  --line: light-dark(#d5e2d8, #1f4c57);
+  --btn: var(--tint);
+  --btn-edge: 0 -4px 0 rgb(3 48 58 / 0.18);
+  /* San hô đậm cỡ chữ: đường dẫn, chỗ đang mở. */
+  --accent: light-dark(#b92c14, #ff9b82);
+  --alert: light-dark(#b92c14, #ff9b82);
+}
+
+/* Chữ nằm thẳng trên nước. Giờ nào nước cũng đủ sẫm để chữ sáng đọc được. */
+.on-water {
+  --panel: #0a4651;
+  --ink: var(--foam);
+  --ink-soft: var(--foam-soft);
+  --ink-faded: #8fc4bd;
+  --tint: rgb(3 48 58 / 0.62);
+  --line: rgb(210 240 232 / 0.32);
+  /* Nước sâu gần như cùng màu với nút, phải có viền thì mới ra hình cái nút. */
+  --btn: rgb(3 48 58 / 0.55);
+  --btn-edge: 0 0 0 2px rgb(210 240 232 / 0.42);
+  --accent: var(--lamp);
+  --alert: #ffb8a4;
+  --mark-new: #8fe6d6;
+  --mark-learning: #ffc640;
+  --mark-fading: #ff8a6e;
+  --mark-mastered: #a5cdc7;
+}
+
+/* Nét gạch nói lên trạng thái nhớ, cùng hình với nét gạch trên trang web (packages/popup/src/highlight.css). */
 .stroke { text-decoration-line: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; text-decoration-skip-ink: none; }
-.stroke-new { text-decoration-style: dotted; text-decoration-color: var(--violet); }
-.stroke-learning { text-decoration-style: dashed; text-decoration-color: var(--violet); }
-.stroke-fading { text-decoration-style: wavy; text-decoration-color: light-dark(#d98a00, #ffc833); }
-.stroke-mastered { text-decoration-style: solid; text-decoration-color: var(--ink-faded); }
+.stroke-new { text-decoration-style: dotted; text-decoration-color: var(--mark-new); }
+.stroke-learning { text-decoration-style: dashed; text-decoration-color: var(--mark-learning); }
+.stroke-fading { text-decoration-style: wavy; text-decoration-color: var(--mark-fading); }
+.stroke-mastered { text-decoration-style: solid; text-decoration-color: var(--mark-mastered); }
 .stroke-known { text-decoration-line: none; }
+
+/*
+ * Phải khai color-scheme trong CSS chứ không đặt thẳng vào style: bản dựng cho trình duyệt đời cũ thay light-dark()
+ * bằng hai biến, và chỉ gán hai biến đó ở quy tắc nào có color-scheme.
+ */
+:root[data-panel='light'],
+:host([data-panel='light']) { color-scheme: light; }
+:root[data-panel='dark'],
+:host([data-panel='dark']) { color-scheme: dark; }

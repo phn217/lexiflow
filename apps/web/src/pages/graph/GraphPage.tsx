@@ -1,14 +1,18 @@
-import { buildGraph, EDGE_LABEL, type EdgeKind, type GraphEdge, normalizeTerm } from '@lexiflow/core';
+import { buildGraph, EDGE_LABEL, type EdgeKind } from '@lexiflow/core';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useData, type WordView } from '../../app/data.tsx';
-import { Link, wordPath } from '../../app/router.tsx';
+import { Link } from '../../app/router.tsx';
 import { db } from '../../app/services.ts';
+import { useSeaSize, useShot } from '../../sea/index.ts';
+import { clamp, randomFrom } from '../../sea/waves.ts';
 import { CompareDialog } from '../../ui/CompareDialog.tsx';
+import { Dialog } from '../../ui/Dialog.tsx';
 import { Icon } from '../../ui/Icon.tsx';
-import { inkLevel, posLabel, SpeakButton, StatusMark } from '../../ui/words.tsx';
+import { squidOf } from '../../ui/Squid.tsx';
 import './graph.css';
-import { EDGE_STYLE, WordMap } from './WordMap.ts';
+import { CORDS, type MapWord, NetMap } from './NetMap.ts';
+import { Finder, MixedPairs, Neighbours } from './NetSide.tsx';
 
 const KINDS: readonly EdgeKind[] = ['confused', 'family', 'synonym', 'source', 'topic'];
 const MAX_WORDS = 400;
@@ -16,14 +20,23 @@ const MAX_WORDS = 400;
 const filterOf = (kind: EdgeKind): EdgeKind => (kind === 'contains' ? 'family' : kind);
 const FILTER_LABEL: Partial<Record<EdgeKind, string>> = { family: 'Cùng họ, cùng cụm' };
 
+/** Từ chưa ôn thì chưa có độ sâu, nên thả lửng ở khoảng giữa. */
+function mapWord(word: WordView): MapWord {
+  const { skin, seed } = squidOf(word);
+  return { id: word.id, term: word.term, skin, seed, depth: word.card ? clamp((1 - word.strength) / 0.55, 0, 1) : 0.25 + randomFrom(seed)() * 0.4 };
+}
+
 export default function GraphPage() {
-  const { words, byId, device } = useData();
+  useShot('net');
+  const { words, byId } = useData();
+  const { w, h, phone } = useSeaSize();
   const reviews = useLiveQuery(() => db.reviews.filter((r) => !r.deleted).toArray());
-  const contexts = useMemo(() => words.flatMap((w) => w.contexts), [words]);
+  const contexts = useMemo(() => words.flatMap((word) => word.contexts), [words]);
   const edges = useMemo(() => (reviews ? buildGraph(words, contexts, reviews) : null), [words, contexts, reviews]);
   const [hidden, setHidden] = useState<ReadonlySet<EdgeKind>>(new Set());
   const [selected, setSelected] = useState<string | null>(null);
-  const [comparing, setComparing] = useState<WordView | null>(null);
+  const [comparing, setComparing] = useState<[WordView, WordView] | null>(null);
+  const [asTable, setAsTable] = useState(false);
 
   const visible = useMemo(() => {
     const kept = (edges ?? []).filter((e) => !hidden.has(filterOf(e.kind)));
@@ -34,186 +47,130 @@ export default function GraphPage() {
   }, [edges, hidden]);
 
   const canvas = useRef<HTMLCanvasElement>(null);
-  const map = useRef<WordMap | null>(null);
-  useEffect(() => {
+  const head = useRef<HTMLElement>(null);
+  const dock = useRef<HTMLDivElement>(null);
+  const map = useRef<NetMap | null>(null);
+  /** Tìm bằng ô chữ thì đưa từ vào giữa, còn bấm thẳng vào con mực thì lưới đứng yên. */
+  const bringToCenter = useRef(false);
+  const ready = edges !== null && edges.length > 0;
+  useLayoutEffect(() => {
     if (!canvas.current) return;
-    map.current = new WordMap(canvas.current, setSelected);
-    const recolor = () => map.current?.recolor();
-    const scheme = matchMedia('(prefers-color-scheme: dark)');
-    scheme.addEventListener('change', recolor);
-    return () => (scheme.removeEventListener('change', recolor), map.current?.destroy());
-  }, [edges !== null && edges.length > 0]);
-  // Chỉ xếp lại bản đồ khi tập từ hoặc quan hệ đổi, không phải mỗi phút khi mực phai thêm một chút.
+    map.current = new NetMap(canvas.current, setSelected);
+    return () => map.current?.destroy();
+  }, [ready]);
+  useLayoutEffect(() => {
+    if (!ready) return;
+    const side = dock.current!.getBoundingClientRect();
+    map.current!.setRoom({ top: head.current!.getBoundingClientRect().bottom + 8, right: phone ? 12 : w - side.left + 12, bottom: phone ? h - side.top + 10 : 34, left: phone ? 12 : 34 });
+  }, [ready, w, h, phone, selected]);
+  // Chỉ xếp lại lưới khi tập từ hoặc quan hệ đổi, không phải mỗi phút khi các từ chìm thêm một chút.
   const shape = useMemo(() => `${[...visible.ids].join()}|${visible.edges.length}`, [visible]);
+  useLayoutEffect(() => {
+    map.current?.setData([...visible.ids].flatMap((id) => (byId.has(id) ? [mapWord(byId.get(id)!)] : [])), visible.edges);
+  }, [ready, shape]);
   useEffect(() => {
-    map.current?.setData([...visible.ids].flatMap((id) => (byId.has(id) ? [{ id, term: byId.get(id)!.term, ink: inkLevel(byId.get(id)!.strength) }] : [])), visible.edges);
-  }, [shape]);
-  useEffect(() => map.current?.recolor(), [device.theme]);
-  useEffect(() => map.current?.select(selected), [selected, shape]);
+    map.current?.select(selected, bringToCenter.current);
+    bringToCenter.current = false;
+  }, [selected, shape]);
 
   if (!edges) return null;
-  if (!edges.length) {
+  if (!ready) {
     return (
       <div className="page stack">
         <h1>Bản đồ từ</h1>
-        <p className="lede">Bản đồ hiện ra khi bạn có vài từ dính dáng tới nhau: cùng họ, dễ nhầm, cùng một bài đọc.</p>
+        <p className="lede">Lưới sẽ giăng ra khi bạn có vài từ dính dáng tới nhau: cùng họ, dễ nhầm, hoặc cùng một bài đọc.</p>
         <p>
-          <Link to="/doc" className="btn btn-ink">
+          <Link to="/doc" className="btn btn-main">
             Mở một bài để nhặt từ
           </Link>
         </p>
       </div>
     );
   }
-  const pick = (id: string) => (setSelected(id), map.current?.select(id, true));
+  const pick = (id: string) => {
+    bringToCenter.current = true;
+    if (id === selected) map.current?.select(id, true);
+    setSelected(id);
+  };
   const toggle = (kind: EdgeKind) => setHidden((old) => (old.has(kind) ? new Set([...old].filter((k) => k !== kind)) : new Set(old).add(kind)));
   const word = selected ? byId.get(selected) : undefined;
-  const loose = words.filter((w) => w.kind !== 'sentence').length - visible.linked;
+  const loose = words.filter((v) => v.kind !== 'sentence').length - new Set(edges.flatMap((e) => [e.a, e.b])).size;
 
   return (
-    <div className="page graph">
-      <header className="graph-head">
+    <div className="net">
+      <canvas ref={canvas} className="net-canvas" role="img" aria-label={`Lưới ${visible.ids.size} từ và ${visible.edges.length} liên hệ. Dùng ô tìm và danh sách bên cạnh để xem bằng bàn phím.`} />
+      <header ref={head} className="net-head">
         <h1>Bản đồ từ</h1>
-        <div className="graph-filters" role="group" aria-label="Loại liên hệ đang hiện">
+        <div className="net-cords" role="group" aria-label="Loại liên hệ đang hiện">
           {KINDS.map((kind) => {
             const count = edges.filter((e) => filterOf(e.kind) === kind).length;
-            const { color, width, dash } = EDGE_STYLE[kind];
+            const { color, width, dash } = CORDS[kind];
             if (!count) return null;
             return (
               <button key={kind} type="button" aria-pressed={!hidden.has(kind)} onClick={() => toggle(kind)}>
-                <svg width="26" height="10" aria-hidden="true">
-                  <line x1="1" x2="25" y1="5" y2="5" style={{ stroke: `var(${color})` }} strokeWidth={Math.max(1.2, width)} strokeDasharray={dash.join(' ')} />
+                <svg width="30" height="14" aria-hidden="true">
+                  <path d="M2 4q13 9 26 0" fill="none" stroke={color} strokeWidth={Math.max(1.6, width)} strokeDasharray={dash.join(' ')} strokeLinecap="round" />
                 </svg>
-                {FILTER_LABEL[kind] ?? EDGE_LABEL[kind]} <span className="num soft">{count}</span>
+                {FILTER_LABEL[kind] ?? EDGE_LABEL[kind]} <b className="num">{count}</b>
               </button>
             );
           })}
         </div>
       </header>
-      <div className="graph-main">
-        <div className="graph-canvas">
-          <canvas ref={canvas} role="img" aria-label={`Bản đồ ${visible.ids.size} từ và ${visible.edges.length} liên hệ. Dùng ô tìm và danh sách bên cạnh để xem bằng bàn phím.`} />
-          <div className="graph-zoom">
-            <button type="button" className="icon-btn" aria-label="Phóng to" onClick={() => map.current?.zoomBy(1.3)}>
-              <Icon name="plus" />
-            </button>
-            <button type="button" className="icon-btn" aria-label="Thu nhỏ" onClick={() => map.current?.zoomBy(1 / 1.3)}>
-              <Icon name="minus" />
-            </button>
-            <button type="button" className="btn btn-small" onClick={() => map.current?.fit()}>
-              Thấy hết
-            </button>
-          </div>
+      <div ref={dock} className="net-dock">
+        <div className="net-zoom" role="group" aria-label="Phóng to thu nhỏ">
+          <button type="button" className="icon-btn" aria-label="Phóng to" onClick={() => map.current?.zoomBy(1.4)}>
+            <Icon name="plus" />
+          </button>
+          <button type="button" className="icon-btn" aria-label="Thu nhỏ" onClick={() => map.current?.zoomBy(1 / 1.4)}>
+            <Icon name="minus" />
+          </button>
+          <button type="button" onClick={() => map.current?.fit()}>
+            Thấy hết
+          </button>
+          <button type="button" onClick={() => setAsTable(true)}>
+            Xem dạng bảng
+          </button>
         </div>
-        <aside className="graph-side" aria-label="Từ đang chọn">
+        <aside className="panel net-side" aria-label="Từ đang chọn">
           <Finder words={words} ids={visible.ids} onPick={pick} />
           {word ? (
-            <Neighbours word={word} edges={edges} byId={byId} onPick={pick} onCompare={setComparing} />
+            <Neighbours key={word.id} word={word} edges={edges} byId={byId} onPick={pick} onCompare={(other) => setComparing([word, other])} onClose={() => setSelected(null)} />
           ) : (
-            <p className="soft">Bấm một từ để xem nó dính tới những từ nào. Chữ càng nhạt là càng sắp quên.</p>
+            <div className="net-idle">
+              <p>Bấm một con mực để xem nó dính tới những từ nào. Con nào nằm càng sâu, càng bạc màu là từ càng sắp quên.</p>
+              <MixedPairs edges={edges} byId={byId} onCompare={(a, b) => setComparing([a, b])} />
+              <p className="origin">
+                {visible.linked > MAX_WORDS && `Đang hiện ${MAX_WORDS} từ nhiều liên hệ nhất. `}
+                {loose > 0 && `${loose} từ chưa dính với từ nào nên không có trong lưới.`}
+              </p>
+            </div>
           )}
-          <p className="origin">
-            {visible.linked > MAX_WORDS && `Đang hiện ${MAX_WORDS} từ nhiều liên hệ nhất. `}
-            {loose > 0 && `${loose} từ chưa dính với từ nào nên không có trên bản đồ.`}
-          </p>
         </aside>
       </div>
-      <details className="graph-table">
-        <summary>Xem dạng bảng</summary>
-        <table className="data-table">
-          <thead>
-            <tr>
-              <th>Từ</th>
-              <th>Liên hệ</th>
-              <th>Từ</th>
-            </tr>
-          </thead>
-          <tbody>
-            {visible.edges.filter((e) => e.kind !== 'topic').slice(0, 300).map((e) => (
-              <tr key={`${e.a} ${e.b}`}>
-                <td className="en">{byId.get(e.a)?.term}</td>
-                <td>{EDGE_LABEL[e.kind]}</td>
-                <td className="en">{byId.get(e.b)?.term}</td>
+      {comparing && <CompareDialog a={comparing[0]} b={comparing[1]} onClose={() => setComparing(null)} />}
+      {asTable && (
+        <Dialog title="Từ nào dính với từ nào" onClose={() => setAsTable(false)}>
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>Từ</th>
+                <th>Liên hệ</th>
+                <th>Từ</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
-      </details>
-      {word && comparing && <CompareDialog a={word} b={comparing} onClose={() => setComparing(null)} />}
-    </div>
-  );
-}
-
-function Finder({ words, ids, onPick }: { words: readonly WordView[]; ids: ReadonlySet<string>; onPick(id: string): void }) {
-  const [text, setText] = useState('');
-  const key = normalizeTerm(text);
-  const found = key ? words.filter((w) => ids.has(w.id) && w.term.toLowerCase().includes(key)).sort((a, b) => a.term.length - b.term.length).slice(0, 6) : [];
-  return (
-    <form
-      className="graph-find"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (found[0]) (onPick(found[0].id), setText(''));
-      }}
-    >
-      <input className="input" type="search" value={text} placeholder="Tìm trên bản đồ" aria-label="Tìm từ trên bản đồ" onChange={(e) => setText(e.target.value)} />
-      {key && (
-        <ul>
-          {found.map((w) => (
-            <li key={w.id}>
-              <button type="button" className="en" lang="en" onClick={() => (onPick(w.id), setText(''))}>
-                {w.term}
-              </button>
-            </li>
-          ))}
-          {!found.length && <li className="soft">Không có từ này trên bản đồ</li>}
-        </ul>
+            </thead>
+            <tbody>
+              {visible.edges.filter((e) => e.kind !== 'topic').slice(0, 300).map((e) => (
+                <tr key={`${e.a} ${e.b}`}>
+                  <td className="en">{byId.get(e.a)?.term}</td>
+                  <td>{EDGE_LABEL[e.kind]}</td>
+                  <td className="en">{byId.get(e.b)?.term}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Dialog>
       )}
-    </form>
-  );
-}
-
-const ORDER: readonly EdgeKind[] = ['confused', 'family', 'contains', 'synonym', 'source', 'topic'];
-
-function Neighbours({ word, edges, byId, onPick, onCompare }: { word: WordView; edges: readonly GraphEdge[]; byId: ReadonlyMap<string, WordView>; onPick(id: string): void; onCompare(w: WordView): void }) {
-  const near = edges.filter((e) => e.a === word.id || e.b === word.id).map((e) => ({ kind: e.kind, other: byId.get(e.a === word.id ? e.b : e.a) }));
-  return (
-    <div className="graph-word">
-      <h2 className="en" lang="en">
-        {word.term} <SpeakButton text={word.term} />
-      </h2>
-      <p>
-        {word.meaning || 'Chưa ghi nghĩa'} <span className="soft">{posLabel(word)}</span>
-      </p>
-      <p>
-        <StatusMark status={word.status} /> <Link to={wordPath(word.id)}>Mở trong kho</Link>
-      </p>
-      <dl>
-        {ORDER.map((kind) => {
-          const list = near.flatMap((n) => (n.kind === kind && n.other ? [n.other] : []));
-          return (
-            list.length > 0 && (
-              <div key={kind}>
-                <dt>{EDGE_LABEL[kind]}</dt>
-                <dd>
-                  {list.map((w) => (
-                    <span key={w.id}>
-                      <button type="button" className="link en" lang="en" onClick={() => onPick(w.id)}>
-                        {w.term}
-                      </button>
-                      {kind === 'confused' && (
-                        <button type="button" className="btn btn-small" onClick={() => onCompare(w)}>
-                          So sánh
-                        </button>
-                      )}
-                    </span>
-                  ))}
-                </dd>
-              </div>
-            )
-          );
-        })}
-      </dl>
     </div>
   );
 }

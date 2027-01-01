@@ -1,12 +1,13 @@
 import { BRAND } from '@lexiflow/core';
 import { lazy, type ReactNode, Suspense, useEffect } from 'react';
 import { DataProvider, useData } from './app/data.tsx';
+import { applySea } from './app/hour.ts';
 import { Link, useRoute } from './app/router.tsx';
 import { Shell } from './app/Shell.tsx';
-import { applyTheme } from './app/theme.ts';
 import { LibraryPage } from './pages/library/LibraryPage.tsx';
 import { ReviewPage } from './pages/review/ReviewPage.tsx';
 import { TodayPage } from './pages/today/TodayPage.tsx';
+import { sea } from './sea/index.ts';
 import { Guard } from './ui/Guard.tsx';
 
 const GraphPage = lazy(() => import('./pages/graph/GraphPage.tsx'));
@@ -20,7 +21,7 @@ const TutorPage = lazy(() => import('./pages/tutor/TutorPage.tsx'));
 export function App() {
   return (
     <DataProvider>
-      <Theme />
+      <SeaSettings />
       <Shell>
         <Suspense fallback={<Waiting />}>
           <Pages />
@@ -61,7 +62,8 @@ function Pages() {
     document.title = `${title} | ${BRAND.name}`;
   }, [title]);
   const { ready } = useData();
-  return ready ? <Guard key={parts.join('/')}>{page}</Guard> : <Waiting />;
+  // Trong kho thì đổi từ chỉ đổi khung chi tiết, danh sách đứng yên.
+  return ready ? <Guard key={section === 'kho' ? section : parts.join('/')}>{page}</Guard> : <Waiting />;
 }
 
 export function Waiting() {
@@ -87,10 +89,19 @@ function NotFound() {
   );
 }
 
-function Theme() {
-  const { ready, device } = useData();
+/** Đưa cài đặt của máy và số từ trong kho xuống cảnh biển. */
+function SeaSettings() {
+  const { ready, now, words, device } = useData();
+  const { hour, motion } = device;
+  // Theo giờ thật thì trời đổi theo từng phút, còn chọn giờ cố định thì thôi.
+  const minute = hour === null ? now : 0;
   useEffect(() => {
-    if (ready) applyTheme(device.theme);
-  }, [ready, device.theme]);
+    if (ready) applySea({ hour, motion });
+  }, [ready, hour, motion, minute]);
+  useEffect(() => {
+    if (!ready) return;
+    sea.boat.name = `${BRAND.name.toUpperCase()} ${String(words.length).padStart(4, '0')}`;
+    sea.wake();
+  }, [ready, words.length]);
   return null;
 }

@@ -18,10 +18,10 @@ export class Extension {
     this.worker = worker;
   }
 
-  static async launch(profile: string, options: BrowserContextOptions = {}): Promise<Extension> {
+  static async launch(profile: string, { args = [], ...options }: BrowserContextOptions & { args?: string[] } = {}): Promise<Extension> {
     const context = await chromium.launchPersistentContext(profile, {
-      channel: 'chromium', viewport: { width: 1100, height: 800 }, locale: 'vi-VN',
-      args: [`--disable-extensions-except=${EXTENSION}`, `--load-extension=${EXTENSION}`],
+      channel: 'chromium', viewport: { width: 1100, height: 800 }, locale: 'vi-VN', reducedMotion: 'reduce',
+      args: [`--disable-extensions-except=${EXTENSION}`, `--load-extension=${EXTENSION}`, ...args],
       ...options,
     });
     context.setDefaultTimeout(PATIENCE);
@@ -119,11 +119,11 @@ export async function save(page: Page, word: string): Promise<void> {
   await expect(card(page)).toHaveCount(0);
 }
 
-/** Lật thẻ và chấm "Nhớ" cho tới hết lượt. */
+/** Xua mực, chấm "Nhớ" cho tới hết lượt. */
 export async function reviewAll(app: Page): Promise<void> {
   await app.getByLabel('Dạng bài').selectOption('flashcard');
   for (let i = 0; i < 10 && !(await app.locator('.summary').isVisible()); i++) {
-    await app.getByRole('button', { name: 'Xem nghĩa' }).click();
+    await app.getByRole('button', { name: 'Xua mực đi' }).click();
     await app.locator('.grade-3').click();
     await app.waitForTimeout(900);
   }

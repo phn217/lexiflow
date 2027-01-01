@@ -4,13 +4,15 @@
 
 Gần mực thì nhớ. Mực là tiện ích Chrome kèm ứng dụng web để học từ vựng tiếng Anh từ chính những trang bạn đang đọc.
 
-Bấm đúp vào một từ, Mực cho nghĩa hợp với câu đó. Lưu lại thì từ đi kèm nguyên câu, tên trang và địa chỉ. Khi từ sắp bị quên, mực của nó phai dần: nét gạch chân trên trang web đổi dạng, rê chuột vào là được hỏi lại ngay tại chỗ.
+Bấm đúp vào một từ, Mực cho nghĩa hợp với câu đó. Lưu lại thì từ đi kèm nguyên câu, tên trang và địa chỉ. Từ nào sắp quên thì nét gạch chân của nó trên trang web đổi dạng, rê chuột vào là được hỏi lại ngay tại chỗ.
+
+Trong ứng dụng, mỗi từ là một con mực. Quên dần thì nó bạc màu và chìm xuống, ôn xong thì được kéo lên. Trời để sẵn lúc hoàng hôn, kéo mặt trời thì sang sáng sớm, trưa hay đêm, hoặc cho chạy theo giờ thật.
 
 Cài xong là dùng được ngay: từ điển, lịch ôn và kho từ đều nằm trên máy bạn. Đồng bộ giữa các máy và AI là phần thêm, bật khi nào muốn.
 
 Tên mã của dự án là LexiFlow. [English summary](#in-english) ở cuối trang.
 
-![Bấm đúp vào "wiped" trong câu "the heat had wiped most of it out", Mực nhận ra cụm "wipe out" và hiện nghĩa](docs/images/lookup.png)
+![Bấm đúp vào "wiped" trong câu "the heat had wiped most of it out", Mực nhận ra cụm "wipe out" và hiện nghĩa](docs/images/lookup.jpg)
 
 ## Làm được gì
 
@@ -18,31 +20,31 @@ Tên mã của dự án là LexiFlow. [English summary](#in-english) ở cuối 
 
 Tra từ, cụm động từ và thành ngữ, kể cả khi cụm bị tách đôi như trong ảnh. Từ điển 85.000 từ và 14.900 cụm nằm sẵn trong máy. Chrome tự dịch cả câu ngay trên máy bạn, và Mực dựa vào bản dịch đó để chọn nghĩa hợp câu. Từ đã lưu được gạch chân ở mọi trang sau này, mỗi nét cho biết bạn còn nhớ nó tới đâu.
 
-![Rê chuột vào "give up" đang phai, Mực hỏi lại nghĩa trước khi cho xem](docs/images/review-on-page.png)
+![Rê chuột vào "give up" đang chìm, Mực hỏi lại nghĩa trước khi cho xem](docs/images/review-on-page.jpg)
 
 ### Ôn đúng lúc sắp quên
 
-Lịch ôn tính bằng FSRS. Có bốn dạng bài: lật thẻ, chọn nghĩa, điền vào chính câu bạn đã gặp, gõ lại từ. Màn Hôm nay xếp chữ theo độ phai, từ nào mờ nhất thì cần ôn trước.
+Lịch ôn tính bằng FSRS. Có bốn dạng bài: lật thẻ, chọn nghĩa, điền vào chính câu bạn đã gặp, gõ lại từ. Màn Hôm nay thả các từ xuống biển theo độ nhớ, con nào nằm sâu nhất thì cần kéo lên trước.
 
-![Màn Hôm nay: 23 từ đang phai mực, từ mờ nhất đứng đầu](docs/images/today.png)
+![Màn Hôm nay: thuyền câu lúc hoàng hôn, bên dưới là 25 từ đang chìm ở các độ sâu khác nhau](docs/images/today.jpg)
 
 ### Gỡ bài trước khi đọc
 
 Dán bài, mở PDF hay phụ đề, hoặc bấm một nút trên trang đang xem. Mực cho biết bạn đã biết bao nhiêu phần trăm số chữ và cần học trước mấy từ thì đọc trôi.
 
-![Bài đọc với danh sách từ nên học trước ở bên phải](docs/images/coverage.png)
+![Bài đọc, bên phải là mực nước cho biết bài vừa sức tới đâu và các từ nên học trước](docs/images/coverage.jpg)
 
 ### Kho từ
 
 Tìm không cần gõ dấu, lọc theo chủ đề, cấp độ, từ loại, nguồn, ngày và độ nhớ. Sửa nghĩa, thẻ, bộ từ, sửa nhiều từ một lúc. Nhập CSV, xuất CSV, Anki hoặc bản sao lưu đầy đủ.
 
-![Kho từ, bên phải là từ "adapt" với đường phai mực](docs/images/library.png)
+![Kho từ, bên phải là từ "adapt" với biểu đồ độ nhớ qua từng lần ôn](docs/images/library.jpg)
 
 ### Bản đồ từ
 
 Nối các từ cùng họ, cùng bài đọc, cùng chủ đề, và những cặp bạn từng chọn nhầm.
 
-![Bản đồ từ ở giao diện tối, "adapt" nối đỏ với "adopt" vì dễ nhầm](docs/images/map.png)
+![Bản đồ từ lúc trời tối là một tấm lưới, "adapt" buộc dây đỏ với "adopt" vì dễ nhầm](docs/images/map.jpg)
 
 ### Khi bật AI
 
@@ -52,7 +54,7 @@ Giải thích từ đúng trong câu đang đọc, phân tích cấu trúc câu,
 
 Bản web cài được lên màn hình chính và nhận chữ chia sẻ từ ứng dụng khác. Tải từ điển về một lần trong Cài đặt là tra được cả khi mất mạng.
 
-<img src="docs/images/phone-today.png" width="260" alt="Màn Hôm nay trên điện thoại"> <img src="docs/images/phone-review.png" width="260" alt="Ôn bằng thẻ trên điện thoại">
+<img src="docs/images/phone-today.jpg" width="260" alt="Màn Hôm nay trên điện thoại"> <img src="docs/images/phone-review.jpg" width="260" alt="Ôn từ trên điện thoại">
 
 ## Cài tiện ích
 
@@ -153,7 +155,7 @@ packages/
   dictionary/  từ điển Anh–Việt offline và công cụ dựng nó
   store/       kho dữ liệu IndexedDB, đồng bộ, sao lưu
   popup/       khung tra từ và nét gạch chân, dùng chung cho mọi nơi
-  design/      màu, chữ, logo
+  design/      màu, chữ, logo, con mực
 e2e/           kiểm thử đầu cuối và công cụ chụp ảnh
 docs/          tài liệu
 ```
@@ -172,7 +174,7 @@ Mã nguồn theo giấy phép [MIT](LICENSE). Dữ liệu từ điển dựng t�
 
 ## In English
 
-Mực ("ink", codename LexiFlow) is a Chrome extension and web app that helps Vietnamese speakers learn English vocabulary from the pages they already read. Double-click a word to get the meaning that fits the sentence, save it with its context, and watch saved words fade on every page as you start to forget them. Reviews are scheduled with FSRS and can happen right on the page.
+Mực ("ink", codename LexiFlow) is a Chrome extension and web app that helps Vietnamese speakers learn English vocabulary from the pages they already read. Double-click a word to get the meaning that fits the sentence, save it with its context, and see on every page which saved words you are starting to forget. In the app each word is a squid: it pales and sinks as you forget it, and a review pulls it back up. Reviews are scheduled with FSRS and can happen right on the page.
 
 It is local-first: an 85,000-word dictionary, sentence translation and the review schedule all run on your device. Sync (anonymous, no email) and AI features are optional and run on one Cloudflare Worker that you host, on the free plan if you like. AI keys stay on the server.
 

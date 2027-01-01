@@ -17,16 +17,26 @@ export function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Props = 
 const ICONS = {
   speak: 'M4 9.5v5h3.2L12 18.5v-13L7.2 9.5H4Zm11.2-1.2a5 5 0 0 1 0 7.4M17.6 5.8a8.6 8.6 0 0 1 0 12.4',
   close: 'M6 6l12 12M18 6 6 18',
-  ink: 'M12 2.500c2.600 3.400 6.500 7.200 6.500 11.300a6.500 6.500 0 0 1-13 0c0-4.100 3.900-7.900 6.500-11.300Z',
 } as const;
 
-export function icon(name: keyof typeof ICONS): SVGSVGElement {
+export const icon = (name: keyof typeof ICONS): SVGSVGElement => drawing('0 0 24 24', ICONS[name]);
+
+/** Hai lớp sóng trôi ngang: bọt ở sau, màu khung ở trước. Dài gấp đôi khung để trôi mãi không thấy chỗ nối. */
+export function wave(): SVGSVGElement {
+  const crest = (y: number) => `M0 ${y}${Array.from({ length: 8 }, (_, i) => `c30 ${i % 2 ? 11 : -11} 60 ${i % 2 ? 11 : -11} 90 0`).join('')}V26H0Z`;
+  return drawing('0 0 720 26', crest(13), crest(16));
+}
+
+function drawing(viewBox: string, ...paths: string[]): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('viewBox', viewBox);
+  svg.setAttribute('preserveAspectRatio', viewBox === '0 0 24 24' ? 'xMidYMid' : 'none');
   svg.setAttribute('aria-hidden', 'true');
-  const path = document.createElementNS(ns, 'path');
-  path.setAttribute('d', ICONS[name]);
-  svg.append(path);
+  for (const d of paths) {
+    const path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', d);
+    svg.append(path);
+  }
   return svg;
 }

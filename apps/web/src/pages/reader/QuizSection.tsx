@@ -28,7 +28,7 @@ export function QuizSection({ doc, coverage }: { doc: ReadingDoc; coverage: Cove
       <h2>Hiểu tới đâu?</h2>
       {state.step !== 'done' && (
         <div className="row">
-          <button type="button" className="btn btn-ink" disabled={state.step === 'loading'} onClick={() => void run(hasAi ? 'ai' : 'local')}>
+          <button type="button" className="btn btn-main" disabled={state.step === 'loading'} onClick={() => void run(hasAi ? 'ai' : 'local')}>
             {state.step === 'loading' ? 'Đang soạn câu hỏi…' : hasAi ? 'Nhờ AI hỏi về bài này' : 'Làm 5 câu điền từ'}
           </button>
           {hasAi && (

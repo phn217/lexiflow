@@ -1,14 +1,16 @@
 import { analyzeText, COVERAGE_EASY, COVERAGE_HARD, type ReadingDoc } from '@lexiflow/core';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { type DragEvent, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { type CSSProperties, type DragEvent, useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { useData } from '../../app/data.tsx';
 import { addDoc } from '../../app/docs.ts';
 import { Link, navigate, useRoute } from '../../app/router.tsx';
 import { db } from '../../app/services.ts';
 import { toast } from '../../app/toast.tsx';
+import { useShot } from '../../sea/index.ts';
 import { Icon } from '../../ui/Icon.tsx';
 import { useAsync } from '../../ui/useAsync.ts';
-import { knownPercent, percent, whenText } from '../../ui/words.tsx';
+import { knownPercent, percent, sinceText } from '../../ui/words.tsx';
+import { Cover } from '../../ui/Cover.tsx';
 import { ACCEPTED, openFile } from './files.ts';
 import './reader.css';
 import { SAMPLE_TEXTS } from './samples.ts';
@@ -17,6 +19,7 @@ import { useCoverage, useKnownModel, useLemmas } from './useReading.ts';
 export default function ReaderHome() {
   const { query } = useRoute();
   const link = query.get('link') ?? '';
+  useShot('desk');
   const [text, setText] = useState('');
   const [progress, setProgress] = useState('');
   const coverage = useCoverage(useDeferredValue(text));
@@ -45,7 +48,7 @@ export default function ReaderHome() {
         </p>
       )}
       <form
-        className="paste"
+        className="panel paste"
         onSubmit={(e) => {
           e.preventDefault();
           if (text.trim()) void open();
@@ -53,7 +56,7 @@ export default function ReaderHome() {
       >
         <textarea className="input en" lang="en" value={text} rows={7} placeholder="Dán bài tiếng Anh vào đây" aria-label="Bài tiếng Anh" onChange={(e) => setText(e.target.value)} />
         <div className="row">
-          <button type="submit" className="btn btn-ink" disabled={!text.trim()}>
+          <button type="submit" className="btn btn-main" disabled={!text.trim()}>
             Mở bài này
           </button>
           <label className="btn">
@@ -97,9 +100,13 @@ function DocList() {
       <h2>Bài của bạn</h2>
       <ul className="docs">
         {docs.map((doc) => (
-          <li key={doc.id}>
-            <Link to={`/doc/${doc.id}`}>{doc.title}</Link>
-            <span className="soft">{[doc.kind === 'page' ? hostName(doc.source) : KIND[doc.kind], doc.progress >= 0.97 ? 'đọc xong' : doc.progress > 0.02 ? `đọc tới ${percent(doc.progress)}` : 'chưa đọc', whenText(doc.openedAt, now)].filter(Boolean).join(', ')}</span>
+          <li key={doc.id} className="panel doc-card">
+            <Cover title={doc.title} />
+            <Link to={`/doc/${doc.id}`} className="doc-title en">
+              {doc.title}
+            </Link>
+            <i className="doc-progress" style={{ '--r': doc.progress } as CSSProperties} />
+            <span className="soft">{[doc.kind === 'page' ? hostName(doc.source) : KIND[doc.kind], doc.progress >= 0.97 ? 'đọc xong' : doc.progress > 0.02 ? `đọc tới ${percent(doc.progress)}` : 'chưa đọc', sinceText(doc.openedAt, now)].filter(Boolean).join(', ')}</span>
             <button type="button" className="icon-btn" aria-label={`Xoá bài ${doc.title}`} title="Xoá bài" onClick={() => void remove(doc)}>
               <Icon name="trash" />
             </button>
@@ -127,8 +134,9 @@ function Samples() {
       <h2>Bài có sẵn</h2>
       <ul className="docs">
         {list.map((s) => (
-          <li key={s.id}>
-            <button type="button" className="link en" lang="en" disabled={opening} onClick={() => void open(s)}>
+          <li key={s.id} className="panel doc-card">
+            <Cover title={s.title} />
+            <button type="button" className="doc-title en" lang="en" disabled={opening} onClick={() => void open(s)}>
               {s.title}
             </button>
             <span className="soft">{s.coverage && `cỡ ${s.coverage.level}, bạn biết ${knownPercent(s.coverage.ratio)}, ${s.coverage.ratio >= COVERAGE_EASY ? 'vừa sức' : s.coverage.ratio >= COVERAGE_HARD ? 'hơi khó một chút' : 'nên học trước vài từ'}`}</span>
@@ -136,7 +144,7 @@ function Samples() {
         ))}
       </ul>
       {!preferences.placementAt && (
-        <p className="soft">
+        <p className="docs-note">
           Con số này đoán theo vốn từ mặc định 3.000. <Link to="/do-von-tu">Đo vốn từ trong 1 phút</Link> để sát với bạn hơn.
         </p>
       )}

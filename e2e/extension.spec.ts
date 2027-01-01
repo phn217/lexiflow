@@ -24,16 +24,17 @@ test('chọn từ, xem nghĩa, lưu, tìm lại trong kho, ôn, thấy tiến đ
 
   await app.goto(`${extension.origin}/index.html#/on`);
   await reviewAll(app);
-  await expect(app.getByRole('heading', { name: 'Đã tô lại 2 từ' })).toBeVisible();
+  await expect(app.getByRole('heading', { name: 'Kéo xong 2 từ' })).toBeVisible();
   await app.goto(`${extension.origin}/index.html#/`);
   await expect(app.locator('main')).toContainText(/Hôm nay đã ôn \d+ lượt/);
-  await expect(app.locator('main')).toContainText('Mực còn đậm');
+  await expect(app.locator('main')).toContainText('hết từ ôn');
   await extension.context.close();
 
   extension = await Extension.launch(profile);
   const again = await extension.app('/kho');
   await expect(again.locator('.word-row')).toHaveCount(2);
-  await expect(again.locator('.word-row', { hasText: 'resilient' })).toContainText('far more resilient than anyone expected');
+  await again.locator('.word-row a', { hasText: 'resilient' }).click();
+  await expect(again.getByRole('complementary', { name: 'Chi tiết từ' })).toContainText('far more resilient than anyone expected');
   await extension.context.close();
 });
 
@@ -56,7 +57,7 @@ test('bôi đen thì chỉ hiện nút nhỏ, bấm mới tra; nhận ra cụm �
   await expect(card(article)).toContainText('từ bỏ');
 });
 
-test('từ sắp quên: nét mực phai hiện trên trang, rê chuột vào là được hỏi lại và ôn ngay tại chỗ', async ({ extension, article }) => {
+test('từ sắp quên: nét gạch trên trang đổi dạng, rê chuột vào là được hỏi lại và ôn ngay tại chỗ', async ({ extension, article }) => {
   await save(article, 'resilient');
   // Ôn từ này ở "mười ngày trước", để hôm nay nó đã quá hạn.
   const app = await extension.context.newPage();
@@ -71,12 +72,12 @@ test('từ sắp quên: nét mực phai hiện trên trang, rê chuột vào là
   await article.mouse.click(20, 300);
   const word = await pointAt(article, 'resilient');
   await article.mouse.move(word.x, word.y);
-  await expect(card(article)).toContainText('mực đang phai');
+  await expect(card(article)).toContainText('nó đang chìm');
   await expect(card(article)).not.toContainText('kiên cường');
   await card(article).getByRole('button', { name: 'Xem nghĩa' }).click();
   await expect(card(article)).toContainText('kiên cường');
   await card(article).getByRole('button', { name: 'Nhớ đúng' }).click();
-  await expect(card(article)).toContainText('Đã tô lại mực');
+  await expect(card(article)).toContainText('Đã kéo từ này lên');
   await article.keyboard.press('Escape');
   await expect.poll(() => marks(article)).toEqual({ 'muc-mastered': 1 });
   await expect.poll(() => extension.worker.evaluate(() => chrome.action.getBadgeText({}))).toBe('');
@@ -112,5 +113,5 @@ test('trang có chính sách bảo mật chặt vẫn tra được và hiện đ
   const page = await extension.visit(`${site}/strict.html`);
   await save(page, 'fragile');
   await expect.poll(() => marks(page)).toEqual({ 'muc-new': 1 });
-  expect(await page.evaluate(() => document.fonts.check('16px "Bricolage Grotesque Variable"', 'ỳ') && document.fonts.check('16px "Literata Variable"'))).toBe(true);
+  expect(await page.evaluate(() => document.fonts.check('16px "Signika Variable"', 'ỳ') && document.fonts.check('16px "Literata Variable"'))).toBe(true);
 });

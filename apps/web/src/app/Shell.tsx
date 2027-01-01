@@ -1,13 +1,10 @@
 import { type FormEvent, type ReactNode, useEffect, useRef } from 'react';
-import { setDevice } from '@lexiflow/store';
 import { Icon, type IconName } from '../ui/Icon.tsx';
 import { Wordmark } from '../ui/Logo.tsx';
-import { useData } from './data.tsx';
+import { Clock, Sun } from './Clock.tsx';
 import { lookupFrom } from './popup.ts';
 import { Link, useRoute } from './router.tsx';
-import { db } from './services.ts';
 import { useSync } from './sync.ts';
-import { isDark } from './theme.ts';
 import { Toaster } from './toast.tsx';
 
 const TABS: readonly { to: string; key: string; label: string; icon: IconName }[] = [
@@ -22,41 +19,44 @@ export function Shell({ children }: { children: ReactNode }) {
   const { parts } = useRoute();
   const section = parts[0] ?? '';
   const main = useRef<HTMLElement>(null);
-  useEffect(() => void window.scrollTo(0, 0), [section]);
+  // Mở một từ thì kho từ đứng yên, mở một bài thì là sang trang mới.
+  const page = section === 'doc' ? parts.join('/') : section;
+  useEffect(() => void window.scrollTo(0, 0), [page]);
 
-  if (section === 'on') {
-    return (
-      <>
-        {children}
-        <Toaster />
-      </>
-    );
-  }
+  // Lúc ôn thì cất hết thanh điều hướng, trang ôn có thanh riêng.
+  const reviewing = section === 'on';
   return (
     <>
-      <a className="skip" href="#noi-dung" onClick={(e) => (e.preventDefault(), main.current?.focus())}>
-        Tới nội dung chính
-      </a>
-      <header className="top">
-        <Link to="/" className="brand" aria-label="Mực, về trang Hôm nay">
-          <Wordmark />
-        </Link>
-        <nav aria-label="Các mục chính">
-          {TABS.map((tab) => (
-            <Link key={tab.key} to={tab.to} aria-current={section === tab.key ? 'page' : undefined}>
-              <Icon name={tab.icon} />
-              <span>{tab.label}</span>
+      {!reviewing && (
+        <>
+          <a className="skip" href="#noi-dung" onClick={(e) => (e.preventDefault(), main.current?.focus())}>
+            Tới nội dung chính
+          </a>
+          <header className="top">
+            <div className="deck">
+              <Link to="/" className="brand" aria-label="Mực, về trang Hôm nay">
+                <Wordmark />
+              </Link>
+              <nav aria-label="Các mục chính">
+                {TABS.map((tab) => (
+                  <Link key={tab.key} to={tab.to} aria-current={section === tab.key ? 'page' : undefined}>
+                    <Icon name={tab.icon} />
+                    <span>{tab.label}</span>
+                  </Link>
+                ))}
+              </nav>
+            </div>
+            <QuickLookup />
+            <Clock />
+            <Link to="/cai-dat" className="gear" aria-label="Cài đặt" title="Cài đặt" aria-current={section === 'cai-dat' ? 'page' : undefined}>
+              <Icon name="gear" />
+              <SyncDot />
             </Link>
-          ))}
-        </nav>
-        <QuickLookup />
-        <ThemeButton />
-        <Link to="/cai-dat" className="icon-btn" aria-label="Cài đặt" title="Cài đặt" aria-current={section === 'cai-dat' ? 'page' : undefined}>
-          <Icon name="gear" />
-          <SyncDot />
-        </Link>
-      </header>
-      <main id="noi-dung" ref={main} tabIndex={-1}>
+          </header>
+        </>
+      )}
+      <Sun />
+      <main id="noi-dung" key={page} ref={main} className="on-water" tabIndex={-1}>
         {children}
       </main>
       <Toaster />
@@ -86,17 +86,6 @@ function QuickLookup() {
       <input ref={input} type="search" placeholder="Tra từ" aria-label="Tra một từ hoặc cụm từ tiếng Anh" enterKeyHint="search" autoComplete="off" autoCapitalize="none" spellCheck={false} />
       <kbd aria-hidden="true">/</kbd>
     </form>
-  );
-}
-
-function ThemeButton() {
-  const { device } = useData();
-  const dark = isDark(device.theme);
-  const label = dark ? 'Bật đèn (giao diện sáng)' : 'Tắt đèn (giao diện tối)';
-  return (
-    <button type="button" className={`icon-btn lamp${dark ? '' : ' lamp-on'}`} aria-label={label} title={label} onClick={() => void setDevice(db, { theme: dark ? 'light' : 'dark' })}>
-      <Icon name="lamp" />
-    </button>
   );
 }
 

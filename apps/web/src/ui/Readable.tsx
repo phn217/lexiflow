@@ -1,4 +1,4 @@
-import { Highlighter, type MarkedWord, readPoint, readSelection } from '@lexiflow/popup';
+import { type AnyMarked, Highlighter, readPoint, readSelection } from '@lexiflow/popup';
 import { type MouseEvent, type ReactNode, type Ref, useEffect, useImperativeHandle, useMemo, useRef } from 'react';
 import { useData } from '../app/data.tsx';
 import { popup } from '../app/popup.ts';
@@ -6,13 +6,16 @@ import { popup } from '../app/popup.ts';
 /**
  * Vùng chữ tiếng Anh tra được: bấm một từ hoặc bôi đen một đoạn là mở popup.
  * `tap` tắt cho chỗ lẫn tiếng Việt: khi đó chỉ bôi đen mới tra.
- * Từ đã lưu được gạch chân theo trạng thái nhớ, cùng kiểu với trên trang web ngoài.
+ * Từ đã lưu được gạch chân theo trạng thái nhớ, cùng kiểu với trên trang web ngoài. `gaps` là từ nên học trước, chấm chân màu đỏ.
  */
-export function Readable({ children, className = '', ref, highlight = true, tap = true, version }: { children: ReactNode; className?: string; ref?: Ref<HTMLDivElement>; highlight?: boolean; tap?: boolean; version?: unknown }) {
+export function Readable({ children, className = '', ref, highlight = true, tap = true, gaps, version }: { children: ReactNode; className?: string; ref?: Ref<HTMLDivElement>; highlight?: boolean; tap?: boolean; gaps?: readonly string[]; version?: unknown }) {
   const root = useRef<HTMLDivElement>(null);
   useImperativeHandle(ref, () => root.current!, []);
   const { words } = useData();
-  const marked = useMemo<MarkedWord[]>(() => words.map((w) => ({ id: w.id, term: w.term, status: w.status, adjective: w.pos === 'adj' })), [words]);
+  const marked = useMemo<AnyMarked[]>(
+    () => [...(gaps ?? []).map((term) => ({ id: `gap:${term}`, term, status: 'gap' as const })), ...words.map((w) => ({ id: w.id, term: w.term, status: w.status, adjective: w.pos === 'adj' }))],
+    [words, gaps],
+  );
 
   useEffect(() => {
     if (!highlight || !Highlighter.supported) return;

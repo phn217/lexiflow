@@ -1,6 +1,8 @@
-/* Cùng một nét mực với kho từ. Màu trung gian để đọc được trên cả trang sáng lẫn trang tối. */
-::highlight(muc-new) { text-decoration: underline dotted #8a63f0 2px; text-underline-offset: 0.2em; }
-::highlight(muc-learning) { text-decoration: underline dashed #8a63f0 2px; text-underline-offset: 0.2em; }
-::highlight(muc-fading) { text-decoration: underline wavy #c98200 1.5px; text-underline-offset: 0.2em; }
-::highlight(muc-mastered) { text-decoration: underline solid #9a90b8 1px; text-underline-offset: 0.2em; }
-::highlight(muc-active) { background-color: #ffc83366; }
+/* Nét gạch dưới từ đã lưu: chấm, đứt, lượn sóng, liền. Khác nhau cả về hình lẫn màu nên người mù màu vẫn phân biệt được.
+   Màu trung gian để đọc được trên cả trang sáng lẫn trang tối. */
+::highlight(muc-new) { text-decoration: underline dotted #14908a 2px; text-underline-offset: 0.2em; }
+::highlight(muc-learning) { text-decoration: underline dashed #b97a0c 2px; text-underline-offset: 0.2em; }
+::highlight(muc-fading) { text-decoration: underline wavy #f0492e 1.5px; text-underline-offset: 0.2em; }
+::highlight(muc-mastered) { text-decoration: underline solid #6f9290 1px; text-underline-offset: 0.2em; }
+::highlight(muc-gap) { text-decoration: underline dotted light-dark(#f0492e, #ff8a6e) 2px; text-underline-offset: 0.2em; }
+::highlight(muc-active) { background-color: #ffc64080; }

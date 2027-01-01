@@ -6,7 +6,7 @@ import type { Plugin } from 'vite';
 
 export const CREDITS = 'licenses.txt';
 
-const FONTS = ['bricolage-grotesque', 'literata'];
+const FONTS = ['phudu', 'signika', 'literata'];
 
 /** Gom giấy phép của từ điển, phông chữ và mọi thư viện vào một tệp đi kèm bản dựng; mục "Về Mực" trong Cài đặt mở tệp này. */
 export function creditsPlugin(): Plugin {

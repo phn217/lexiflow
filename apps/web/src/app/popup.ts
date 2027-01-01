@@ -10,10 +10,10 @@ export function setPage(next: { title: string; url: string }): void {
 }
 
 export const popupApi = new LocalPopupApi(library, dictionary, { open: (path) => (popup.close(), navigate(path)) });
-export const popup = new LookupPopup({ api: popupApi, page: () => page });
+export const popup = new LookupPopup({ api: popupApi, page: () => page, matchPage: true });
 
 /** Tra một từ gõ tay, popup neo dưới ô nhập. */
 export function lookupFrom(element: HTMLElement, text: string): void {
-  const { left, top, bottom } = element.getBoundingClientRect();
-  popup.open({ text, sentence: '', offset: 0, anchor: { left, top, bottom } }, { focus: true });
+  const { left, right, top, bottom } = element.getBoundingClientRect();
+  popup.open({ text, sentence: '', offset: 0, anchor: { left, right, top, bottom } }, { focus: true });
 }

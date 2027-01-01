@@ -1,7 +1,9 @@
 import { hostOf, normalizeTerm } from '@lexiflow/core';
+import logo from '@lexiflow/design/logo.svg?url';
+import { paintSquid, seedOf, skinOf } from '@lexiflow/design/squid.ts';
 import { Dictionary, fetchSource } from '@lexiflow/dictionary';
-import { h, LookupPopup } from '@lexiflow/popup';
-import { addDoc, countFading, getDevice, Library, LocalPopupApi, MucDatabase, setDevice } from '@lexiflow/store';
+import { h, LookupPopup, wave } from '@lexiflow/popup';
+import { addDoc, fadingWords, getDevice, Library, LocalPopupApi, MucDatabase, setDevice } from '@lexiflow/store';
 import type { Article, FoundWord, Reply } from '../messages.ts';
 import { ALL_SITES, askPage, ensureInPage, openApp } from '../tabs.ts';
 
@@ -17,12 +19,16 @@ const go = async (path: string) => {
 const api = new LocalPopupApi(library, dictionary, { open: go, changed });
 const popup = new LookupPopup({ api, page: () => ({ title: '', url: '' }), inline: $('result') });
 
+$<HTMLImageElement>('logo').src = logo;
+$('wave').append(wave());
+
 const { theme, disabledHosts } = await getDevice(db);
-if (theme !== 'system') document.documentElement.style.colorScheme = theme;
+if (theme !== 'system') document.documentElement.dataset.panel = theme;
 
 // ── Tra từ ──────────────────────────────────────────────────────────────
 
 const query = $<HTMLInputElement>('query');
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
 function lookup(): void {
   const text = normalizeTerm(query.value);
@@ -46,16 +52,37 @@ if (wanted !== null) {
   await Promise.all([showDue(), showHere()]);
 }
 
-// ── Từ cần ôn ───────────────────────────────────────────────────────────
+// ── Từ đang chìm ────────────────────────────────────────────────────────
 
 async function showDue(): Promise<void> {
-  const [due, total] = await Promise.all([countFading(db), library.allWords().then((words) => words.length)]);
-  const start = h('button', { type: 'button', className: due ? 'btn btn-ink' : 'btn', onclick: () => void go('/on') }, 'Ôn ngay');
-  $('due').replaceChildren(
-    ...(due
-      ? [h('span', { className: 'count stroke stroke-fading' }, `${due} từ đang phai`), start]
-      : total ? [h('p', { className: 'soft' }, 'Chưa từ nào phai. Mực sẽ nhắc bằng con số trên biểu tượng.')] : []),
-  );
+  const [sinking, words] = await Promise.all([fadingWords(db), library.allWords()]);
+  if (sinking.length) {
+    $('due').replaceChildren(
+      h('h2', {}, `${sinking.length} từ đang chìm`),
+      h('button', { type: 'button', className: 'btn btn-main', onclick: () => void go('/on') }, 'Kéo lên'),
+      h('ul', { className: 'sinking' }, ...fitting(sinking).map((word, i) => h('li', { style: `--deep: ${Math.min(1, (1 - word.strength) * 2)}; --late: ${i * -0.9}s` }, swimmer(word, i)))),
+    );
+  } else if (words.length) $('due').replaceChildren(h('p', {}, 'Chưa từ nào chìm. Mực sẽ nhắc bằng con số trên biểu tượng.'));
+}
+
+type Sinking = Awaited<ReturnType<typeof fadingWords>>;
+
+/** Bề ngang của khung đủ cho bốn con mực, gặp tên dài thì phải bớt đi. */
+function fitting(words: Sinking): Sinking {
+  let letters = 38;
+  return words.slice(0, 4).filter(({ term }) => (letters -= Math.max(7, term.length)) >= 0);
+}
+
+/** Bấm vào con nào thì ôn luôn từ của con ấy. */
+function swimmer({ term, strength }: Sinking[number], i: number): HTMLElement {
+  const canvas = document.createElement('canvas');
+  const look = { skin: skinOf({ status: 'fading', strength }), seed: seedOf(term) };
+  const swim = (now: number): void => {
+    paintSquid(canvas, 54, { ...look, time: now / 1000 + i });
+    if (!calm.matches) requestAnimationFrame(swim);
+  };
+  swim(2400);
+  return h('button', { type: 'button', lang: 'en', onclick: () => ((query.value = term), lookup()) }, canvas, term);
 }
 
 // ── Trang đang mở ───────────────────────────────────────────────────────
@@ -106,6 +133,11 @@ function present(tabId: number, host: string, found: FoundWord[], everywhere: bo
     changed();
     close();
   };
+  const portrait = ({ term, status }: FoundWord) => {
+    const canvas = document.createElement('canvas');
+    paintSquid(canvas, 26, { skin: status === 'known' ? 'mastered' : status, seed: seedOf(term), time: 2.4 });
+    return canvas;
+  };
   const problem = h('p', { className: 'error', role: 'alert' });
   const read = async () => {
     const reply = await askPage<Reply<Article>>(tabId, { type: 'article' });
@@ -120,7 +152,7 @@ function present(tabId: number, host: string, found: FoundWord[], everywhere: bo
     ...(words.length
       ? [
           h('h2', {}, `Từ của bạn ở ${host}`),
-          h('ul', { className: 'found' }, ...words.map((w) => h('li', {}, h('button', { type: 'button', lang: 'en', className: `stroke stroke-${w.status}`, title: 'Tới chỗ có từ này', onclick: () => void show(w.id) }, w.term)))),
+          h('ul', { className: 'found' }, ...words.map((w) => h('li', {}, h('button', { type: 'button', lang: 'en', title: 'Tới chỗ có từ này', onclick: () => void show(w.id) }, portrait(w), w.term)))),
         ]
       : [h('p', { className: 'soft' }, `Chưa có từ nào của bạn ở ${host}. Bấm đúp vào từ lạ để tra và lưu.`)]),
     h('div', { className: 'row' }, h('button', { type: 'button', className: 'btn', onclick: () => void read() }, 'Đọc trang này trong Mực'), everywhere && h('button', { type: 'button', className: 'link', onclick: () => void off() }, 'Tắt ở đây')),

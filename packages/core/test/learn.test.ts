@@ -31,7 +31,7 @@ describe('trí nhớ (FSRS)', () => {
     expect(gaps.at(-1)!).toBeGreaterThan(gaps[2]! * 3);
     expect(statusOf(card, false, now - DAY)).toBe('mastered');
   });
-  it('mực phai dần theo thời gian', () => {
+  it('từ chìm dần theo thời gian', () => {
     let card = rate(newCard('a', T0), 4, T0);
     card = rate(card, 3, card.due);
     const fresh = recall(card, card.lastReview);
@@ -51,7 +51,7 @@ describe('trí nhớ (FSRS)', () => {
     expect(statusOf(newCard('a', T0), true, T0)).toBe('known');
     expect(statusOf(rate(newCard('a', T0), 3, T0), false, T0 + 1000)).toBe('learning');
   });
-  it('từ đang học mà để quá hạn thì chuyển sang phai, và độ nhớ tính theo phần lẻ của ngày', () => {
+  it('từ đang học mà để quá hạn thì chuyển sang chìm, và độ nhớ tính theo phần lẻ của ngày', () => {
     const card = rate(newCard('a', T0), 3, T0);
     expect(statusOf(card, false, card.due + 60_000)).toBe('learning');
     expect(statusOf(card, false, card.due + DAY)).toBe('fading');

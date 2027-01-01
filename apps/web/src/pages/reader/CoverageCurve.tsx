@@ -21,22 +21,25 @@ export function CoverageCurve({ curve, gaps }: { curve: readonly number[]; gaps:
   };
   const at = hover ?? last;
   return (
-    <figure className="coverage-curve">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Từ ${percent(curve[0]!)} lên ${percent(curve[last]!, 1)} nếu học ${last} từ đầu danh sách`} onPointerMove={move} onPointerLeave={() => setHover(null)}>
-        <path d={`${line}L${x(last)} ${H - 4}L0 ${H - 4}Z`} className="curve-area" />
-        {[COVERAGE_HARD, COVERAGE_EASY].filter((v) => v > floor).map((v) => (
-          <g key={v}>
-            <line x1={0} x2={W - RIGHT} y1={y(v)} y2={y(v)} className="curve-target" />
-            <text x={W - RIGHT + 6} y={y(v) + 4}>{percent(v)}</text>
-          </g>
-        ))}
-        <path d={line} className="curve-line" />
-        <line x1={x(at)} x2={x(at)} y1={2} y2={H - 4} className="curve-cursor" />
-        <circle cx={x(at)} cy={y(curve[at]!)} r={4.5} className="curve-dot" />
-      </svg>
-      <figcaption className="origin">
-        {at === 0 ? `Lúc này: ${percent(curve[0]!, 1)}` : `Học ${at} từ đầu, tới “${gaps[at - 1]!.lemma}”: ${percent(curve[at]!, 1)}`}. Từ 95% là đọc được, từ 98% là thoải mái.
-      </figcaption>
+    <details className="coverage-curve">
+      <summary>Học thêm từng từ thì lên bao nhiêu</summary>
+      <figure>
+        <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Từ ${percent(curve[0]!)} lên ${percent(curve[last]!, 1)} nếu học ${last} từ đầu danh sách`} onPointerMove={move} onPointerLeave={() => setHover(null)}>
+          <path d={`${line}L${x(last)} ${H - 4}L0 ${H - 4}Z`} className="curve-area" />
+          {[COVERAGE_HARD, COVERAGE_EASY].filter((v) => v > floor).map((v) => (
+            <g key={v}>
+              <line x1={0} x2={W - RIGHT} y1={y(v)} y2={y(v)} className="curve-target" />
+              <text x={W - RIGHT + 6} y={y(v) + 4}>{percent(v)}</text>
+            </g>
+          ))}
+          <path d={line} className="curve-line" />
+          <line x1={x(at)} x2={x(at)} y1={2} y2={H - 4} className="curve-cursor" />
+          <circle cx={x(at)} cy={y(curve[at]!)} r={4.5} className="curve-dot" />
+        </svg>
+        <figcaption className="origin">
+          {at === 0 ? `Lúc này: ${percent(curve[0]!, 1)}` : `Học ${at} từ đầu, tới “${gaps[at - 1]!.lemma}”: ${percent(curve[at]!, 1)}`}. Từ 95% là đọc được, từ 98% là thoải mái.
+        </figcaption>
+      </figure>
       <details>
         <summary>Xem dạng bảng</summary>
         <table className="data-table">
@@ -58,6 +61,6 @@ export function CoverageCurve({ curve, gaps }: { curve: readonly number[]; gaps:
           </tbody>
         </table>
       </details>
-    </figure>
+    </details>
   );
 }

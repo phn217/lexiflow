@@ -6,16 +6,22 @@
     <link rel="stylesheet" href="./toolbar.css" />
   </head>
   <body>
-    <header>
-      <a class="brand" href="#" id="home"><img src="/icons/icon-48.png" width="28" height="28" alt="" /> Mực</a>
-      <button type="button" class="link" id="settings">Cài đặt</button>
+    <header class="on-water">
+      <a class="brand" href="#" id="home"><img id="logo" width="36" height="36" alt="" />Mực</a>
+      <button type="button" class="icon-btn" id="settings" title="Cài đặt" aria-label="Cài đặt">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.200a3.200 3.200 0 1 0 0-6.400 3.200 3.200 0 0 0 0 6.400ZM19 12c0-.500 0-.900-.100-1.300l2-1.500-2-3.400-2.300.900a7 7 0 0 0-2.300-1.300L14 3h-4l-.300 2.400a7 7 0 0 0-2.300 1.300l-2.300-.900-2 3.400 2 1.500a7 7 0 0 0 0 2.600l-2 1.500 2 3.400 2.300-.900a7 7 0 0 0 2.300 1.300L10 21h4l.300-2.400a7 7 0 0 0 2.300-1.300l2.300.900 2-3.400-2-1.500c.100-.400.100-.800.100-1.300Z" /></svg>
+      </button>
+      <form id="search">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 17a6.500 6.500 0 1 0 0-13 6.500 6.500 0 0 0 0 13ZM20 20l-4.700-4.700" /></svg>
+        <input type="search" id="query" lang="en" placeholder="Tra từ" aria-label="Tra một từ hoặc cụm từ tiếng Anh" autocomplete="off" autocapitalize="off" spellcheck="false" />
+      </form>
+      <section id="due" aria-live="polite"></section>
+      <div id="wave"></div>
     </header>
-    <form id="search">
-      <input type="search" id="query" lang="en" placeholder="Tra từ" aria-label="Tra một từ hoặc cụm từ tiếng Anh" autocomplete="off" autocapitalize="off" spellcheck="false" />
-    </form>
-    <div id="result"></div>
-    <section id="due" aria-live="polite"></section>
-    <section id="here" aria-live="polite"></section>
+    <main class="panel">
+      <div id="result"></div>
+      <section id="here" aria-live="polite"></section>
+    </main>
     <script type="module" src="./toolbar.ts"></script>
   </body>
 </html>

@@ -57,6 +57,7 @@ export interface WordContext extends SyncedRow {
 
 /** 1 Quên, 2 Khó, 3 Nhớ, 4 Dễ. */
 export type Grade = 1 | 2 | 3 | 4;
+export const GRADE_LABEL: Record<Grade, string> = { 1: 'Quên', 2: 'Khó', 3: 'Nhớ', 4: 'Dễ' };
 export type ReviewMode = 'flashcard' | 'choice' | 'cloze' | 'type' | 'page' | 'produce';
 
 export interface Review extends SyncedRow {
@@ -91,7 +92,7 @@ export interface MemoryCard {
 
 export type LearningStatus = 'new' | 'learning' | 'fading' | 'mastered' | 'known';
 export const STATUS_LABEL: Record<LearningStatus, string> = {
-  new: 'Mới lưu', learning: 'Đang học', fading: 'Đang phai', mastered: 'Nhớ chắc', known: 'Đã biết sẵn',
+  new: 'Mới lưu', learning: 'Đang học', fading: 'Đang chìm', mastered: 'Nhớ chắc', known: 'Đã biết sẵn',
 };
 
 export interface DictionarySense {

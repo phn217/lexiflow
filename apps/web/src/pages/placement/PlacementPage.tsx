@@ -1,10 +1,11 @@
 import { BANDS, buildPlacement, type CefrLevel, type PlacementItem, type PlacementResult, scorePlacement } from '@lexiflow/core';
 import { completeWord, setPreferences } from '@lexiflow/store';
-import { useState } from 'react';
+import { type MouseEvent, useState } from 'react';
 import { lookupFrom } from '../../app/popup.ts';
 import { Link } from '../../app/router.tsx';
 import { db, dictionary, library } from '../../app/services.ts';
 import { toast } from '../../app/toast.tsx';
+import { sea, useShot } from '../../sea/index.ts';
 import { useLemmas } from '../reader/useReading.ts';
 import './placement.css';
 
@@ -16,6 +17,8 @@ export default function PlacementPage() {
   const [items, setItems] = useState<PlacementItem[] | null>(null);
   const [known, setKnown] = useState<ReadonlySet<string>>(new Set());
   const [result, setResult] = useState<PlacementResult | null>(null);
+  // Bấm "Bắt đầu" là lặn xuống giữa đám bong bóng, xong thì ngoi lên lại.
+  useShot(items && !result ? 'deep' : 'recap');
   const start = () => {
     setKnown(new Set());
     setResult(null);
@@ -28,7 +31,11 @@ export default function PlacementPage() {
     setResult(r);
     scrollTo(0, 0);
   };
-  const toggle = (word: string) => setKnown((old) => (old.has(word) ? new Set([...old].filter((w) => w !== word)) : new Set(old).add(word)));
+  const toggle = (word: string, e: MouseEvent) => {
+    const { left, top, width } = e.currentTarget.getBoundingClientRect();
+    if (!known.has(word) && sea.moving) sea.bubbles.puff(left + width / 2, top + 10, 9);
+    setKnown((old) => (old.has(word) ? new Set([...old].filter((w) => w !== word)) : new Set(old).add(word)));
+  };
 
   if (result && items) return <Result result={result} items={items} known={known} onAgain={start} />;
   if (!items) {
@@ -38,7 +45,7 @@ export default function PlacementPage() {
         <p className="lede">Bạn sẽ thấy 50 từ. Bấm vào những từ bạn biết nghĩa, bỏ qua từ còn lại. Có 10 từ bịa trộn lẫn để biết ai bấm bừa, nên không chắc thì đừng bấm.</p>
         <p className="lede">Nhờ con số này, Mực tính được một bài đọc có vừa sức bạn không và nên học trước từ nào.</p>
         <div className="row">
-          <button type="button" className="btn btn-ink btn-big" disabled={!lemmas} onClick={start}>
+          <button type="button" className="btn btn-main btn-big" disabled={!lemmas} onClick={start}>
             Bắt đầu
           </button>
           {failed && (
@@ -54,24 +61,24 @@ export default function PlacementPage() {
     );
   }
   return (
-    <div className="page placement">
+    <div className="page placement placement-dive">
       <h1>Bấm vào từ bạn biết nghĩa</h1>
       <ul className="placement-words en" lang="en">
         {items.map(({ word }) => (
           <li key={word}>
-            <button type="button" aria-pressed={known.has(word)} onClick={() => toggle(word)}>
+            <button type="button" aria-pressed={known.has(word)} onClick={(e) => toggle(word, e)}>
               {word}
             </button>
           </li>
         ))}
       </ul>
-      <div className="row placement-done">
-        <button type="button" className="btn btn-ink btn-big" onClick={() => void finish()}>
+      <div className="panel placement-done">
+        <span role="status">
+          Đã bấm <b>{known.size}</b> từ
+        </span>
+        <button type="button" className="btn btn-main" onClick={() => void finish()}>
           Xem kết quả
         </button>
-        <span className="soft" role="status">
-          Đã bấm {known.size} từ
-        </span>
       </div>
     </div>
   );
@@ -101,10 +108,10 @@ function Result({ result, items, known, onAgain }: { result: PlacementResult; it
         </>
       )}
       <div className="row">
-        <Link to="/doc" className={`btn btn-big ${reliable ? 'btn-ink' : ''}`}>
+        <Link to="/doc" className={`btn btn-big ${reliable ? 'btn-main' : ''}`}>
           Xem bài nào vừa sức
         </Link>
-        <button type="button" className={`btn btn-big ${reliable ? '' : 'btn-ink'}`} onClick={onAgain}>
+        <button type="button" className={`btn btn-big ${reliable ? '' : 'btn-main'}`} onClick={onAgain}>
           Đo lại
         </button>
       </div>
@@ -130,7 +137,7 @@ function Met({ items, known }: { items: readonly PlacementItem[]; known: Readonl
     toast(`Đã lưu ${added.length} từ vào kho.`, { label: 'Hoàn tác', run: () => (void library.remove(added), setSaved(false)) });
   };
   return (
-    <section className="section">
+    <section className="panel section">
       <h2>Từ vừa gặp, xếp từ hay gặp tới hiếm</h2>
       <dl className="placement-bands">
         {BANDS.map(([from, to], band) => (
@@ -148,7 +155,7 @@ function Met({ items, known }: { items: readonly PlacementItem[]; known: Readonl
           </div>
         ))}
       </dl>
-      <p className="origin">Chữ nhạt là từ bạn không bấm. Bấm vào từ nào cũng xem được nghĩa.</p>
+      <p className="origin">Ô vàng là từ bạn đã bấm. Bấm vào từ nào cũng xem được nghĩa.</p>
       {missed.length > 0 && (
         <p className="placement-save">
           <button type="button" className="btn" disabled={saved} onClick={() => void saveMissed()}>

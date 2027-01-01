@@ -69,7 +69,7 @@ export function AddWordDialog({ onClose }: { onClose(): void }) {
         )}
         {term.trim() && !match && <p className="soft">Từ điển offline không có mục này, bạn tự ghi nghĩa giúp nhé.</p>}
         <div className="row">
-          <button type="submit" className="btn btn-ink">
+          <button type="submit" className="btn btn-main">
             Lưu từ
           </button>
           <button type="button" className="btn" onClick={onClose}>

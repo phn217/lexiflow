@@ -14,7 +14,7 @@ export function TopicStrengths() {
   const best = ranked[0];
   const worst = ranked.at(-1);
   return (
-    <section>
+    <section className="topics">
       <h2>Mạnh, yếu theo chủ đề</h2>
       <p className="soft">
         {best && worst && best !== worst

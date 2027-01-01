@@ -1,44 +1,49 @@
 import { CEFR_LEVELS, type CefrLevel, hostOf, type PartOfSpeech, POS_LABEL, TOPICS, topicLabel, type WordContext } from '@lexiflow/core';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useRef, useState } from 'react';
+import { type CSSProperties, useEffect, useRef, useState } from 'react';
 import { useAi, useData, type WordView } from '../../app/data.tsx';
 import { lookupFrom } from '../../app/popup.ts';
 import { Link, navigate } from '../../app/router.tsx';
 import { ai, db, dictionary, library } from '../../app/services.ts';
 import { toast } from '../../app/toast.tsx';
+import { useSeaSize } from '../../sea/index.ts';
 import { ExplanationView } from '../../ui/Explanation.tsx';
 import { Icon } from '../../ui/Icon.tsx';
+import { LiveSquid, squidOf } from '../../ui/Squid.tsx';
 import { useAsync } from '../../ui/useAsync.ts';
-import { inkStyle, percent, Quote, SpeakButton, StatusMark, whenText } from '../../ui/words.tsx';
-import { InkCurve } from './InkCurve.tsx';
+import { percent, Quote, SpeakButton, StatusMark, whenText } from '../../ui/words.tsx';
+import { DiveCurve } from './DiveCurve.tsx';
 
 const splitList = (text: string) => [...new Set(text.split(/[,;]/).map((t) => t.trim()).filter(Boolean))];
 
+/** Mọi thứ về một từ. Đầu khung là lát nước, con mực mang từ ấy thò lên khỏi mép. */
 export function WordPanel({ word, closeQuery }: { word: WordView; closeQuery: Record<string, string> }) {
+  const { phone } = useSeaSize();
   const save = (patch: Parameters<typeof library.update>[1]) => void library.update(word.id, patch);
   const remove = async () => {
     await library.remove([word.id]);
     navigate('/kho', closeQuery);
     toast(`Đã xoá “${word.term.slice(0, 40)}”.`, { label: 'Hoàn tác', run: () => void library.restore([word.id]) });
   };
+  const longest = Math.max(...word.term.split(/\s/).map((part) => part.length));
   return (
-    <article className="panel">
-      <header>
-        <h2 className={`en${word.term.length > 30 ? ' is-long' : ''}`} lang="en" style={word.card ? inkStyle(word.strength) : undefined}>
+    <>
+      <header className="slice word-head">
+        <h2 className={`en${word.term.length > 30 ? ' is-long' : ''}`} lang="en" style={{ '--letters': longest } as CSSProperties}>
           {word.term}
         </h2>
-        <SpeakButton text={word.term} />
-        <Link to="/kho" query={closeQuery} className="icon-btn" aria-label="Đóng">
+        <Facts word={word} onSave={save} />
+        <LiveSquid {...squidOf(word)} size={phone ? 118 : 176} />
+        <Link to="/kho" query={closeQuery} className="icon-btn word-close" aria-label="Đóng">
           <Icon name="close" />
         </Link>
       </header>
-      <Facts word={word} onSave={save} />
-      <Editable label="Nghĩa" value={word.meaning} onSave={(meaning) => save({ meaning })} big />
-      <Memory word={word} />
-      <Contexts word={word} />
-      <Explain word={word} />
-      <Editable label="Ghi chú" value={word.note} placeholder="Mẹo nhớ, cách dùng, điều dễ sai" onSave={(note) => save({ note })} />
-      <div className="panel-fields">
+      <div className="word-body">
+        <Editable label="Nghĩa" value={word.meaning} placeholder="Ghi nghĩa của từ này" onSave={(meaning) => save({ meaning })} big />
+        <Memory word={word} />
+        <Contexts word={word} />
+        <Explain word={word} />
+        <Editable label="Ghi chú" value={word.note} placeholder="Mẹo nhớ, cách dùng, điều dễ sai" onSave={(note) => save({ note })} />
         <label className="field">
           <span>Chủ đề</span>
           <select className="input" value={word.topic || 'general'} onChange={(e) => save({ topic: e.target.value })}>
@@ -51,24 +56,25 @@ export function WordPanel({ word, closeQuery }: { word: WordView; closeQuery: Re
         </label>
         <Editable label="Bộ từ" value={word.collections.join(', ')} placeholder="IELTS, Khoá luận" onSave={(v) => save({ collections: splitList(v) })} line />
         <Editable label="Thẻ" value={word.tags.join(', ')} placeholder="cách nhau bằng dấu phẩy" onSave={(v) => save({ tags: splitList(v) })} line />
+        <DictionaryExtras word={word} onUse={(meaning, pos) => save({ meaning, pos })} />
+        <footer className="row">
+          <button type="button" className="btn btn-small" onClick={() => save({ known: !word.known })}>
+            {word.known ? 'Đưa lại vào lịch ôn' : 'Tôi đã biết từ này'}
+          </button>
+          <button type="button" className="btn btn-small btn-danger" onClick={() => void remove()}>
+            Xoá từ
+          </button>
+        </footer>
       </div>
-      <DictionaryExtras word={word} onUse={(meaning, pos) => save({ meaning, pos })} />
-      <footer className="row">
-        <button type="button" className="btn btn-small" onClick={() => save({ known: !word.known })}>
-          {word.known ? 'Đưa lại vào lịch ôn' : 'Tôi đã biết từ này'}
-        </button>
-        <button type="button" className="btn btn-small btn-danger" onClick={() => void remove()}>
-          Xoá từ
-        </button>
-      </footer>
-    </article>
+    </>
   );
 }
 
 function Facts({ word, onSave }: { word: WordView; onSave(patch: Parameters<typeof library.update>[1]): void }) {
   return (
-    <div className="panel-facts">
+    <div className="word-facts">
       {word.ipa && <span className="ipa">{word.ipa}</span>}
+      <SpeakButton text={word.term} />
       {word.kind !== 'sentence' && (
         <>
           <label>
@@ -118,7 +124,7 @@ function Editable({ label, value, placeholder, onSave, big = false, line = false
     setSaved(true);
   };
   const props = {
-    className: `input${big ? ' panel-meaning' : ''}`,
+    className: `input${big ? ' word-meaning' : ''}`,
     value: draft,
     placeholder,
     onFocus: () => void (focused.current = true),
@@ -132,7 +138,7 @@ function Editable({ label, value, placeholder, onSave, big = false, line = false
   return (
     <label className="field">
       <span>
-        {label} {saved && <small role="status">đã lưu</small>}
+        <span className={big ? 'sr-only' : undefined}>{label}</span> {saved && <small role="status">đã lưu</small>}
       </span>
       {line ? <input {...props} /> : <textarea rows={1} {...props} />}
     </label>
@@ -141,15 +147,20 @@ function Editable({ label, value, placeholder, onSave, big = false, line = false
 
 function Memory({ word }: { word: WordView }) {
   const { now } = useData();
-  if (word.known) return <p className="panel-memory">Bạn đánh dấu đã biết từ này, nên nó không nằm trong lịch ôn.</p>;
-  if (!word.card) return <p className="panel-memory">Chưa ôn lần nào. Từ này sẽ có mặt trong lượt ôn sắp tới.</p>;
-  const { due, reps, lapses } = word.card;
+  if (word.known) return <p>Bạn đánh dấu đã biết từ này, nên nó không nằm trong lịch ôn.</p>;
   return (
-    <section className="panel-memory" aria-label="Mức nhớ">
-      <p>
-        <StatusMark status={word.status} />. Nhớ khoảng <b>{percent(word.strength)}</b>, {due <= now ? 'đã tới lượt ôn' : `ôn lại ${whenText(due, now)}`}. Đã ôn {reps} lần{lapses > 0 && `, quên ${lapses} lần`}.
-      </p>
-      <InkCurve word={word} />
+    <section aria-label="Mức nhớ">
+      {word.card ? (
+        <p>
+          <StatusMark status={word.status} />. Nhớ khoảng <b>{percent(word.strength)}</b>, {word.card.due <= now ? 'đã tới lượt ôn' : `ôn lại ${whenText(word.card.due, now)}`}.
+        </p>
+      ) : (
+        <p>Chưa ôn lần nào. Từ này sẽ có mặt trong lượt ôn sắp tới.</p>
+      )}
+      <DiveCurve word={word} />
+      <Link to="/on" query={{ tu: word.id }} className="btn btn-main word-pull">
+        {word.card ? 'Kéo từ này lên' : 'Học từ này'}
+      </Link>
     </section>
   );
 }
@@ -227,7 +238,7 @@ function AddSentence({ word, onClose }: { word: WordView; onClose(): void }) {
     >
       <textarea className="input en" lang="en" autoFocus value={sentence} aria-label="Câu tiếng Anh có từ này" placeholder={`Câu tiếng Anh có “${word.term}”`} onChange={(e) => setSentence(e.target.value)} />
       <div className="row">
-        <button type="submit" className="btn btn-small btn-ink" disabled={!sentence.trim()}>
+        <button type="submit" className="btn btn-small btn-main" disabled={!sentence.trim()}>
           Thêm câu
         </button>
         <button type="button" className="btn btn-small" onClick={onClose}>
@@ -264,7 +275,7 @@ function DictionaryExtras({ word, onUse }: { word: WordView; onUse(meaning: stri
   const others = senses.filter((s) => s.gloss !== word.meaning).slice(0, 8);
   if (!others.length && !phrases.length) return null;
   return (
-    <details className="panel-dictionary">
+    <details className="word-dictionary">
       <summary>Trong từ điển</summary>
       <ul>
         {others.map((s) => (

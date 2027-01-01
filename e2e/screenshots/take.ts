@@ -17,7 +17,9 @@ const profile = mkdtempSync(join(tmpdir(), 'muc-anh-'));
 const backup = join(profile, 'sao-luu.json');
 writeFileSync(backup, JSON.stringify(await sampleBackup()));
 
-const [site, cloud, browser] = await Promise.all([servePages(), startCloud(), chromium.launch({ channel: 'chromium' })]);
+// Trình duyệt chạy ngầm không tự dùng card đồ hoạ, mà thiếu nó thì nước chỉ còn là nền vẽ đơn giản.
+const args = ['--enable-gpu', '--ignore-gpu-blocklist', ...(process.platform === 'win32' ? ['--use-angle=d3d11'] : [])];
+const [site, cloud, browser] = await Promise.all([servePages(), startCloud(), chromium.launch({ channel: 'chromium', args })]);
 const web = new Web(browser, cloud.url);
 
 async function restore(page: Page): Promise<void> {
@@ -27,13 +29,14 @@ async function restore(page: Page): Promise<void> {
   await page.locator('.toast button').last().click();
 }
 
+/** Trời và nước chuyển màu mịn, lưu PNG thì mỗi ảnh nặng tới 2 MB. */
 async function snap(page: Page, name: string): Promise<void> {
   await page.waitForTimeout(450);
-  await page.screenshot({ path: `${out}${name}.png` });
+  await page.screenshot({ path: `${out}${name}.jpg`, quality: 90 });
 }
 
 async function onThePage(): Promise<void> {
-  const extension = await Extension.launch(join(profile, 'chrome'), { deviceScaleFactor: 1.5, viewport: { width: 1200, height: 780 } });
+  const extension = await Extension.launch(join(profile, 'chrome'), { args, deviceScaleFactor: 1.5, viewport: { width: 1200, height: 840 } });
   try {
     await restore(await extension.app('/kho?nhap=1'));
     const page = await extension.visit(`${site.url}/reef.html`);
@@ -58,6 +61,7 @@ async function onDesktop(): Promise<void> {
   await restore(page);
   await web.go(page, '/');
   await page.locator('main h1').waitFor();
+  await page.getByRole('button', { name: /^scrutinize/ }).hover();
   await snap(page, 'today');
   await web.go(page, '/kho/en%3Aadapt');
   await snap(page, 'library');
@@ -71,9 +75,11 @@ async function onDesktop(): Promise<void> {
   await snap(page, 'coverage');
 }
 
-async function inTheDark(): Promise<void> {
-  const page = await web.open('/kho?nhap=1', { viewport: { width: 1200, height: 780 }, deviceScaleFactor: 1.5, colorScheme: 'dark' });
+async function atNight(): Promise<void> {
+  const page = await web.open('/kho?nhap=1', { viewport: { width: 1200, height: 780 }, deviceScaleFactor: 1.5 });
   await restore(page);
+  await page.getByRole('button', { name: /^Giờ trên biển/ }).click();
+  await page.getByRole('button', { name: 'Đêm' }).click();
   await web.go(page, '/ban-do');
   await page.getByLabel('Tìm từ trên bản đồ').fill('adapt');
   await page.keyboard.press('Enter');
@@ -87,14 +93,15 @@ async function onThePhone(): Promise<void> {
   await restore(page);
   await web.go(page, '/');
   await page.locator('main h1').waitFor();
+  await page.mouse.move(0, 0);
   await snap(page, 'phone-today');
   await web.go(page, '/on');
   await page.getByLabel('Dạng bài').selectOption('flashcard');
-  await page.getByRole('button', { name: 'Xem nghĩa' }).click();
+  await page.getByRole('button', { name: 'Xua mực đi' }).click();
   await snap(page, 'phone-review');
 }
 
-const results = await Promise.allSettled([onThePage(), onDesktop(), inTheDark(), onThePhone()]);
+const results = await Promise.allSettled([onThePage(), onDesktop(), atNight(), onThePhone()]);
 for (const r of results) if (r.status === 'rejected') console.error(r.reason);
 await web.close();
 await browser.close();

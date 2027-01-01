@@ -62,6 +62,6 @@ chrome.tabs.onUpdated.addListener((_id, change, tab) => void (change.status && v
 chrome.contextMenus.onClicked.addListener((info, tab) => void onMenu(info, tab).catch(() => openApp('/doc')));
 chrome.commands.onCommand.addListener((command, tab) => void (command === 'lookup' && lookupSelection(tab?.id)));
 
-// Mực phai theo giờ dù không ai làm gì: nửa tiếng tính lại một lần cho huy hiệu và các trang đang mở.
+// Từ cứ chìm dần dù không ai làm gì: nửa tiếng tính lại một lần cho huy hiệu và các trang đang mở.
 chrome.alarms.onAlarm.addListener(() => void refresh().then(sync));
 void chrome.alarms.get('tick').then((alarm) => alarm ? undefined : chrome.alarms.create('tick', { periodInMinutes: 30 }));
